@@ -74,6 +74,20 @@ Replaces the stage1/stage2 flow above step by step. Everything persistent
 lives in `program/store/`; labels are kept per page, so re-clustering or
 importing new PDFs never invalidates earlier tagging work.
 
+Quick start - three entry scripts run the steps below in order and stop at
+the first failure:
+
+```
+python stage1.py            # steps 1-4 -> review page store/front_clusters/index.html
+# review: fill store/front_clusters.csv (variants rows, then clusters); close Excel
+python stage2.py            # steps 5-6 + spot-check page -> ../../segmented_form/
+# answer the spot-check page, press "Export CSV"
+python final_report.py      # accuracy report (finds spotcheck_results.csv in Downloads)
+```
+
+`stage1.py --recode` skips OCR after editing the title rules in forms.py;
+`--help` on each lists the other options. The individual steps:
+
 ```
 python ingest.py            # 1. fingerprint + OCR every new page (incremental, both orientations)
 python bootstrap_labels.py  # 2. old cluster tags -> store/page_labels.csv, with automatic fixes
