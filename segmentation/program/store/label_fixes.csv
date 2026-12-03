@@ -166,6 +166,7 @@
 25.3.3632Dl0001-1.pdf,589,fix_ocr,ignore,front,0,0,67,title reads H-3 at 0 deg
 25.3.3632Dl0001-1.pdf,597,fix_ocr,ignore,front,0,0,67,title reads H-3 at 0 deg
 25.3.3632Dl0001-1.pdf,599,fix_ocr,ignore,front,0,0,67,title reads H-3 at 0 deg
+25.3.3632Dl0001-1.pdf,637,fix_ocr,ignore,front,0,0,67,title reads H-3 at 0 deg
 25.3.3632Dl0001-1.pdf,645,fix_ocr,ignore,front,0,0,67,title reads H-3 at 0 deg
 25.3.3632Dl0001-1.pdf,659,fix_ocr,ignore,front,0,0,67,title reads H-3 at 0 deg
 25.3.3632Dl0001-1.pdf,662,fix_ocr,ignore,front,0,0,67,title reads H-3 at 0 deg
@@ -210,6 +211,7 @@
 25.3.3632Dl0001-1.pdf,1502,fix_sandwich,ignore,continuation,0,180,25,cluster 25: 154/184 pages sit between two fronts
 25.3.3632Dl0001-1.pdf,1514,fix_sandwich,ignore,continuation,0,180,6,cluster 6: 159/182 pages sit between two fronts
 25.3.3632Dl0001-1.pdf,1554,fix_sandwich,ignore,continuation,0,180,25,cluster 25: 154/184 pages sit between two fronts
+25.3.3632Dl0001-1.pdf,1573,fix_ocr,ignore,front,0,0,63,title reads H-3 at 0 deg
 25.3.3632Dl0001-1.pdf,1622,fix_sandwich,ignore,continuation,0,180,25,cluster 25: 154/184 pages sit between two fronts
 25.3.3632Dl0001-1.pdf,1630,fix_sandwich,ignore,continuation,0,180,25,cluster 25: 154/184 pages sit between two fronts
 25.3.3632Dl0001-1.pdf,1720,fix_sandwich,ignore,continuation,0,180,25,cluster 25: 154/184 pages sit between two fronts
@@ -740,6 +742,7 @@
 25.3.3632Dl0001-1.pdf,4645,fix_sandwich,ignore,continuation,0,180,6,cluster 6: 159/182 pages sit between two fronts
 25.3.3632Dl0001-1.pdf,4648,fix_sandwich,ignore,continuation,0,180,6,cluster 6: 159/182 pages sit between two fronts
 25.3.3632Dl0001-1.pdf,4668,fix_sandwich,ignore,continuation,0,180,6,cluster 6: 159/182 pages sit between two fronts
+25.3.3632Dl0001-1.pdf,4675,fix_ocr,continuation,front,180,0,58,title reads H-3 at 0 deg
 25.3.3632Dl0001-1.pdf,4710,fix_sandwich,ignore,continuation,0,180,6,cluster 6: 159/182 pages sit between two fronts
 25.3.3632Dl0001-1.pdf,4724,fix_sandwich,ignore,continuation,0,180,6,cluster 6: 159/182 pages sit between two fronts
 25.3.3632Dl0001-2.pdf,102,fix_ocr,ignore,front,0,0,31,title reads P-3 at 0 deg
@@ -907,4 +910,5 @@
 25.3.3632Dl0001-2.pdf,1983,fix_ocr,ignore,front,0,0,66,title reads P-3 at 0 deg
 25.3.3632Dl0001-2.pdf,1995,fix_ocr,ignore,front,0,0,66,title reads P-3 at 0 deg
 25.3.3632Dl0001-2.pdf,2069,fix_ocr,ignore,front,0,0,45,title reads P-3 at 0 deg
+25.3.3632Dl0001-2.pdf,2081,fix_ocr,ignore,front,0,0,24,title reads H-3 at 0 deg
 25.3.3632Dl0001-2.pdf,2141,fix_ocr,ignore,front,0,0,66,title reads P-3 at 0 deg

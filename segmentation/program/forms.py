@@ -1,4 +1,9 @@
-"""Form-code vocabulary and title-OCR rules shared by every stage."""
+"""Form-code vocabulary and title-OCR rules shared by every stage.
+
+A code may carry an edition suffix after an underscore ("H-3_A", "H-3_B")
+when one form was printed in layouts different enough to keep apart; see
+find_variants.py.
+"""
 import re
 
 # canonical display name for each form code, keyed by its alphanumerics only
@@ -15,6 +20,9 @@ OCR_RULES = [
     ("154-A", re.compile(r"ALL\W+TYPES\W+OF\W+BOILERS|\b154\s*-?\s*A\b")),
     ("P-3", re.compile(r"\bFORM\W+P\s*-?\s*3\b")),
     ("H-3", re.compile(r"\bFORM\W+H\s*-?\s*3\b|MODEL\W+N[O0]")),
+    # "FORM HS MANUFACTURERS" - the 3 commonly OCRs as S or 5; checked on this
+    # corpus: 192 more fronts, none clashing with another rule
+    ("H-3", re.compile(r"\b[FP]ORM\W{0,2}H\s*-?\s*[3S5]\W{0,3}MAN")),
 ]
 
 # generic wording of a front page's title block; only about half of the
@@ -26,6 +34,11 @@ def canon_code(code):
     s = re.sub(r"^FORM[_\s-]*", "", code.strip().upper())
     s = re.sub(r"_\d+$", "", s)
     return FORM_DISPLAY.get(re.sub(r"[^A-Z0-9]", "", s), s)
+
+
+def base_code(code):
+    """Form code without its edition suffix: "H-3_B" -> "H-3"."""
+    return canon_code(code).split("_")[0]
 
 
 def ocr_form_code(text):

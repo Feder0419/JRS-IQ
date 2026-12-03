@@ -43,7 +43,24 @@ def main():
     ap.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2) // 2))
     ap.add_argument("--chunk", type=int, default=20, help="pages per worker task")
     ap.add_argument("--checkpoint", type=int, default=1500, help="save every N pages")
+    ap.add_argument("--recode", action="store_true",
+                    help="only recompute title codes in pages.csv from the cached OCR text "
+                         "(after changing the rules in forms.py) - no rendering or OCR")
     args = ap.parse_args()
+
+    if args.recode:
+        ocr = store.load_ocr_text()
+        rows = store.read_csv(store.PAGES_CSV)
+        changed = 0
+        for r in rows:
+            for rot in (0, 180):
+                title = ocr.get((r["file"], int(r["page"]) - 1, rot), {}).get("title", "")
+                code, kw = ocr_form_code(title) or "", str(int(has_front_keywords(title)))
+                changed += (r[f"title_code{rot}"], r[f"front_kw{rot}"]) != (code, kw)
+                r[f"title_code{rot}"], r[f"front_kw{rot}"] = code, kw
+        store.write_csv(store.PAGES_CSV, rows, PAGE_FIELDS)
+        print(f"recoded {len(rows)} pages, {changed} title codes changed")
+        return
 
     keys, arrays = store.load_fingerprints()
     pages = {(r["file"], int(r["page"]) - 1): r for r in store.read_csv(store.PAGES_CSV)}

@@ -18,7 +18,7 @@ store/label_fixes.csv for review:
                 other way up gets that rotation (front orientation by OCR was
                 right on 237/237 checked pages)
 
-Rows whose source is "human" are never overwritten, so corrections made by
+Rows whose source is "human" or "cluster_confirmed" are never overwritten, so corrections made by
 hand in page_labels.csv survive a rerun.
 
 Usage:
@@ -80,7 +80,7 @@ def main():
     by_page = s2.load_page_clusters(args.clusters)
     overrides = s2.load_overrides(args.overrides)
     pages = store.load_pages()
-    human = {fp: r for fp, r in store.load_labels().items() if r["source"] == "human"}
+    human = {fp: r for fp, r in store.load_labels().items() if r["source"] in store.PROTECTED_SOURCES}
     counts = store.pdf_page_counts()
 
     per_file = {}

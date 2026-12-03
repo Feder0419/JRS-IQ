@@ -28,6 +28,11 @@ FRONT_MODEL = STORE / "front_model.pkl"
 
 FP_KINDS = ("full0", "full180", "hdr0", "hdr180")
 
+# page_labels.csv sources a person stands behind; never overwritten by
+# bootstrap_labels.py and used as known form codes when clustering
+PROTECTED_SOURCES = ("human", "cluster_confirmed")
+TRUSTED_SOURCES = ("override",) + PROTECTED_SOURCES
+
 
 def key(file, page):
     return f"{file}|{page}"

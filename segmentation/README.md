@@ -79,7 +79,45 @@ python ingest.py            # 1. fingerprint + OCR every new page (incremental, 
 python bootstrap_labels.py  # 2. old cluster tags -> store/page_labels.csv, with automatic fixes
 python classify_roles.py    # 3. front / continuation / ignore + rotation for every page
 python cluster_fronts.py    # 4. cluster fronts only, OCR health check, split mixed clusters
+# label: open store/front_clusters/index.html, fill form_code / confirmed in store/front_clusters.csv
+python apply_cluster_labels.py  # 5. write confirmed cluster labels onto pages (page_labels.csv)
+python segment_records.py   # 6. one PDF per record -> ../../segmented_form/v2/ + manifest.csv, summary.json
 ```
+
+Form editions: some forms were printed in clearly different layouts (H-3:
+older layout with certificates on the front vs. a denser one with certificates
+on page 2; U-1A: 1969 vs. 1981). `cluster_fronts.py` looks for them in every
+form code and puts them at the top of the same review:
+
+- `index.html` step 1 shows each candidate edition side by side; the matching
+  `variants:<code>` row in `front_clusters.csv` takes yes (different layouts,
+  filed separately) or no (one form). Editions given the same name in that
+  row's form_code are merged, e.g. `A=old,B=old,C=new`.
+- Editions are proposed from the layout, then every page is re-assigned
+  using OCR words learnt per edition plus its nearest pages, so dark or
+  blurry scans are not filed by darkness (the row's `evidence` lists the
+  words and how many pages moved).
+- Clusters only need their form type confirmed (`H-3`); each page's
+  edition is decided on its own, and `variant_share` shows how a cluster's
+  pages divide. Writing `H-3_C` in form_code forces the whole cluster into
+  that edition.
+- `segment_records.py` files records of confirmed forms as `<code>_<edition>`
+  (`variant_margin` in the manifest shows how clear-cut the edition was).
+
+After changing the title rules in `forms.py`, `python ingest.py --recode`
+recomputes the title codes from the cached OCR text without re-running OCR.
+
+Measuring real accuracy (after labeling and segmenting):
+
+```
+python make_spotcheck.py    # stratified sample of 100 records -> ../../segmented_form/spotcheck/index.html
+# answer every record in the browser, press "Export CSV"
+python spotcheck_report.py path\to\spotcheck_results.csv   # per-form + weighted accuracy with 95% CIs
+```
+
+`segment_records.py` sorts records into `form_<code>/` only when the form
+code is confirmed, read from the page's own title, or comes from a cluster
+that passed the health check; everything else goes to `_needs_review/`.
 
 Files to review by hand:
 
