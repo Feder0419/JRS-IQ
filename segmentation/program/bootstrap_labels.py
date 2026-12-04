@@ -26,6 +26,7 @@ Usage:
 """
 import argparse
 from collections import Counter, defaultdict
+from pathlib import Path
 
 import stage2_segment as s2
 import store
@@ -75,6 +76,16 @@ def main():
     ap.add_argument("--clusters", default=str(here / "discovery_full" / "page_clusters.pkl"))
     ap.add_argument("--overrides", default=str(here / "discovery_full" / "page_overrides.csv"))
     args = ap.parse_args()
+
+    missing = [p for p in (args.labels, args.clusters) if not Path(p).exists()]
+    if missing:
+        # the old tags only seed the library; page_labels.csv (in git) already holds the result
+        if store.LABELS_CSV.exists():
+            print(f"not found: {', '.join(missing)}\n"
+                  f"keeping the existing {store.LABELS_CSV.name} as it is (bootstrap skipped)")
+            return
+        raise SystemExit(f"not found: {', '.join(missing)}, and no {store.LABELS_CSV} either - "
+                         "pull them from git, or run stage1_discover.py and tag its clusters first")
 
     tags = s2.load_labels(args.labels)
     by_page = s2.load_page_clusters(args.clusters)
