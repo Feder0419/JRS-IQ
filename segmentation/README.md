@@ -85,6 +85,12 @@ python stage2.py            # steps 5-6 + spot-check page -> ../../segmented_for
 python final_report.py      # accuracy report (finds spotcheck_results.csv in Downloads)
 ```
 
+Clusters holding several forms are confirmed as `mixed` (or as a list such
+as `154-A, U-1A, U-1`). `stage2.py` then pauses with a page-by-page review
+(`store/page_review/index.html` + `store/page_review.csv`; any code, `other`,
+`continuation` or `ignore`) and continues once every page is filled in. A
+list of editions of one form (`H-3_A, H-3_B`) simply means that form.
+
 `stage1.py --recode` skips OCR after editing the title rules in forms.py;
 `--help` on each lists the other options. The individual steps:
 

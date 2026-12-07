@@ -11,7 +11,10 @@ or be:
   code + edition     H-3_C - forces every page of the cluster into that
                      edition; only for overruling the per-page decision, and
                      kept only if that form's variants:<code> row is yes
-  mixed              several forms - nothing is written, pages stay pending
+  a list             "H-3_A, H-3_B" - editions of one form: same as H-3;
+                     "154-A, U-1A, U-1" - several forms: same as mixed
+  mixed              several forms - nothing is written; the pages go to the
+                     page-by-page review (make_page_review.py)
   continuation       the cluster is not front pages - role changed
   ignore             likewise
 
@@ -22,6 +25,10 @@ Pages are skipped (and listed) where:
   - their own title OCR / override names a different code - the page-level
     evidence wins and the disagreement is printed for a look
 
+Then the filled rows of store/page_review.csv (the page-by-page review of
+mixed clusters) are written with source "human": form_code, or the guess
+when form_code is blank, for every row with confirmed = yes.
+
 Because the result is stored per page, re-clustering later keeps it.
 Afterwards run classify_roles.py (if any roles changed) and segment_records.py.
 
@@ -29,6 +36,7 @@ Usage:
     python apply_cluster_labels.py [--include-outliers]
 """
 import argparse
+import re
 from collections import Counter
 
 import store
@@ -38,6 +46,26 @@ from forms import base_code, canon_code
 
 YES = {"yes", "y", "1", "true", "x", "ok", "是", "对"}
 NOT_FRONT = {"continuation", "ignore"}
+PAGE_REVIEW_CSV = store.STORE / "page_review.csv"
+
+
+def cluster_value(c):
+    """What a confirmed cluster row asks for: a code, "mixed", "continuation",
+    "ignore" or "" (nothing usable). A list of codes is one form if they are
+    all editions of it ("H-3_A, H-3_B" -> "H-3"), otherwise mixed."""
+    typed = (c.get("form_code") or "").strip()
+    # an accepted suggestion names the type only; editions are per page
+    value = typed or (base_code(c["suggested_code"]) if c.get("suggested_code") else "")
+    parts = [x.strip() for x in re.split(r"[,;/]+", value) if x.strip()]
+    if len(parts) > 1:
+        bases = {base_code(x) for x in parts}
+        return bases.pop() if len(bases) == 1 else "mixed"
+    return value
+
+
+def is_mixed(c):
+    return (c.get("row_type", "cluster") == "cluster" and (c.get("confirmed") or "").strip().lower() in YES
+            and cluster_value(c).lower() == "mixed")
 
 
 def main():
@@ -58,9 +86,7 @@ def main():
 
     done, skipped, conflicts, role_changes = Counter(), Counter(), [], 0
     for c in clusters:
-        typed = (c.get("form_code") or "").strip()
-        # an accepted suggestion names the type only; editions are per page
-        value = typed or (base_code(c["suggested_code"]) if c["suggested_code"] else "")
+        value = cluster_value(c)
         cid = c["cluster_id"]
         if not value:
             print(f"cluster {cid}: confirmed but no form_code and no suggested_code - skipped")
@@ -99,9 +125,36 @@ def main():
             lab.update(role="front", form_code=code, source="cluster_confirmed", note=note)
             done[code] += 1
 
+    # page-by-page review of mixed clusters: a person looked at each page
+    page_done, page_open = Counter(), 0
+    for r in store.read_csv(PAGE_REVIEW_CSV) if PAGE_REVIEW_CSV.exists() else []:
+        if (r.get("confirmed") or "").strip().lower() not in YES:
+            page_open += 1
+            continue
+        value = (r.get("form_code") or "").strip() or (r.get("guess") or "").strip()
+        key = (r["file"], int(r["page"]))
+        if not value or key not in labels:
+            page_open += 1
+            continue
+        lab = labels[key]
+        note = "page review" + (f": {r['notes'].strip()}" if (r.get("notes") or "").strip() else "")
+        if value.lower() in NOT_FRONT:
+            lab.update(role=value.lower(), form_code="", source="human", note=note)
+            role_changes += 1
+        else:
+            code = canon_code(value)
+            if "_" in code and decisions.get(base_code(code), ("", {}))[0] != "yes":
+                code = base_code(code)
+            lab.update(role="front", form_code=code, source="human", note=note,
+                       rotation=r.get("rotation") or lab["rotation"])
+        page_done[value if value.lower() in NOT_FRONT else canon_code(value)] += 1
+
     rows = sorted(labels.values(), key=lambda r: (r["file"], int(r["page"])))
     store.write_csv(store.LABELS_CSV, rows, FIELDS)
     print(f"{len(clusters)} confirmed clusters applied to {sum(done.values())} pages: {dict(done)}")
+    if page_done or page_open:
+        print(f"page review: {sum(page_done.values())} pages applied {dict(page_done)}, "
+              f"{page_open} not confirmed yet")
     if skipped:
         print(f"skipped: {dict(skipped)}")
     for f, p, cid, code, own, src in conflicts[:30]:
