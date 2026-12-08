@@ -17,6 +17,7 @@ from pathlib import Path
 from PIL import Image
 
 import field_extraction as fe
+from field_crops import locate_field_crops
 
 TARGETS = Path(__file__).with_name("crop_targets.json")
 
@@ -44,7 +45,7 @@ def main():
             w, h = im.size
         rows = fe.group_into_rows(boxes)
         found, _ = fe.extract_fields(rows)
-        located = fe.locate_field_crops(rows, found, w, h, fe.fuzzy_contains, fe.value_ok)
+        located = locate_field_crops(rows, found, w, h, fe.fuzzy_contains, fe.value_ok)
         for field, target in fields.items():
             total += 1
             region = located.get(field)

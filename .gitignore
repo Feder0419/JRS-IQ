@@ -32,3 +32,6 @@ env/
 # Generated OCR outputs
 OCR/output/
 OCR/pdfs_to_process/
+# secrets such as API keys: never commit
+.env
+*.env

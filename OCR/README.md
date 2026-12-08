@@ -97,25 +97,9 @@ python field_extraction.py test_images          # existing PNGs, used as-is
      a crop (`crop_kind` `template:<name>`); the page-level `form_template` in the
      output says which template matched (a PDF's merged entry lists one per page
      under `form_templates`).
-   - **Unknown form, or no match**: the crop is placed from keywords
-     (`field_crops.py`):
-   - A keyword only counts if it looks like a label: it starts its text box or
-     the box is short. A sentence that merely contains "National Board" or
-     "furnished for" is ignored.
-   - Labels ("Year Built 1971") get a zone to their right; captions
-     ("(Mfrs. Serial No.)") get a zone above them, because on these forms the
-     caption is printed under the filled-in value. Zones are generous, so
-     handwriting that sits off the line is still inside.
-   - Of the zones that contain something shaped like the value, the top-most is
-     used: the report's own data sits above the certificates further down, and
-     a repeated "Date" lower on the page is not picked over the first one.
-   - Keyword hits on the same line are combined (label plus caption, or a
-     neighbouring caption when one is garbled).
-   - If no keyword is found there is **no crop** (`crop_file` is null) and the
-     model should be given the whole page for that field. `crop_kind` says how
-     trustworthy a crop is: `label`, `caption`, `label+caption` (a value-shaped
-     box was inside), `keyword_only` (keyword found but no readable value, e.g.
-     handwriting), `value_only` (no keyword, only a pattern match).
+   - **Unknown form, or no match**: no crop is made (`crop_file` is null); use
+     the whole document. Keyword-placed crops were dropped from the pipeline as
+     too inconsistent.
 8. **Review**: fields with confidence below 0.75, found only by the regex
    fallback, or failing a sanity check are flagged. If `ANTHROPIC_API_KEY` is set
    they also get a second opinion from the LLM verifier, which looks at the same
@@ -147,7 +131,7 @@ can still have `rejected` boxes, so a second reader can be pointed at them.
 | `llm_verify.py` | Vision-LLM second opinion on low-confidence fields |
 | `form_templates.py` | Lines a page up with a known form type and returns its field rectangles (see step 7) |
 | `form_templates/` | `templates.json` (where each field sits on each form type) and one exemplar image per template |
-| `field_crops.py` | Keyword-based crop placement, used when no template matches (see step 7) |
+| `field_crops.py` | Retired keyword-based crop placement; no longer used by the pipeline (only by `crop_eval.py`) |
 | `crop_eval.py` | Checks that every crop fully contains its hand-marked target in `crop_targets.json` |
 | `crop_targets.json` | Hand-marked rectangle (label/value/caption) each crop must contain, for the sample reports |
 | `evaluate.py` | Scores a pipeline output JSON against `ground_truth.json` |
@@ -170,16 +154,10 @@ can still have `rejected` boxes, so a second reader can be pointed at them.
   Field crops are saved either way.
 - Form templates exist for H-3 (front in two layouts, back, certificates page),
   P-3, 154-A, P-2 (front, back) and U-1A (1969 front; 1981 front and back). A page
-  that matches none (a new form type or layout, or a very degraded scan) falls back
-  to keyword crops, and pages must already be upright. Each template was drawn from
+  that matches none (a new form type or layout, or a very degraded scan) gets no
+  crops: use the whole document. Pages must already be upright. Each template was drawn from
   one exemplar page, and the 1981 U-1A front has had no independent test page.
   Add a template for each new layout (see `form_templates/templates.json`).
-- Crops placed from keywords are only as good as keyword finding: a field whose label and caption
-  OCR both garbled gets no crop at all (the model then reads the full page).
-  `python crop_eval.py <output folder>` checks the crops of the sample reports
-  against `crop_targets.json` (27/27 contain their whole target, averaging about
-  4% of the page). Like the extraction rules, the crop rules were tuned on only 3
-  reports, so mark targets for new ones before trusting that number.
 - Before enabling it, check the model name hardcoded in `llm_verify.py`
   (`claude-sonnet-5`) is a valid model ID. The call also has no error handling
   yet, so an API failure would stop the run.

@@ -31,7 +31,6 @@ from pathlib import Path
 
 from PIL import Image
 
-from field_crops import locate_field_crops
 from form_templates import match_page
 from field_dictionary import ALIAS_FUZZ_RATIO, FIELD_CONFIDENCE_THRESHOLD, FIELDS, KNOWN_WORDS
 from llm_verify import verify_field
@@ -754,27 +753,22 @@ def value_ok(spec: dict, text: str) -> bool:
     return find_value(spec, re.compile(spec["pattern"], re.IGNORECASE), text) is not None
 
 
-def save_field_crops(image_path: Path, rows: list[list[OcrBox]], found: dict) -> tuple[dict, dict]:
+def save_field_crops(image_path: Path) -> tuple[dict, dict]:
     """
     Save a small image of every located field to field_crops/<page>__<field>.png
     and return ({field: {crop_file, crop_box, crop_kind}}, form_template_info).
     These crops, not the whole page, are what a vision model should be sent.
 
-    If the page is lined up with a known form type (form_templates/), that form's
-    field rectangles are used and only those fields get a crop (a field the form
-    does not have on this page gets none). Otherwise the crop is placed from the
-    keywords OCR found. A field with no crop is left for the model to find on the
-    full page.
+    Crops come only from the form templates: if the page is lined up with a known
+    form type (form_templates/), that form's field rectangles are used. A page of
+    any other form, or a field its form does not have on this page, gets no crop;
+    use the whole document for those.
     """
     FIELD_CROPS_DIR.mkdir(parents=True, exist_ok=True)
     saved = {}
     with Image.open(image_path) as page:
         template = match_page(page)
-        if template["template"]:
-            located = template["fields"]
-        else:
-            located = locate_field_crops(rows, found, page.width, page.height, fuzzy_contains, value_ok)
-        for field_name, crop in located.items():
+        for field_name, crop in template["fields"].items():
             path = FIELD_CROPS_DIR / f"{image_path.stem}__{field_name}.png"
             page.crop(tuple(crop["box"])).save(path)
             saved[field_name] = {
@@ -912,7 +906,7 @@ def process_document(ocr: PaddleOCR, image_path: Path) -> dict:
     boxes_file = save_ocr_boxes(image_path, ocr_boxes)
     rows = group_into_rows(ocr_boxes)
     extracted, rejected = extract_fields(rows)
-    crops, form_template = save_field_crops(image_path, rows, extracted)
+    crops, form_template = save_field_crops(image_path)
     no_crop = {"crop_file": None, "crop_box": None, "crop_kind": None}
 
     # "escalate" means a person should look at this page; the reasons say why.

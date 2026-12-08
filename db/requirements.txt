@@ -1,1 +1,6 @@
 pymongo
+# to store snippet images (already installed with the OCR pipeline):
+pillow
+pymupdf
+opencv-python
+numpy

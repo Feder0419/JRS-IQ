@@ -1,8 +1,8 @@
 # Filings database (MongoDB, very simple)
 
-Stores what the OCR pipeline read from each scanned PDF, and marks every field that needs a
-person to check it. One document per PDF; images are not stored (only the file name and, if
-present, the path of the field's snippet image).
+Stores what the pipeline (Gemini, with PaddleOCR as backup) read from each scanned PDF, and
+marks every field that needs a person to check it. One document per PDF. The only images stored
+belong to records needing review: snippets of the flagged fields, or the whole document.
 
 ## Setup
 
@@ -25,7 +25,9 @@ client where the CA certificate is: `set MONGODB_TLS_CA_FILE=C:\mongodb\certs\ca
 ```
 python filings_db.py load --dry-run      # show what would be stored and what is flagged; no server needed
 python filings_db.py load                # load OCR/output/field_index.json (or pass another file)
-python filings_db.py review              # list every field that needs review
+python filings_db.py review              # fields that need review (add --all for low-priority too)
+python filings_db.py snippets            # save snippets / attached documents to db/review_snippets/
+python filings_db.py load --pdfs FOLDER  # where the original documents are (default ../OCR/pdfs_to_process)
 python filings_db.py resolve DOC FIELD 47508   # a person checked it: store 47508 and clear the flag
 python filings_db.py resolve DOC FIELD         # ...or just confirm the stored value
 python test_filings_db.py                # checks the logic without a server
@@ -45,29 +47,55 @@ fields:
   <one entry for each of the nine fields: form_number, report_date, year_built, boiler_no,
    serial_no, national_board_no, manufactured_by, manufactured_for, material_spec>
     value          what we currently believe (a person's value once resolved)
-    ocr_value      what the pipeline originally read (kept after a person resolves it)
+    ocr_value      what PaddleOCR read (null if it did not run); for older files, the first reading
     confidence     0-1, absent for hand-entered values
-    source         label | pattern_fallback | review
+    source         which reading `value` is: gemini | paddleocr | both | review
+                   (older files: label | pattern_fallback | review)
+    pipeline_status  agreed | gemini_only | review_required | not_found
+    readings       gemini {value, confidence} and paddleocr {value, confidence, ran},
+                   kept side by side so a reviewer can compare them
     needs_review   true if a person should check this field
     review_reasons why, e.g. ["low confidence (0.53)"], ["no value read"], ["reviewer was unsure"]
     reviewed       true once a person has checked it
     note           a reviewer's note, if any
     crop_file      path of the snippet image for this field, if the pipeline made one
+    snippet        the image itself (PNG): flagged fields of forms that have a template
+document_issues  problems with the whole document, e.g. "Gemini batch failed: ..."
+attachment     {filename, type, data}: the whole document, when a flagged field has no snippet
 pages, meta    page images read, when and from which file it was loaded
 ```
 
-## When a field is flagged
+## When human review is needed
 
-- no value was read
+**Priority.** Only problems with `national_board_no`, `boiler_no`, `serial_no` and
+`manufactured_for` (customer name and address) put a record in the review queue
+(`needs_review`, `review_fields`). Problems with the other fields are still recorded on the field
+(`review_priority: "low"`, `low_priority_fields`) and listed by `review --all`.
+
+A field has a problem if:
+
+- no value was read, or only PaddleOCR could read it
 - confidence is below 0.75
-- the value was found by pattern only (its label was not found)
-- the pipeline's own checks complained (for example boiler and serial numbers differ, or a
-  year is not plausible)
-- in a hand-reviewed file: the reviewer marked it "needs human" or "unsure"
+- Gemini and PaddleOCR disagree **and** Gemini is unsure (otherwise Gemini's value is taken)
+- the value does not have the right shape (`FORMATS` in `filings_db.py`): a board number must be a
+  number everywhere; stricter shapes apply only to Rite Engineering H-3 reports
+- boiler and serial numbers differ (on these forms they are the same number)
+- in a hand-reviewed file, the reviewer marked it "needs human" or "unsure"
 
-A field a person has already confirmed or corrected is not flagged. Loading again is safe:
-documents are replaced by file name (no duplicates), and a field resolved in the database with
-`resolve` is not overwritten by fresh OCR output.
+When Gemini gives no boiler number, its serial number is used (`filled_from: "serial_no"`).
+
+Fields a person has confirmed or corrected are not flagged. Loading again is safe: records are
+replaced by file name (no duplicates), and resolved fields are not overwritten by fresh output.
+
+## Snippets and attached documents
+
+Only records needing review (a high-priority problem) hold files.
+
+- **Form with a template** (H-3, P-3, 154-A, P-2, U-1A): each flagged field gets its own snippet.
+- **Form without a template**, or a flagged field the template does not cover: the whole original
+  document is attached to the record (once), up to 12 MB.
+
+Keyword-placed crops are not used. The loader needs the original documents (`--pdfs`).
 
 ## Know this
 
@@ -78,4 +106,4 @@ documents are replaced by file name (no duplicates), and a field resolved in the
   (TLS, schema validation) is parked outside the repo.
 - The current `OCR/output/field_index.json` is the hand-reviewed file and has no form number, so
   `form_number` shows as "no value read" for those documents.
-- The server connection has not been tested from here (only the logic, with a fake collection).
+- Tested against a local MongoDB 8.0 server without TLS. TLS and hosted databases are untested.
