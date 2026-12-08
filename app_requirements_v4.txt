@@ -1,0 +1,175 @@
+Streamlit GUI requirements v4 for the Segmentation and Extraction workflows
+
+Purpose
+-------
+Create a simple local Streamlit application that guides a user through the PDF
+segmentation and OCR extraction workflows in the recommended order. The app is
+an operator interface; it should not replace the existing Python scripts or
+silently change their behavior.
+
+Project layout assumptions
+--------------------------
+- The app is run from the project root.
+- Segmentation code is under Segmentation/segmentation/program.
+- Segmentation input PDFs belong in Segmentation/pdf.
+- Segmentation outputs belong under Segmentation/segmented_form.
+- Extraction code is under Extraction/OCR.
+- Extraction input PDFs belong in Extraction/OCR/pdfs_to_process.
+- Extraction results belong under Extraction/OCR/output.
+
+General behavior
+----------------
+1. Use pathlib and paths relative to the app file, not hard-coded absolute paths.
+2. Use subprocess.Popen with a visible command and working directory. Stream
+   combined stdout and stderr into the page while the script runs, then show
+   the exit code and elapsed time.
+3. Do not delete or overwrite files without an explicit user action. If a script
+   itself overwrites an output directory, warn the user before running it.
+4. Keep the app usable on Windows and launch scripts through the same Python
+   interpreter that launches Streamlit (sys.executable).
+5. Show the current existence/status of important input, store, review, and
+   output files.
+6. Preserve hand-edited review values when regenerating derived files where the
+   underlying script already supports preservation.
+
+Segmentation UI
+---------------
+Provide an ordered workflow with buttons for:
+
+1. stage1_discover.py
+   - Scan the PDFs and create discovery_full/.
+   - Show a warning that labels_template.csv must be reviewed before continuing.
+2. ingest.py
+   - Fingerprint and OCR pages incrementally.
+3. bootstrap_labels.py
+   - Create/update store/page_labels.csv and store/label_fixes.csv.
+4. classify_roles.py
+   - Create/update store/roles.csv and store/role_review.csv.
+5. cluster_fronts.py
+   - Create/update store/front_clusters.csv, front_pages.csv, index.html,
+     and the cluster image folders.
+6. apply_cluster_labels.py
+   - Apply confirmed cluster labels to page_labels.csv.
+7. segment_records.py
+   - Create one PDF per record under segmented_form/v2 by default.
+8. make_spotcheck.py
+   - Create the browser-based spot-check package.
+9. spotcheck_report.py
+   - Accept a user-selected spot-check CSV and generate the report.
+
+The app should display the recommended next step and allow advanced users to
+run a step out of order after acknowledging a warning.
+
+PDF transfer UI
+---------------
+- Provide a multi-file Streamlit uploader restricted to .pdf.
+- Save uploaded PDFs to Segmentation/pdf.
+- Refuse duplicate names by default, with an explicit replace checkbox.
+- Display the PDFs already present in Segmentation/pdf.
+- Provide a separate optional action to copy selected segmented PDFs into the
+  flat Extraction/OCR/pdfs_to_process directory. Extraction currently does not
+  recursively search nested form directories.
+
+Manual review UI
+---------------
+Provide a separate review panel for each important human-reviewed artifact:
+
+- discovery_full/page_overrides.csv: editable table; offer a starter template
+  when the file does not exist.
+- store/label_fixes.csv: readable review table; allow editing only if desired,
+  but make clear that page_labels.csv is the file to use for overrides.
+- store/page_labels.csv: editable page-level labels. Saving a row manually must
+  preserve or set source=human for the edited row.
+- store/role_review.csv: readable table with links/previews to the related page
+  where practical; explain that corrections belong in page_labels.csv.
+- store/front_clusters.csv: editable form_code, confirmed, and notes columns.
+- store/front_clusters/index.html: render or open a review preview in the app,
+  with links/previews for cluster thumbnails and full-size images.
+- Extraction/OCR/output/field_index.json and field_index.csv: editable field
+  review interface for value, review_status, uncertain, and note, with JSON
+  validation before saving.
+- Extraction/OCR/output/field_crops and pdf_pages: image preview for selected
+  document and field.
+
+File editing rules
+------------------
+- CSV editing should use st.data_editor and preserve the original column order.
+- Save to a temporary file and replace the target only after successful write.
+- Before saving, validate required columns for each known CSV.
+- For page_labels.csv, edited rows should be marked human so later automated
+  steps do not overwrite them.
+- JSON editing should parse/validate before writing and show a diff or a clear
+  success message.
+- Show the last saved timestamp and a reload button.
+
+Extraction UI
+-------------
+- Let the user choose the Extraction input directory or one PDF.
+- Show the configured output directory.
+- Provide checkboxes for --denoise and --invert.
+- Show a warning that GEMINI_API_KEY is required by the current extraction code.
+- Provide a button for field_extraction.py with streamed/captured logs.
+- Provide field-level review of flagged and low-confidence values.
+
+Optional database UI
+--------------------
+The first draft may expose buttons for:
+- filings_db.py load --dry-run
+- filings_db.py load
+- filings_db.py review
+
+Do not make MongoDB startup automatic. Display a clear message that mongod must
+already be running before database operations.
+
+Acceptance criteria for the first draft
+----------------------------------------
+- `streamlit run streamlit_pipelin_app_v4.py` starts without import errors.
+- The app discovers both workflows relative to its own location.
+- A user can upload PDFs into Segmentation/pdf.
+- Each major script has a button, command preview, and output log.
+- At least the key CSV files can be edited and saved in the app.
+- The app can display review images and the generated HTML review pages.
+- The app does not run a script automatically merely because a file was edited.
+- Syntax compilation succeeds with `python -m py_compile streamlit_pipelin_app_v4.py`.
+
+
+Changes from v1
+----------------
+- Do not display a sidebar containing the project root or Python executable.
+- Set the Segmentation PDF uploader's per-file limit to 10240 MB (10 GB).
+- Keep the PDF uploader's duplicate-file protection and explicit replacement option.
+- Remove every review/output component after the front-cluster index.html preview
+  for now; the v2 Segmentation review panel should stop at index.html.
+- Preserve all other v1 behavior and workflow buttons.
+
+
+
+Changes from v2
+----------------
+- Keep all v2 behavior unchanged.
+- After the Segmentation PDF uploader, add a Quick start section near the top of
+  the Segmentation page with buttons for stage1.py, stage2.py, and final_report.py.
+- Place the front_clusters.csv editor and front_clusters/index.html preview after
+  the stage1.py button and before the stage2.py button.
+- Place the generated segmented_form/spotcheck/index.html preview and an
+  uploader for the exported spotcheck_results.csv after stage2.py and before
+  final_report.py. Keep the dedicated Open spot check in browser button.
+- The final_report.py button should pass the uploaded CSV path when one is supplied;
+  otherwise it may use final_report.py's normal newest-file discovery behavior.
+- Do not change the existing PDF uploader, other workflow buttons, or remaining
+  review components from v2.
+
+
+Changes from v3
+---------------
+- Remove the subtitle below the app title.
+- Keep the Quick-start spotcheck index.html preview, its Open spot check in
+  browser button, and the exported spotcheck_results.csv uploader.
+- Do not show a separate index.html heading or generic Open in browser button
+  around that preview; retain only the Quick-start spot check heading and its
+  dedicated browser button.
+- Remove the Initial cluster labels editor from Segmentation review files.
+- Keep the front-cluster index.html preview and its Open in browser button.
+- Preserve all other v3 behavior, including live terminal output while Python
+  scripts run.
+

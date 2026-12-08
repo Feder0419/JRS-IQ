@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Segmentation Spot Check</title>
+<style>
+  :root { --bg:#f6f6f4; --card:#fff; --ink:#1b1b1b; --muted:#6b6b6b; --line:#ddd;
+          --ok:#1a7f37; --bad:#c0392b; --accent:#2457c5; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.45 system-ui, sans-serif; }
+  header { position:sticky; top:0; z-index:2; background:var(--card); border-bottom:1px solid var(--line);
+           padding:10px 16px; display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+  header h1 { font-size:16px; margin:0 12px 0 0; }
+  .bar { flex:1; min-width:160px; height:8px; background:#e6e6e6; border-radius:4px; overflow:hidden; }
+  .bar span { display:block; height:100%; background:var(--ok); width:0; }
+  button { font:inherit; padding:6px 12px; border:1px solid var(--line); border-radius:6px; background:#fff; cursor:pointer; }
+  button.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  main { max-width:1200px; margin:0 auto; padding:16px; }
+  .help { color:var(--muted); margin:0 0 16px; }
+  .rec { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px 14px; margin-bottom:16px; }
+  .rec.done { border-left:5px solid var(--ok); }
+  .rec h2 { font-size:15px; margin:0 0 4px; }
+  .meta { color:var(--muted); font-size:13px; margin-bottom:8px; }
+  .claim { font-weight:600; }
+  .pages { display:flex; gap:8px; overflow-x:auto; padding-bottom:6px; }
+  figure { margin:0; flex:0 0 auto; width:260px; }
+  figure img { width:100%; border:2px solid var(--ok); border-radius:4px; cursor:zoom-in; display:block; }
+  figure.ctx img { border:2px dashed #aaa; opacity:.55; }
+  figcaption { font-size:12px; color:var(--muted); text-align:center; }
+  .q { margin:8px 0 0; }
+  .q b { display:inline-block; min-width:150px; }
+  .q label { margin-right:14px; white-space:nowrap; cursor:pointer; }
+  input[type=text] { font:inherit; padding:3px 6px; border:1px solid var(--line); border-radius:4px; }
+  .notes { width:100%; margin-top:8px; }
+  #zoom { position:fixed; inset:0; background:rgba(0,0,0,.85); display:none; align-items:center; justify-content:center; z-index:5; }
+  #zoom img { max-width:96vw; max-height:96vh; background:#fff; }
+  @media (max-width:600px) { figure { width:70vw; } .q b { display:block; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Spot check</h1>
+  <span id="count"></span>
+  <div class="bar"><span id="fill"></span></div>
+  <button id="next">Next unanswered</button>
+  <button id="only">Show unanswered only</button>
+  <button class="primary" id="export">Export CSV</button>
+</header>
+<main>
+  <p class="help">For each record: green-bordered pages are the record as it was written out (rotation applied);
+  the faded dashed pages are the page just before and just after it in the source file, to judge whether the record
+  starts and ends in the right place. Click a page to enlarge. Answers save in this browser automatically;
+  press <b>Export CSV</b> when finished and give the file to <code>spotcheck_report.py</code>.</p>
+  <div id="list"></div>
+</main>
+<div id="zoom"><img alt=""></div>
+<script>
+const DATA = /*DATA*/null;
+const STORE_KEY = "spotcheck-" + DATA.seed + "-" + DATA.items.length + "-" + DATA.items[0].key;
+let answers = {};
+try { answers = JSON.parse(localStorage.getItem(STORE_KEY) || "{}"); } catch (e) { answers = {}; }
+const save = () => { try { localStorage.setItem(STORE_KEY, JSON.stringify(answers)); } catch (e) {} };
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const isUncl = it => it.stratum === "_unclassified";
+function complete(it) {
+  const a = answers[it.key] || {};
+  if (isUncl(it)) return !!a.excluded_ok;
+  return !!(a.boundary && a.form && a.orientation && (a.form !== "wrong" || a.actual_form));
+}
+
+function radios(it, field, opts) {
+  const a = answers[it.key] || {};
+  return opts.map(([v, label]) =>
+    `<label><input type="radio" name="${field}-${it.n}" data-key="${esc(it.key)}" data-field="${field}" value="${v}"` +
+    `${a[field] === v ? " checked" : ""}> ${label}</label>`).join("");
+}
+
+function card(it) {
+  const a = answers[it.key] || {};
+  const pages = it.pages.map(p => p.ctx
+    ? `<figure class="ctx"><img src="${p.img}" loading="lazy" alt=""><figcaption>p${p.page} · page ${p.ctx} (not in record)</figcaption></figure>`
+    : `<figure><img src="${p.img}" loading="lazy" alt=""><figcaption>p${p.page}</figcaption></figure>`).join("");
+  const claim = isUncl(it) ? "left out of every form (_unclassified)"
+    : it.stratum === "_needs_review" ? `form not confirmed - system guess: ${esc(it.form_type)}`
+    : `filed as ${esc(it.form_type)}`;
+  let qs;
+  if (isUncl(it)) {
+    qs = `<div class="q"><b>Correctly left out?</b>${radios(it, "excluded_ok",
+      [["yes","yes - blank / junk / not part of a form"],["no","no - it belongs to a form"]])}</div>`;
+  } else {
+    qs = `<div class="q"><b>Record boundaries</b>${radios(it, "boundary",
+      [["correct","correct"],["missing","missing page(s)"],["extra","extra page(s)"],["both","both / other"]])}</div>
+      <div class="q"><b>Form type</b>${radios(it, "form",
+      [["correct", it.stratum === "_needs_review" ? "guess is right" : "correct"],["wrong","wrong"],["unsure","can't tell"]])}
+      <input type="text" placeholder="actual form, e.g. P-3" data-key="${esc(it.key)}" data-field="actual_form" value="${esc(a.actual_form || "")}"></div>
+      <div class="q"><b>Orientation</b>${radios(it, "orientation",
+      [["ok","every page upright"],["bad","a page is upside down / sideways"]])}</div>`;
+  }
+  return `<section class="rec${complete(it) ? " done" : ""}" id="rec-${it.n}">
+    <h2>#${it.n} <span class="claim">${claim}</span></h2>
+    <div class="meta">${esc(it.file)} · pages ${it.first_page}-${it.last_page} · tier ${esc(it.tier)} ·
+      <a href="${esc(it.pdf)}" target="_blank">open output PDF</a></div>
+    <div class="pages">${pages}</div>${qs}
+    <input type="text" class="notes" placeholder="notes (optional)" data-key="${esc(it.key)}" data-field="notes" value="${esc(a.notes || "")}">
+  </section>`;
+}
+
+let onlyOpen = false;
+function render() {
+  const items = DATA.items.filter(it => !onlyOpen || !complete(it));
+  document.getElementById("list").innerHTML = items.map(card).join("");
+  progress();
+}
+function progress() {
+  const n = DATA.items.filter(complete).length;
+  document.getElementById("count").textContent = `${n} / ${DATA.items.length} answered`;
+  document.getElementById("fill").style.width = (100 * n / DATA.items.length) + "%";
+}
+
+document.addEventListener("change", e => {
+  const el = e.target, key = el.dataset.key;
+  if (!key) return;
+  answers[key] = answers[key] || {};
+  answers[key][el.dataset.field] = el.value.trim();
+  save();
+  const it = DATA.items.find(i => i.key === key);
+  document.getElementById("rec-" + it.n).classList.toggle("done", complete(it));
+  progress();
+});
+document.addEventListener("click", e => {
+  if (e.target.matches("figure img")) {
+    const z = document.getElementById("zoom");
+    z.querySelector("img").src = e.target.src;
+    z.style.display = "flex";
+  } else if (e.target.closest("#zoom")) {
+    document.getElementById("zoom").style.display = "none";
+  }
+});
+document.getElementById("next").onclick = () => {
+  const it = DATA.items.find(i => !complete(i));
+  if (it) { const el = document.getElementById("rec-" + it.n); if (el) el.scrollIntoView({behavior: "smooth"}); }
+};
+document.getElementById("only").onclick = e => {
+  onlyOpen = !onlyOpen;
+  e.target.textContent = onlyOpen ? "Show all" : "Show unanswered only";
+  render();
+};
+document.getElementById("export").onclick = () => {
+  const cols = ["n","key","stratum","file","first_page","last_page","form_type","tier",
+                "boundary","form","actual_form","orientation","excluded_ok","notes"];
+  const q = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
+  const rows = DATA.items.map(it => cols.map(c => q(c in it ? it[c] : (answers[it.key] || {})[c])).join(","));
+  const blob = new Blob(["﻿" + cols.join(",") + "\n" + rows.join("\n")], {type: "text/csv"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "spotcheck_results.csv";
+  a.click();
+};
+render();
+</script>
+</body>
+</html>
