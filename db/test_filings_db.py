@@ -55,8 +55,8 @@ def main():
           "a pattern-only guess is flagged, with both of its reasons")
     check(f["report_date"]["review_reasons"] == ["no value read"], "a missing value is flagged ('not found' not repeated)")
     check("same value as serial_no" in f["national_board_no"]["review_reasons"][0], "the pipeline's own reason is carried over")
-    check(doc["review_fields"] == ["serial_no", "national_board_no"], "only high-priority problems go in the review list")
-    check(doc["low_priority_fields"] == ["report_date", "year_built"], "other problems are listed as low priority")
+    check(doc["review_fields"] == ["report_date", "serial_no", "national_board_no"], "only high-priority problems go in the review list")
+    check(doc["low_priority_fields"] == ["year_built"], "other problems are listed as low priority")
     check(f["year_built"]["review_priority"] == "low" and not f["year_built"]["needs_review"], "a low-priority field does not ask for review")
     check(doc["needs_review"] is True, "document is flagged when a high-priority field is")
 
@@ -126,9 +126,32 @@ def main():
     d = report(serial_no=one("11804-R-1"), boiler_no=one("11804-R-1"), national_board_no=one("230"))
     check(not d["needs_review"], "the older serial style (11804-R-1) is accepted")
 
-    d = report(material_spec=gem(None, None, None, None, "none", "not_found"), report_date=one("5-31", 0.4))
-    check(not d["needs_review"] and set(d["low_priority_fields"]) == {"material_spec", "report_date"},
+    d = report(material_spec=gem(None, None, None, None, "none", "not_found"), year_built=one("1972", 0.4))
+    check(not d["needs_review"] and set(d["low_priority_fields"]) == {"material_spec", "year_built"},
           "missing or unsure low-priority fields do not send the report to review")
+
+    d = report(report_date=gem(None, None, None, None, "none", "not_found"))
+    check(d["review_fields"] == ["report_date"], "a missing report date is high priority")
+    d = report(report_date=one("5-31", 0.4))
+    check(d["review_fields"] == ["report_date"], "an unsure report date is high priority")
+
+    # the OCR code and this loader must agree on which fields are high priority
+    ocr_dir = str(db.OCR_DIR)
+    if ocr_dir not in sys.path:
+        sys.path.insert(0, ocr_dir)
+    import field_dictionary as fd
+    check(set(fd.HIGH_PRIORITY_FIELDS) == set(db.HIGH_PRIORITY), "OCR and database use the same high-priority fields")
+    backup = fd.backup_fields
+    check(backup(["material_spec", "year_built", "manufactured_by", "form_number"]) == [],
+          "missing low-priority fields do not run the backup reader")
+    check(backup(["serial_no"]) == ["serial_no"] and backup(["national_board_no"]) == ["national_board_no"]
+          and backup(["manufactured_for"]) == ["manufactured_for"] and backup(["report_date"]) == ["report_date"],
+          "each other high-priority field runs the backup reader")
+    check(backup(["boiler_no"]) == [], "a missing boiler number alone does not (the serial number is copied)")
+    check(backup(["boiler_no", "serial_no"]) == ["boiler_no", "serial_no"], "a missing boiler and serial number both do")
+    check(backup(["material_spec", "boiler_no", "report_date"]) == ["report_date"],
+          "low-priority and copyable fields are left out of what triggers it")
+    check(backup([]) == [], "nothing missing, no backup reader")
 
     d = report(manufactured_for=gem(None, None, None, None, "none", "not_found"))
     check(d["review_fields"] == ["manufactured_for"], "a missing customer is high priority")
@@ -186,7 +209,8 @@ def main():
         d = db.build_document({"document": sample.name, "fields": {}, "escalation_reasons": []}, Path("x"))
         db.attach_snippets(d, {}, Path("."), old)
         got = sum(1 for n in db.HIGH_PRIORITY if "snippet" in d["fields"][n])
-        check(got == 4 and "attachment" in d, f"a known form gets its high-priority snippets and the document ({got}/4)")
+        check(got == len(db.HIGH_PRIORITY) and "attachment" in d,
+              f"a known form gets its high-priority snippets and the document ({got}/{len(db.HIGH_PRIORITY)})")
     with tempfile.TemporaryDirectory() as tmp:
         import pymupdf
         unknown = Path(tmp) / "unknown_form.pdf"          # a blank page matches no template

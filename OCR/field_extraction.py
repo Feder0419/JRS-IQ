@@ -32,7 +32,8 @@ from pathlib import Path
 from PIL import Image
 
 from form_templates import match_page
-from field_dictionary import ALIAS_FUZZ_RATIO, FIELD_CONFIDENCE_THRESHOLD, FIELDS, KNOWN_WORDS
+from field_dictionary import (ALIAS_FUZZ_RATIO, FIELD_CONFIDENCE_THRESHOLD, FIELDS, HIGH_PRIORITY_FIELDS,
+                              KNOWN_WORDS, backup_fields)
 from llm_verify import verify_field
 from pdf_preprocess import pdf_to_pngs
 
@@ -1092,7 +1093,7 @@ def main():
         (OUTPUT_DIR / "gemini_batches" / "failed_documents.json").read_text(encoding="utf-8")
     )
 
-    # Do not initialize PaddleOCR unless Gemini misses a field.
+    # Do not initialize PaddleOCR unless Gemini misses a high-priority field.
     ocr = None
     all_results = []
 
@@ -1113,6 +1114,7 @@ def main():
         "gemini_failures_sha256": hashlib.sha256((batch_folder / "failed_documents.json").read_bytes()).hexdigest(),
         "denoise": args.denoise, "invert": args.invert,
         "gemini_confidence_threshold": args.gemini_confidence_threshold,
+        "paddle_runs_for": list(HIGH_PRIORITY_FIELDS),     # a changed rule must not reuse older checkpoints
     }
     progress_path = OUTPUT_DIR / "field_index_progress.json"
     if progress_path.exists():
@@ -1163,11 +1165,13 @@ def main():
             )
         ]
 
-        paddle_ran = bool(missing_fields)
+        # PaddleOCR is slow, so it runs only when a high-priority field is missing (see backup_fields).
+        needs_backup = backup_fields(missing_fields)
+        paddle_ran = bool(needs_backup)
         paddle_error = None
 
-        if missing_fields:
-            print(f"Gemini missing: {missing_fields}")
+        if needs_backup:
+            print(f"Gemini missing: {needs_backup}")
             print("Running PaddleOCR fallback...")
 
             # Initialize PaddleOCR only when needed.
@@ -1205,7 +1209,8 @@ def main():
                 merged = blank_document(doc_name)
 
         else:
-            print("All fields found. Skipping PaddleOCR.")
+            skipped = f" (not needed for: {missing_fields})" if missing_fields else ""
+            print(f"No high-priority field missing{skipped}. Skipping PaddleOCR.")
             merged = blank_document(doc_name)
 
         # Reset PaddleOCR warnings.

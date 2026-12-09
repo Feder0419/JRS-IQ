@@ -4,7 +4,7 @@ A very simple MongoDB store for the OCR pipeline's results.
 One document per scanned PDF (its _id is the PDF's file name), holding the nine fields that
 were read, with Gemini's and PaddleOCR's separate readings where the pipeline gives them.
 A record needs review only for problems with the high-priority fields (board, boiler and
-serial numbers, customer); problems with other fields are noted as low priority. Every field carries a `needs_review` flag and the reasons for it, so people can see
+serial numbers, customer, report date); problems with other fields are noted as low priority. Every field carries a `needs_review` flag and the reasons for it, so people can see
 what still has to be checked. The document itself has `needs_review` (true if any field does)
 and `review_fields` (which ones).
 
@@ -48,7 +48,8 @@ LOW_CONFIDENCE = 0.75   # same threshold the OCR pipeline uses
 
 # Only problems with these put a record in the review queue. Problems with other fields are
 # still recorded on the field, marked low priority.
-HIGH_PRIORITY = ("national_board_no", "boiler_no", "serial_no", "manufactured_for")
+# (OCR/field_dictionary.py HIGH_PRIORITY_FIELDS must list the same fields; the tests check that.)
+HIGH_PRIORITY = ("national_board_no", "boiler_no", "serial_no", "manufactured_for", "report_date")
 
 # Shapes a value must have. The first entry applies to every report; add stricter entries for
 # a manufacturer's form only after looking at its real numbers (board numbers elsewhere can be
