@@ -171,8 +171,12 @@ def main():
         db.attach_snippets(d, {}, Path("."), old)
         got = sum(1 for n in db.HIGH_PRIORITY if "snippet" in d["fields"][n])
         check(got == 4 and "attachment" not in d, f"a known form gets its high-priority snippets and no attachment ({got}/4)")
-    unknown = db.OCR_DIR / "pdfs_to_process" / "9.9.2583.0004.pdf"
-    if unknown.exists():
+    with tempfile.TemporaryDirectory() as tmp:
+        import pymupdf
+        unknown = Path(tmp) / "unknown_form.pdf"          # a blank page matches no template
+        with pymupdf.open() as pdf:
+            pdf.new_page()
+            pdf.save(unknown)
         d = db.build_document({"document": unknown.name, "fields": {}, "escalation_reasons": []}, Path("x"))
         db.attach_snippets(d, {}, Path("."), unknown.parent)
         check(not any("snippet" in d["fields"][n] for n in db.FIELD_NAMES) and "attachment" in d,

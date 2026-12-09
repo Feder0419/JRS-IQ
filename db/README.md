@@ -91,7 +91,7 @@ replaced by file name (no duplicates), and resolved fields are not overwritten b
 
 Only records needing review (a high-priority problem) hold files.
 
-- **Form with a template** (H-3, P-3, 154-A, P-2, U-1A): each flagged field gets its own snippet.
+- **Form with a template** (H-3, P-3, 154-A, P-2, U-1, U-1A, Columbia Boiler): each flagged field gets its own snippet.
 - **Form without a template**, or a flagged field the template does not cover: the whole original
   document is attached to the record (once), up to 12 MB.
 
