@@ -153,10 +153,12 @@ can still have `rejected` boxes, so a second reader can be pointed at them.
   nothing, so every low-confidence or fallback field is escalated to a human.
   Field crops are saved either way.
 - Form templates exist for H-3 (front in two layouts, back, certificates page),
-  P-3, 154-A, P-2 (front, back) and U-1A (1969 front; 1981 front and back). A page
+  P-3 (four front layouts), 154-A, P-2 (front, back), U-1 (front), U-1A (1969 front; 1981 front and back)
+  and the Columbia Boiler data report (front, back). A page
   that matches none (a new form type or layout, or a very degraded scan) gets no
   crops: use the whole document. Pages must already be upright. Each template was drawn from
-  one exemplar page, and the 1981 U-1A front has had no independent test page.
+  one exemplar page, and the 1981 U-1A front has had no independent test page
+  (U-1 has had only one).
   Add a template for each new layout (see `form_templates/templates.json`).
 - Before enabling it, check the model name hardcoded in `llm_verify.py`
   (`claude-sonnet-5`) is a valid model ID. The call also has no error handling

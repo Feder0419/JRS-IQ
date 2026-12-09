@@ -26,6 +26,8 @@ EXT_ROOT = ROOT / "Extraction"
 EXT_OCR = EXT_ROOT / "OCR"
 EXT_INPUT = EXT_OCR / "pdfs_to_process"
 EXT_OUTPUT = EXT_OCR / "output"
+sys.path.insert(0, str(EXT_ROOT / "db"))
+import db_view # noqa: E402
 
 
 def ensure_dirs() -> None:
@@ -169,32 +171,58 @@ def show_html(path: Path, height: int = 700, show_title: bool = True,
 
 
 def pdf_uploader() -> None:
-    st.subheader("Move PDFs into Segmentation/pdf")
-    st.caption(rel(SEG_PDF))
-    replace = st.checkbox("Allow replacing PDFs with the same name", key="replace_uploads")
-    files = st.file_uploader(
-        "Choose PDF files", type=["pdf"], accept_multiple_files=True,
-        max_upload_size=10240,
-        help="Each PDF may be up to 10 GB. Large uploads may take a long time."
-    )
-    if st.button("Save uploaded PDFs", disabled=not files, key="save_pdfs"):
-        saved = 0
-        skipped = []
-        for item in files or []:
-            target = SEG_PDF / Path(item.name).name
+    st.subheader("Choose PDFs for Segmentation")
+    source_text = st.text_input(
+        "Path to folder containing PDFs",
+        str(SEG_PDF),
+        key="seg_pdf_source_folder",
+        help="Enter a folder path on this computer. PDFs directly inside it will be copied into the project's Segmentation/pdf folder.",
+    ).strip()
+    if not source_text:
+        st.error("Enter a folder path.")
+        return
+    source = Path(source_text).expanduser()
+    if not source.is_absolute():
+        source = ROOT / source
+    try:
+        source = source.resolve(strict=True)
+    except OSError as exc:
+        st.error(f"Input folder not found: {exc}")
+        return
+    if not source.is_dir():
+        st.error("The input path must be a folder.")
+        return
+
+    st.caption(f"Source folder: {source}")
+    st.caption(f"PDFs are copied into the folder used by the Segmentation scripts: {rel(SEG_PDF)}. Only PDFs directly inside the source folder are included.")
+    files = sorted(p for p in source.iterdir() if p.is_file() and p.suffix.lower() == ".pdf")
+    st.write(f"PDFs found: {len(files)}")
+    same_folder = source == SEG_PDF.resolve()
+    replace = st.checkbox("Replace same-named PDFs in Segmentation/pdf", key="replace_uploads")
+    if st.button(
+        "Copy PDFs into Segmentation/pdf",
+        disabled=not files or same_folder,
+        key="copy_segmentation_folder_pdfs",
+    ):
+        SEG_PDF.mkdir(parents=True, exist_ok=True)
+        copied, skipped = 0, []
+        for item in files:
+            target = SEG_PDF / item.name
             if target.exists() and not replace:
                 skipped.append(item.name)
                 continue
-            target.write_bytes(item.getbuffer())
-            saved += 1
-        st.success(f"Saved {saved} PDF(s).")
+            shutil.copy2(item, target)
+            copied += 1
+        st.success(f"Copied {copied} PDF(s) into {rel(SEG_PDF)}.")
         if skipped:
             st.warning("Skipped existing files: " + ", ".join(skipped))
-    existing = sorted(SEG_PDF.glob("*.pdf"))
-    st.write(f"Current PDFs: {len(existing)}")
+    elif same_folder:
+        st.info("This is already the Segmentation input folder; its PDFs are ready to process.")
+
+    existing = sorted(p for p in SEG_PDF.iterdir() if p.is_file() and p.suffix.lower() == ".pdf") if SEG_PDF.exists() else []
+    st.write(f"PDFs in the active Segmentation input folder: {len(existing)}")
     if existing:
         st.dataframe(pd.DataFrame({"file": [p.name for p in existing], "size_mb": [round(p.stat().st_size / 1048576, 2) for p in existing]}), width="stretch")
-
 
 def copy_to_extraction() -> None:
     st.subheader("Copy segmented PDFs to Extraction")
@@ -315,12 +343,7 @@ def extraction_tab() -> None:
 
 
 def database_tab() -> None:
-    st.header("Optional MongoDB database")
-    st.info("MongoDB must already be running. The app does not start or stop mongod.")
-    script = EXT_ROOT / "db" / "filings_db.py"
-    for label, args in [("Dry-run load", ["load", "--dry-run"]), ("Load results", ["load"]), ("List fields needing review", ["review"])]:
-        if st.button(label, key=f"db_{label}"):
-            run_script(label, script, script.parent, args)
+    db_view.render()
 
 
 def main() -> None:
@@ -338,6 +361,7 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
 
 
 

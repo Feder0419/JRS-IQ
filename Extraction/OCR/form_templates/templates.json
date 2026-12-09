@@ -1,5 +1,5 @@
 {
-  "_note": "Where each field sits on each form type. 'exemplar' is a picture of one scan of the form (1500 px wide); 'fields' are [x1, y1, x2, y2] rectangles in that picture, covering the label, the value (handwriting included) and the caption printed under it, with a little room to spare. A page is lined up with the exemplar by form_templates.py, and these rectangles are moved to match. A field missing from 'fields' is not on that page of the form; a template with no fields marks a page we recognise that has none of the fields we collect. Add a form type by adding an entry and an exemplar image.",
+  "_note": "Where each field sits on each form type. 'exemplar' is a picture of one scan of the form (1500 px wide); 'fields' are [x1, y1, x2, y2] rectangles in that picture, covering the label, the value (handwriting included) and the caption printed under it, with a little room to spare. A page is lined up with the exemplar by form_templates.py, and these rectangles are moved to match. A field missing from 'fields' is not on that page of the form; 'min_inliers' (optional) raises the number of matching features needed for a template that resembles another form; a template with no fields marks a page we recognise that has none of the fields we collect. Add a form type by adding an entry and an exemplar image.",
   "templates": {
     "h3_front_b": {
       "form": "H-3",
@@ -134,6 +134,90 @@
       "exemplar": "p2_back.png",
       "fields": {
         "material_spec":     [105, 298, 615, 372]
+      }
+    },
+    "p3_front_b": {
+      "form": "P-3",
+      "description": "P-3 front page, 'Unit Identification / Identifying Nos.' layout (drum tables follow on this page; the date is not on it)",
+      "exemplar": "p3_front_b.png",
+      "fields": {
+        "form_number":       [225, 60, 1290, 100],
+        "manufactured_by":   [165, 150, 1470, 212],
+        "manufactured_for":  [165, 218, 1470, 278],
+        "boiler_no":         [735, 335, 1345, 398],
+        "serial_no":         [735, 335, 1345, 398],
+        "national_board_no": [680, 405, 1035, 470],
+        "year_built":        [1040, 405, 1345, 470],
+        "material_spec":     [470, 740, 700, 890]
+      }
+    },
+    "u1_front": {
+      "form": "U-1",
+      "description": "U-1 pressure vessel report, front page (7/75 printing)",
+      "exemplar": "u1_front.png",
+      "fields": {
+        "form_number":       [370, 60, 1085, 115],
+        "manufactured_by":   [190, 135, 1315, 185],
+        "manufactured_for":  [190, 170, 1375, 222],
+        "boiler_no":         [530, 252, 900, 305],
+        "serial_no":         [660, 252, 900, 305],
+        "national_board_no": [190, 285, 425, 342],
+        "year_built":        [465, 288, 655, 340],
+        "material_spec":     [190, 590, 560, 645],
+        "report_date":       [190, 755, 440, 805]
+      }
+    },
+    "columbia_front": {
+      "form": "Columbia",
+      "description": "Columbia Boiler Co. 'Manufacturers' Data Report' (miniature boiler, no form number), front page. The only date is the shop inspection date",
+      "exemplar": "columbia_front.png",
+      "fields": {
+        "manufactured_by":   [60, 200, 1435, 262],
+        "manufactured_for":  [60, 262, 1435, 322],
+        "boiler_no":         [1035, 312, 1395, 375],
+        "serial_no":         [1170, 312, 1395, 375],
+        "national_board_no": [430, 368, 930, 428],
+        "year_built":        [925, 358, 1270, 428],
+        "report_date":       [180, 1500, 520, 1565]
+      }
+    },
+    "columbia_back": {
+      "form": "Columbia",
+      "description": "Columbia Boiler Co. data report, back page. The material is the shell plates (item 6)",
+      "exemplar": "columbia_back.png",
+      "fields": {
+        "material_spec":     [90, 165, 1110, 230]
+      }
+    },
+    "p3_front_c": {
+      "form": "P-3",
+      "description": "P-3 front page, 'Unit Identification / ID Nos.' layout with all the numbers on one row (drum tables follow on this page; the date is not on it)",
+      "exemplar": "p3_front_c.png",
+      "fields": {
+        "form_number":       [180, 92, 1260, 125],
+        "manufactured_by":   [120, 195, 1320, 250],
+        "manufactured_for":  [120, 255, 1320, 312],
+        "boiler_no":         [550, 370, 800, 430],
+        "serial_no":         [620, 370, 800, 430],
+        "national_board_no": [1035, 368, 1165, 428],
+        "year_built":        [1180, 368, 1315, 428],
+        "material_spec":     [440, 835, 660, 1000]
+      }
+    },
+    "p3_front_d": {
+      "form": "P-3",
+      "description": "P-3 front page, 'Identification / Boiler No.' layout, 1965-69 printing (looks much like h3_front_b; the date and signature are on this page)",
+      "exemplar": "p3_front_d.png",
+      "min_inliers": 150,
+      "fields": {
+        "form_number":       [145, 38, 1345, 105],
+        "manufactured_by":   [60, 143, 1480, 205],
+        "manufactured_for":  [60, 210, 1430, 270],
+        "boiler_no":         [490, 270, 785, 330],
+        "serial_no":         [600, 270, 785, 330],
+        "national_board_no": [1005, 270, 1175, 332],
+        "year_built":        [1175, 268, 1430, 325],
+        "report_date":       [62, 575, 605, 652]
       }
     }
   }

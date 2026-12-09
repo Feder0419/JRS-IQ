@@ -23,9 +23,10 @@ Settings (environment variables; the defaults suit a local server):
 Re-running `load` is safe: documents are replaced by file name (never duplicated), and a field
 a person has resolved here is not overwritten by fresh OCR output.
 
-Each flagged field of a known form gets its snippet image stored with it (cut with the form
-templates). When any flagged field has no template snippet (a form without a template, or a
-field its template does not cover), the whole original document is attached to the record.
+Every record needing review has the whole original document attached to it, and each flagged
+field of a known form also gets its snippet image (cut with the form templates).
+
+db_view.py shows the records in a web page (and in the pipeline app).
 
 A flag means "the pipeline had doubt about this value", not "this value is wrong", and an
 unflagged value is not guaranteed right: the pipeline can be confidently wrong.
@@ -63,6 +64,10 @@ DEFAULT_INDEX = OCR_DIR / "output" / "field_index.json"
 DEFAULT_PDFS = OCR_DIR / "pdfs_to_process"
 MAX_SNIPPET_WIDTH = 1600          # px; keeps each stored image small
 MAX_ATTACHMENT_BYTES = 12_000_000  # a MongoDB record cannot exceed 16 MB
+
+
+class DatabaseError(Exception):
+    """MongoDB cannot be used (the message says why)."""
 
 
 # ---------------------------------------------------------------- building documents
@@ -282,8 +287,9 @@ def template_snippets(source: Path, wanted: set[str]) -> dict[str, bytes]:
 
 def attach_snippets(doc: dict, entry: dict, output_dir: Path, pdf_dir: Path) -> None:
     """
-    Give every flagged field a template snippet; if any of them cannot have one, attach the
-    whole document. Keyword-placed crops are never used: they too often show the wrong place.
+    Attach the whole document to a record needing review, and give each flagged field a
+    template snippet where one exists. Keyword-placed crops are never used: they too often
+    show the wrong place.
     """
     wanted = set(doc["review_fields"])
     if not wanted:
@@ -304,12 +310,11 @@ def attach_snippets(doc: dict, entry: dict, output_dir: Path, pdf_dir: Path) -> 
                     data = crop.read_bytes()
         if data is not None:
             doc["fields"][name]["snippet"] = data
-    if any("snippet" not in doc["fields"][name] for name in wanted):
-        attach_document(doc, source)
+    attach_document(doc, source)   # always, so a reviewer can check a snippet against the page
 
 
 def attach_document(doc: dict, source: Path) -> None:
-    """Store the original PDF/image with the record, for flagged fields that have no snippet."""
+    """Store the original PDF/image with the record."""
     if not source.is_file():
         print(f"{doc['_id']}: original document not found in {source.parent}; nothing attached (see --pdfs)")
     elif source.stat().st_size > MAX_ATTACHMENT_BYTES:
@@ -341,29 +346,35 @@ def export_snippets(docs, folder: Path) -> int:
 
 # ---------------------------------------------------------------- database
 
-def get_collection():
+def get_collection(timeout_ms: int = 5000):
+    """The filings collection; raises DatabaseError if the server cannot be reached."""
     from pymongo import MongoClient
     from pymongo.errors import PyMongoError
-    options = {"serverSelectionTimeoutMS": 5000}
+    options = {"serverSelectionTimeoutMS": timeout_ms}
     ca = os.environ.get("MONGODB_TLS_CA_FILE")
     if ca:
         options.update(tls=True, tlsCAFile=ca)
     uri = os.environ.get("MONGODB_URI", "mongodb://localhost:27017")
-    client = MongoClient(uri, **options)
+    shown = re.sub(r"//[^/@]*@", "//***@", uri)     # never show a password
     try:
+        client = MongoClient(uri, **options)
         client.admin.command("ping")
-    except PyMongoError:
-        sys.exit(f"Could not reach MongoDB at {uri}. Is mongod running? (see README.md)")
-    coll = client[os.environ.get("MONGODB_DB", "jrs_iq")][os.environ.get("MONGODB_COLLECTION", "filings")]
-    coll.create_index("needs_review")
-    coll.create_index("fields.serial_no.value")
+        coll = client[os.environ.get("MONGODB_DB", "jrs_iq")][os.environ.get("MONGODB_COLLECTION", "filings")]
+        coll.create_index("needs_review")
+        coll.create_index("fields.serial_no.value")
+    except (PyMongoError, OSError, ValueError) as exc:
+        raise DatabaseError(f"Could not reach MongoDB at {shown}. Is mongod running? (see README.md)") from exc
     return coll
 
 
 def load(coll, docs: list[dict]) -> tuple[int, int]:
     inserted = updated = 0
     for d in docs:
-        kept = keep_resolved(d, coll.find_one({"_id": d["_id"]}))
+        existing = coll.find_one({"_id": d["_id"]})
+        # loading from a folder without the originals must not throw away a stored document
+        if d.get("needs_review") and "attachment" not in d and existing and "attachment" in existing:
+            d["attachment"] = existing["attachment"]
+        kept = keep_resolved(d, existing)
         if kept:
             print(f"{d['_id']}: kept values already resolved here for {', '.join(kept)}")
         result = coll.replace_one({"_id": d["_id"]}, d, upsert=True)
@@ -485,4 +496,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except DatabaseError as exc:
+        sys.exit(str(exc))

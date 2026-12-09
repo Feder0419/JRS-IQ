@@ -119,10 +119,13 @@ def match_page(image) -> dict:
     scores, matrices = {}, {}
     for name, tpl in load_templates().items():
         matrices[name], scores[name] = _align(points, desc, tpl)
-    best = max(scores, key=scores.get) if scores else None
-    result = {"template": None, "inliers": scores.get(best, 0), "scores": scores, "fields": {}}
-    if best is None or scores[best] < MIN_INLIERS:
+    # a template that resembles another form may ask for more than MIN_INLIERS ("min_inliers")
+    enough = [n for n in scores if scores[n] >= load_templates()[n].get("min_inliers", MIN_INLIERS)]
+    result = {"template": None, "inliers": max(scores.values(), default=0), "scores": scores, "fields": {}}
+    if not enough:
         return result
+    best = max(enough, key=scores.get)
+    result["inliers"] = scores[best]
     result["template"] = best
     for field, box in load_templates()[best]["fields"].items():
         result["fields"][field] = {"box": move_box(box, matrices[best], factor, page_w, page_h), "kind": f"template:{best}"}
