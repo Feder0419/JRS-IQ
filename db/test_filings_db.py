@@ -157,9 +157,25 @@ def main():
         check("snippet" not in d["fields"]["serial_no"], "a keyword-placed crop is never stored")
         check("snippet" in d["fields"]["national_board_no"], "a template crop from the pipeline is used")
         check(d["attachment"]["data"] == b"not a real pdf" and d["attachment"]["type"] == "application/pdf",
-              "the whole document is attached when a flagged field has no snippet")
+              "the whole document is attached to a record needing review")
         check("[see attached document]" in db.describe(d["fields"]["serial_no"], True), "review points to the attachment")
         check(db.export_snippets([d], tmp / "out") == 2, "snippet and document can be written back to files")
+        # every flagged field has a snippet: the document is attached all the same
+        only = fresh_entry()
+        for n in db.HIGH_PRIORITY:
+            only["fields"][n] = {"value": "123", "confidence": 0.5, "source": "label",
+                                 "crop_file": "field_crops/crop.png", "crop_kind": "template:x"}
+        o = db.build_document(only, tmp / "field_index.json")
+        db.attach_snippets(o, only, tmp, tmp)
+        check(all("snippet" in o["fields"][n] for n in o["review_fields"]) and "attachment" in o,
+              "the document is attached even when every flagged field has a snippet")
+        # a reload without the originals keeps the stored document
+        store = FakeCollection()
+        db.load(store, [o])
+        again = db.build_document(only, tmp / "field_index.json")
+        db.load(store, [again])
+        check(store.docs["A.pdf"]["attachment"]["data"] == b"not a real pdf",
+              "a reload without the original keeps the stored document")
         clean = {"document": "A.pdf", "fields": {n: {"value": "123", "confidence": 0.99} for n in db.FIELD_NAMES}}
         c = db.build_document(clean, Path("x"))
         db.attach_snippets(c, clean, tmp, tmp)
@@ -170,7 +186,7 @@ def main():
         d = db.build_document({"document": sample.name, "fields": {}, "escalation_reasons": []}, Path("x"))
         db.attach_snippets(d, {}, Path("."), old)
         got = sum(1 for n in db.HIGH_PRIORITY if "snippet" in d["fields"][n])
-        check(got == 4 and "attachment" not in d, f"a known form gets its high-priority snippets and no attachment ({got}/4)")
+        check(got == 4 and "attachment" in d, f"a known form gets its high-priority snippets and the document ({got}/4)")
     with tempfile.TemporaryDirectory() as tmp:
         import pymupdf
         unknown = Path(tmp) / "unknown_form.pdf"          # a blank page matches no template
@@ -196,6 +212,22 @@ def main():
     db.resolve(coll, "A.pdf", "year_built", None)
     check(coll.docs["A.pdf"]["fields"]["year_built"]["value"] == "1832" and coll.docs["A.pdf"]["fields"]["year_built"]["reviewed"],
           "resolve with no value confirms the stored one")
+    # a server that cannot be reached raises an error the app can show, without the password
+    import os
+    saved = os.environ.get("MONGODB_URI")
+    os.environ["MONGODB_URI"] = "mongodb://user:secret@127.0.0.1:1"
+    try:
+        db.get_collection(timeout_ms=200)
+        message = ""
+    except db.DatabaseError as exc:
+        message = str(exc)
+    finally:
+        os.environ.pop("MONGODB_URI")
+        if saved is not None:
+            os.environ["MONGODB_URI"] = saved
+    check("Could not reach MongoDB" in message and "secret" not in message,
+          "an unreachable server raises DatabaseError and hides the password")
+
     print("\nAll checks passed.")
 
 

@@ -4,3 +4,6 @@ pillow
 pymupdf
 opencv-python
 numpy
+# to view the records in a web page (db_view.py):
+streamlit
+pandas

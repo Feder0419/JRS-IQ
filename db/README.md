@@ -1,8 +1,8 @@
 # Filings database (MongoDB, very simple)
 
 Stores what the pipeline (Gemini, with PaddleOCR as backup) read from each scanned PDF, and
-marks every field that needs a person to check it. One document per PDF. The only images stored
-belong to records needing review: snippets of the flagged fields, or the whole document.
+marks every field that needs a person to check it. One document per PDF. Files are stored only
+for records needing review: the whole document, plus snippets of the flagged fields.
 
 ## Setup
 
@@ -35,6 +35,36 @@ python test_filings_db.py                # checks the logic without a server
 
 `DOC` is the PDF's file name, for example `COASTAL_IRON_WKS_REPORTS_1981_page_13.pdf`.
 
+## Viewing the records
+
+```
+python -m streamlit run db/db_view.py      # from the repository root
+```
+
+The page lists the records, marks those needing review, and shows a record's values, reasons,
+snippets and document. Its **Load results** button runs `load`. It does not edit records.
+It reads the database named by `MONGODB_DB` (default `jrs_iq`).
+
+### In the pipeline app (`GUI` branch)
+
+The app keeps this folder at `Extraction/db`. It needs two changes to
+`streamlit_pipeline_app_v4.py`. After the line `EXT_OUTPUT = EXT_OCR / "output"`:
+
+```python
+sys.path.insert(0, str(EXT_ROOT / "db"))
+import db_view  # noqa: E402
+```
+
+and replace the whole `database_tab` function with:
+
+```python
+def database_tab() -> None:
+    db_view.render()
+```
+
+The load button's paths follow the folders chosen on the Extraction tab. MongoDB must already
+be running on the computer that runs the app.
+
 ## What is stored
 
 Database `jrs_iq`, collection `filings`, `_id` = the PDF's file name:
@@ -61,7 +91,7 @@ fields:
     crop_file      path of the snippet image for this field, if the pipeline made one
     snippet        the image itself (PNG): flagged fields of forms that have a template
 document_issues  problems with the whole document, e.g. "Gemini batch failed: ..."
-attachment     {filename, type, data}: the whole document, when a flagged field has no snippet
+attachment     {filename, type, data}: the whole document, on every record needing review
 pages, meta    page images read, when and from which file it was loaded
 ```
 
@@ -91,11 +121,12 @@ replaced by file name (no duplicates), and resolved fields are not overwritten b
 
 Only records needing review (a high-priority problem) hold files.
 
-- **Form with a template** (H-3, P-3, 154-A, P-2, U-1, U-1A, Columbia Boiler): each flagged field gets its own snippet.
-- **Form without a template**, or a flagged field the template does not cover: the whole original
-  document is attached to the record (once), up to 12 MB.
+- **Whole document:** attached to every such record, up to 12 MB.
+- **Snippets:** each flagged field of a form with a template (H-3, P-3, 154-A, P-2, U-1, U-1A,
+  Columbia Boiler) also gets its own image.
 
-Keyword-placed crops are not used. The loader needs the original documents (`--pdfs`).
+Keyword-placed crops are not used. The loader needs the original documents (`--pdfs`); a reload
+that cannot find an original keeps the document already stored.
 
 ## Know this
 
