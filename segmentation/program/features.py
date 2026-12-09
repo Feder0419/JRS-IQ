@@ -19,8 +19,8 @@ import pytesseract
 from PIL import Image
 
 import lib
+import store
 
-TESSERACT = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
 RENDER_ZOOM = 3.0
 PAGE_OCR_SCALE = 2 / 3     # whole-page OCR runs at zoom 2
 TITLE_FRAC = 0.22
@@ -92,7 +92,7 @@ def page_features(doc, pidx):
 
 def worker(job):
     """job = (pdf path, [0-based page indices]) -> (file name, [features])"""
-    pytesseract.pytesseract.tesseract_cmd = TESSERACT
+    pytesseract.pytesseract.tesseract_cmd = store.find_tesseract()
     pdf_path, pages = job
     with fitz.open(pdf_path) as doc:
         return pdf_path, [page_features(doc, p) for p in pages]
