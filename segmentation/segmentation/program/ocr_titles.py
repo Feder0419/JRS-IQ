@@ -21,11 +21,12 @@ from pathlib import Path
 
 import fitz
 import pytesseract
+
+import store
 from PIL import Image
 
 import stage2_segment as s2
 
-TESSERACT = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
 TITLE_FRAC = 0.22  # H-3 titles sit under a REP/MODEL line, ~10% down the page
 ZOOM = 3
 
@@ -34,7 +35,7 @@ FIELDS = ["source_file", "page", "rotation", "text"]
 
 def ocr_pages(job):
     pdf_path, items = job
-    pytesseract.pytesseract.tesseract_cmd = TESSERACT
+    pytesseract.pytesseract.tesseract_cmd = store.find_tesseract()
     doc = fitz.open(pdf_path)
     out = []
     for pidx, rot in items:

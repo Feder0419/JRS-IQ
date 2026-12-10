@@ -97,8 +97,8 @@ pages, meta    page images read, when and from which file it was loaded
 
 ## When human review is needed
 
-**Priority.** Only problems with `national_board_no`, `boiler_no`, `serial_no` and
-`manufactured_for` (customer name and address) put a record in the review queue
+**Priority.** Only problems with `national_board_no`, `boiler_no`, `serial_no`,
+`manufactured_for` (customer name and address) and `report_date` put a record in the review queue
 (`needs_review`, `review_fields`). Problems with the other fields are still recorded on the field
 (`review_priority: "low"`, `low_priority_fields`) and listed by `review --all`.
 

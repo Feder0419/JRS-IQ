@@ -55,6 +55,15 @@ python field_extraction.py path/to/report.pdf
 python field_extraction.py test_images          # existing PNGs, used as-is
 ```
 
+### When PaddleOCR runs
+
+Gemini reads every document first. PaddleOCR, which is slow, runs on a document only when Gemini
+left a **high-priority** field empty (or below `--gemini-confidence-threshold`): national board no.,
+boiler no., serial no., customer or report date (`HIGH_PRIORITY_FIELDS` in `field_dictionary.py`).
+A missing low-priority field (form number, year built, manufacturer, material spec) does not trigger
+it. A missing boiler number does not either when the serial number was found, because the loader
+copies the serial number into it.
+
 ## Pipeline
 
 1. **PDF to PNG**: each PDF page is rendered at 300 DPI to

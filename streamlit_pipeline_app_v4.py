@@ -261,8 +261,23 @@ def segmentation_tab() -> None:
                ["row_type", "form_code", "confirmed", "notes"])
     show_html(STORE / "front_clusters" / "index.html")
 
+    include_outliers = st.checkbox(
+        "Include outliers",
+        key="quickstart_stage2_include_outliers",
+        help="Pass --include-outliers to stage2.py so outlier pages are labeled too.",
+    )
+    skip_page_review = st.checkbox(
+        "Skip page review",
+        key="quickstart_stage2_skip_page_review",
+        help="Pass --skip-page-review to stage2.py and continue without reviewing mixed-cluster pages.",
+    )
     if st.button("Run stage2.py", key="quickstart_stage2"):
-        run_script("Quick start: stage2.py", SEG_PROGRAM / "stage2.py", SEG_PROGRAM, [])
+        stage2_args = []
+        if include_outliers:
+            stage2_args.append("--include-outliers")
+        if skip_page_review:
+            stage2_args.append("--skip-page-review")
+        run_script("Quick start: stage2.py", SEG_PROGRAM / "stage2.py", SEG_PROGRAM, stage2_args)
 
     st.subheader("Quick-start spot check")
     spotcheck_page = SEG_OUTPUT / "spotcheck" / "index.html"

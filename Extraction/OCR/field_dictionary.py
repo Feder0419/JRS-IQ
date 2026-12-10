@@ -172,6 +172,23 @@ FIELDS = {
 # Confidence below this -> escalate that field to a human even if it was found.
 FIELD_CONFIDENCE_THRESHOLD = 0.75
 
+# The fields that matter most. Only a problem with one of these puts a record in the review queue
+# (db/filings_db.py HIGH_PRIORITY must list the same fields; its tests check that), and only a
+# missing one of these makes the slow PaddleOCR backup run.
+HIGH_PRIORITY_FIELDS = ("national_board_no", "boiler_no", "serial_no", "manufactured_for", "report_date")
+
+
+def backup_fields(missing: list[str]) -> list[str]:
+    """
+    Which of the fields Gemini left empty (or unsure of) justify running PaddleOCR on the document.
+    Low-priority fields never do. A missing boiler number does not either when the serial number was
+    found, because on these forms the boiler number is the serial number and the loader copies it.
+    """
+    needed = [name for name in HIGH_PRIORITY_FIELDS if name in missing]
+    if "boiler_no" in needed and "serial_no" not in missing:
+        needed.remove("boiler_no")
+    return needed
+
 # Fuzzy-match tolerance for alias matching against noisy OCR text
 # (0 = exact substring only, higher = more forgiving of misreads).
 #Allows for strings like "manufactored" to be read as "manufactured"

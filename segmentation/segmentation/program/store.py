@@ -6,13 +6,30 @@ Every page ever ingested keeps its fingerprints and OCR here, so later steps
 """
 import csv
 import json
+import os
+import shutil
 from pathlib import Path
 
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
 STORE = HERE / "store"
-PDF_DIR = HERE.parents[1] / "pdf"
+# the PDFs live next to the segmentation folder; JRS_PDF_DIR points elsewhere
+PDF_DIR = Path(os.environ.get("JRS_PDF_DIR") or HERE.parents[1] / "pdf")
+
+TESSERACT_DEFAULTS = [r"C:\Program Files\Tesseract-OCR\tesseract.exe",
+                      r"C:\Program Files (x86)\Tesseract-OCR\tesseract.exe",
+                      os.path.expandvars(r"%LOCALAPPDATA%\Programs\Tesseract-OCR\tesseract.exe"),
+                      "/usr/bin/tesseract", "/usr/local/bin/tesseract", "/opt/homebrew/bin/tesseract"]
+
+
+def find_tesseract():
+    """TESSERACT_CMD if set, else tesseract on PATH, else the usual install folders."""
+    for c in [os.environ.get("TESSERACT_CMD"), shutil.which("tesseract"), *TESSERACT_DEFAULTS]:
+        if c and Path(c).is_file():
+            return c
+    raise SystemExit("Tesseract OCR not found - install it (see segmentation/README.md, Setup) "
+                     "or set TESSERACT_CMD to the full path of tesseract.exe")
 
 PAGES_CSV = STORE / "pages.csv"            # per-page OCR summary
 OCR_JSONL = STORE / "ocr.jsonl"            # per-page, per-orientation OCR text

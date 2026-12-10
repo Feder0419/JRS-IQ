@@ -22,12 +22,48 @@ The scripts default to looking for `pdf/` two levels up from
 
 ## Setup
 
+What a machine needs:
+
+| | Version | Where |
+|---|---|---|
+| Windows 10/11, 64-bit | | tested on Windows 11 |
+| Python | **3.13**, 64-bit | python.org - tick "Add python.exe to PATH" |
+| Tesseract OCR | **5.x** (UB Mannheim build) | default `C:\Program Files\Tesseract-OCR\`; elsewhere: set `TESSERACT_CMD` to the full path of tesseract.exe |
+| Python packages | pinned in `requirements.txt` | installed into `segmentation\.venv` by `setup.bat` |
+| The PDFs | exact file names | `JRS-IQ\pdf\` (next to `segmentation\`), or set `JRS_PDF_DIR` - not in git (3.5 GB) |
+| Cached data | in git | `program\store\` - fingerprints, OCR text, models, review CSVs |
+
+Keep the project **outside OneDrive** (e.g. `C:\JRS-IQ`): syncing locks files
+and the scripts then fail to write. Tesseract is only needed when OCR runs
+(new PDFs, `ingest.py`); stage 2 on the stored data runs without it.
+
+Then, once:
+
+```
+segmentation\setup.bat                  # creates .venv, installs packages, runs check_env.py
+```
+
+`python program\check_env.py` checks everything above at any time and says
+what to fix. To set it up by hand instead:
+
 ```
 cd segmentation
-python -m venv .venv
-.venv\Scripts\activate          # Windows
+py -3.13 -m venv .venv
+.venv\Scripts\activate
 pip install -r requirements.txt
 ```
+
+### Offline bundle (deliverable)
+
+```
+python program\make_bundle.py           # -> JRS-IQ\dist\JRS-IQ-segmentation-<date>.zip (~250 MB)
+python program\make_bundle.py --with-pdfs
+```
+
+The zip holds the code, the stored data and every package as a wheel, so
+`setup.bat` on the receiving machine installs without internet. Put the
+Tesseract and Python installers in `segmentation\installers\` first to ship
+them in the zip too.
 
 ## How to run
 
