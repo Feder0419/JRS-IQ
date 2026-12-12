@@ -32,7 +32,9 @@ does not search subfolders.
 
 ## Install with JRS-IQ-Setup.exe (easiest)
 
-Run **`JRS-IQ-Setup.exe`** and follow the wizard. It installs the app for your
+Download **`JRS-IQ-Setup.exe`** from the repository's
+[Releases](https://github.com/Feder0419/JRS-IQ/releases) page (too large for git
+itself), run it and follow the wizard. It installs the app for your
 Windows user (default `%LOCALAPPDATA%\Programs\JRS-IQ`, no admin rights), offers
 to install what is missing with winget (Python 3.13, Tesseract 5, MongoDB),
 asks for the Gemini API key and the database (optional - the app's
