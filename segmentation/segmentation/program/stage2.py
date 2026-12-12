@@ -9,6 +9,8 @@ Runs, in order:
   2. classify_roles.py        redo roles (picks up clusters marked
                               continuation / ignore; harmless otherwise)
   3. segment_records.py       one PDF per record -> ../../segmented_form/v2/
+     make_suspects.py         suspect queue (store/suspects.csv): flagged records
+                              and every left-out page, for review in the app
   4. make_spotcheck.py        stratified sample -> ../../segmented_form/spotcheck/index.html
 
 Then a person answers every record on the spot-check page, presses
@@ -64,6 +66,7 @@ def main():
             print(f"!! going on with {todo} unreviewed pages (--skip-page-review)")
     run("classify_roles.py", title=f"2/{steps} page roles and rotation")
     run("segment_records.py", title=f"3/{steps} split into one PDF per record")
+    run("make_suspects.py", title="suspect queue for review")
     if not args.no_spotcheck:
         run("make_spotcheck.py", "--n", args.n, title=f"4/{steps} spot-check sample")
 

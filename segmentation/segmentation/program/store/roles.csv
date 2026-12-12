@@ -7099,6 +7099,2119 @@
 25.3.3632Dl0001-2.pdf,2298,continuation,180,ok,label,label,continuation,180,continuation,1.0,180,180,0.916,,
 25.3.3632Dl0001-2.pdf,2299,continuation,180,ok,label,label,continuation,180,continuation,1.0,180,180,0.932,,
 25.3.3632Dl0001-2.pdf,2300,front,0,ok,label,label,front,0,front,1.0,0,0,0.872,,
+3.5.845.0001.pdf,1,continuation,0,ok,knn,knn,,,continuation,0.878,0,0,0.963,,
+3.5.845.0001.pdf,2,front,0,ok,knn,ocr,,,front,0.864,0,0,0.947,U-1,
+3.5.845.0001.pdf,3,continuation,0,ok,knn,knn,,,continuation,0.933,0,0,0.922,,
+3.5.845.0001.pdf,4,front,0,ok,knn,ocr,,,front,0.928,0,0,0.921,U-1,
+3.5.845.0001.pdf,5,front,0,ok,ocr,ocr,,,continuation,0.926,0,0,0.957,U-1,
+3.5.845.0001.pdf,6,front,0,pending,knn,ocr,,,front,0.8,180,0,0.925,U-1,
+3.5.845.0001.pdf,7,continuation,0,pending,sequence,file_prior,,,ignore,0.347,180,0,0.959,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0001.pdf,8,front,0,ok,knn,ocr,,,front,0.927,0,0,0.938,U-1,
+3.5.845.0001.pdf,9,continuation,0,ok,knn,knn,,,continuation,0.927,0,0,0.964,,
+3.5.845.0001.pdf,10,front,0,ok,knn,ocr,,,front,0.93,0,0,0.952,,
+3.5.845.0001.pdf,11,front,0,ok,ocr,ocr,,,continuation,0.893,0,0,0.928,U-1,
+3.5.845.0001.pdf,12,front,0,ok,knn,ocr,,,front,0.925,0,0,0.937,U-1,
+3.5.845.0001.pdf,13,front,0,ok,ocr,ocr,,,continuation,0.406,180,0,0.962,U-1,
+3.5.845.0001.pdf,14,front,0,ok,knn,ocr,,,front,0.926,0,0,0.953,U-1,
+3.5.845.0001.pdf,15,continuation,0,pending,knn,file_prior,,,continuation,0.404,180,0,0.952,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,16,front,0,pending,knn,ocr,,,front,0.671,180,0,0.948,U-1,
+3.5.845.0001.pdf,17,continuation,0,ok,knn,knn,,,continuation,0.865,0,0,0.951,,
+3.5.845.0001.pdf,18,front,0,pending,knn,ocr,,,front,0.732,0,0,0.874,U-1,
+3.5.845.0001.pdf,19,front,0,ok,ocr,ocr,,,continuation,0.879,0,0,0.943,U-1,
+3.5.845.0001.pdf,20,front,0,ok,knn,ocr,,,front,0.937,0,0,0.991,U-1,
+3.5.845.0001.pdf,21,front,0,ok,ocr,ocr,,,continuation,0.927,0,0,0.943,U-1,
+3.5.845.0001.pdf,22,front,0,pending,knn,ocr,,,front,0.783,180,0,0.954,U-1,
+3.5.845.0001.pdf,23,front,0,ok,ocr,ocr,,,ignore,0.415,180,0,0.972,U-1,
+3.5.845.0001.pdf,24,front,0,ok,knn,ocr,,,front,0.933,0,0,0.929,U-1,
+3.5.845.0001.pdf,25,continuation,0,pending,ocr_words,file_prior,,,front,0.357,180,0,0.968,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,26,front,0,ok,knn,ocr,,,front,0.931,0,0,0.905,U-1,
+3.5.845.0001.pdf,27,front,0,ok,ocr,ocr,,,ignore,0.404,180,0,0.955,U-1,
+3.5.845.0001.pdf,28,front,0,ok,knn,ocr,,,front,0.929,0,0,0.963,U-1,
+3.5.845.0001.pdf,29,front,0,ok,ocr,ocr,,,ignore,0.455,180,0,0.975,U-1,
+3.5.845.0001.pdf,30,front,0,ok,knn,ocr,,,front,0.933,0,0,0.974,,
+3.5.845.0001.pdf,31,continuation,0,pending,sequence,file_prior,,,ignore,0.404,180,0,0.96,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0001.pdf,32,front,0,ok,knn,ocr,,,front,1.0,180,0,0.941,U-1,
+3.5.845.0001.pdf,33,continuation,0,pending,ocr_words,file_prior,,,front,0.369,180,0,0.934,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,34,front,0,ok,ocr,ocr,,,continuation,0.662,180,0,0.955,U-1,
+3.5.845.0001.pdf,35,continuation,0,pending,ocr_words,file_prior,,,front,0.429,180,0,0.929,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,36,front,0,pending,knn,ocr,,,front,0.603,180,0,0.93,U-1,
+3.5.845.0001.pdf,37,front,0,pending,knn,ocr,,,front,0.475,180,0,0.965,U-1,
+3.5.845.0001.pdf,38,front,0,pending,ocr_words,ocr,,,continuation,0.732,180,0,0.981,,
+3.5.845.0001.pdf,39,continuation,0,ok,knn,knn,,,continuation,0.942,0,0,0.955,,
+3.5.845.0001.pdf,40,front,0,ok,knn,ocr,,,front,1.0,0,0,0.947,U-1,
+3.5.845.0001.pdf,41,front,0,ok,ocr,ocr,,,continuation,0.885,0,0,0.935,U-1,
+3.5.845.0001.pdf,42,front,0,ok,knn,ocr,,,front,1.0,0,0,0.926,U-1,
+3.5.845.0001.pdf,43,front,0,ok,ocr,ocr,,,continuation,0.888,0,0,0.944,U-1,
+3.5.845.0001.pdf,44,front,0,ok,knn,ocr,,,front,1.0,180,0,0.946,U-1,
+3.5.845.0001.pdf,45,continuation,0,pending,ocr_words,file_prior,,,front,0.422,180,0,0.95,U-1,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,46,front,0,ok,knn,ocr,,,front,1.0,180,0,0.95,U-1,
+3.5.845.0001.pdf,47,continuation,0,pending,ocr_words,file_prior,,,front,0.446,180,0,0.929,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,48,front,0,ok,knn,ocr,,,front,1.0,180,0,0.938,,
+3.5.845.0001.pdf,49,front,0,pending,knn,ocr,,,front,0.412,180,0,0.978,,
+3.5.845.0001.pdf,50,front,0,ok,knn,ocr,,,front,1.0,180,0,0.928,U-1,
+3.5.845.0001.pdf,51,front,0,pending,knn,ocr,,,front,0.458,180,0,0.967,,
+3.5.845.0001.pdf,52,front,0,ok,knn,ocr,,,front,1.0,180,0,0.963,U-1,
+3.5.845.0001.pdf,53,front,0,ok,ocr,ocr,,,continuation,0.943,0,0,0.95,U-1,
+3.5.845.0001.pdf,54,front,0,ok,knn,ocr,,,front,1.0,180,0,0.941,U-1,
+3.5.845.0001.pdf,55,continuation,0,pending,ocr_words,file_prior,,,front,0.495,180,0,0.939,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,56,front,0,ok,knn,ocr,,,front,1.0,180,0,0.969,U-1,
+3.5.845.0001.pdf,57,continuation,0,pending,ocr_words,file_prior,,,front,0.368,180,0,0.949,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,58,front,0,ok,knn,ocr,,,front,1.0,180,0,0.943,,
+3.5.845.0001.pdf,59,continuation,0,pending,ocr_words,file_prior,,,front,0.432,180,0,0.961,U-1,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,60,front,0,ok,knn,ocr,,,front,1.0,180,0,0.957,U-1,
+3.5.845.0001.pdf,61,continuation,0,pending,ocr_words,file_prior,,,front,0.434,180,0,0.963,U-1,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,62,front,0,ok,knn,ocr,,,front,1.0,180,0,0.91,,
+3.5.845.0001.pdf,63,continuation,0,pending,knn,file_prior,,,continuation,0.348,180,0,0.958,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,64,front,0,ok,knn,ocr,,,front,1.0,180,0,0.925,,
+3.5.845.0001.pdf,65,continuation,0,pending,knn,file_prior,,,continuation,0.397,180,0,0.97,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,66,front,0,ok,knn,ocr,,,front,1.0,180,0,0.931,,
+3.5.845.0001.pdf,67,continuation,0,pending,ocr_words,file_prior,,,front,0.369,180,0,0.946,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,68,front,0,ok,knn,ocr,,,front,1.0,180,0,0.955,U-1,
+3.5.845.0001.pdf,69,front,0,pending,knn,ocr,,,front,0.365,180,0,0.978,,
+3.5.845.0001.pdf,70,front,0,ok,knn,ocr,,,front,1.0,180,0,0.958,U-1,
+3.5.845.0001.pdf,71,continuation,0,pending,ocr_words,file_prior,,,front,0.441,180,0,0.929,U-1,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,72,front,0,ok,knn,ocr,,,front,1.0,180,0,0.925,,
+3.5.845.0001.pdf,73,continuation,0,pending,ocr_words,file_prior,,,front,0.363,180,0,0.954,U-1,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,74,front,0,ok,knn,ocr,,,front,1.0,180,0,0.944,U-1,
+3.5.845.0001.pdf,75,continuation,0,pending,ocr_words,file_prior,,,front,0.442,180,0,0.931,U-1,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,76,front,0,ok,knn,ocr,,,front,1.0,180,0,0.967,,
+3.5.845.0001.pdf,77,continuation,0,pending,ocr_words,file_prior,,,front,0.368,180,0,0.97,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,78,front,0,ok,knn,ocr,,,front,1.0,180,0,0.929,U-1,
+3.5.845.0001.pdf,79,continuation,0,pending,ocr_words,file_prior,,,front,0.451,180,0,0.967,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,80,front,0,ok,knn,ocr,,,front,1.0,180,0,0.967,,
+3.5.845.0001.pdf,81,continuation,0,pending,knn,file_prior,,,continuation,0.397,180,0,0.945,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,82,front,0,ok,knn,ocr,,,front,1.0,180,0,0.947,,
+3.5.845.0001.pdf,83,continuation,0,pending,ocr_words,file_prior,,,front,0.362,180,0,0.955,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,84,front,0,ok,knn,ocr,,,front,1.0,180,0,0.932,U-1,
+3.5.845.0001.pdf,85,front,0,pending,knn,ocr,,,front,0.438,180,0,0.958,,
+3.5.845.0001.pdf,86,front,0,ok,knn,ocr,,,front,1.0,0,0,0.963,U-1,
+3.5.845.0001.pdf,87,continuation,0,ok,knn,knn,,,continuation,0.941,0,0,0.948,,
+3.5.845.0001.pdf,88,front,0,pending,knn,ocr,,,front,0.538,180,0,0.896,U-1,
+3.5.845.0001.pdf,89,continuation,0,pending,ocr_words,file_prior,,,front,0.449,180,0,0.95,U-1,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,90,front,0,ok,knn,ocr,,,front,0.935,180,0,0.968,,
+3.5.845.0001.pdf,91,continuation,0,ok,knn,knn,,,continuation,0.945,0,0,0.943,,
+3.5.845.0001.pdf,92,front,0,ok,knn,ocr,,,front,1.0,180,0,0.939,U-1,
+3.5.845.0001.pdf,93,continuation,0,ok,knn,knn,,,continuation,0.837,0,0,0.927,,
+3.5.845.0001.pdf,94,front,0,ok,knn,ocr,,,front,0.936,180,0,0.98,,
+3.5.845.0001.pdf,95,continuation,0,ok,knn,knn,,,continuation,0.945,0,0,0.966,,
+3.5.845.0001.pdf,96,front,0,ok,knn,ocr,,,front,0.934,180,0,0.978,U-1,
+3.5.845.0001.pdf,97,continuation,0,ok,knn,knn,,,continuation,0.829,0,0,0.965,,
+3.5.845.0001.pdf,98,front,0,ok,knn,ocr,,,front,1.0,180,0,0.934,U-1,
+3.5.845.0001.pdf,99,continuation,0,pending,ocr_words,file_prior,,,front,0.424,180,0,0.936,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,100,front,0,ok,knn,ocr,,,front,0.925,180,0,0.958,U-1,
+3.5.845.0001.pdf,101,front,0,ok,ocr,ocr,,,ignore,0.409,180,0,0.956,U-1,
+3.5.845.0001.pdf,102,front,0,ok,knn,ocr,,,front,0.809,180,0,0.932,U-1,
+3.5.845.0001.pdf,103,continuation,0,ok,knn,knn,,,continuation,0.839,0,0,0.951,,
+3.5.845.0001.pdf,104,front,0,ok,knn,ocr,,,front,1.0,180,0,0.948,U-1,
+3.5.845.0001.pdf,105,continuation,0,pending,ocr_words,file_prior,,,front,0.503,180,0,0.952,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,106,front,0,ok,knn,ocr,,,front,1.0,180,0,0.942,U-1,
+3.5.845.0001.pdf,107,continuation,0,pending,ocr_words,file_prior,,,front,0.439,180,0,0.95,U-1,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,108,front,0,ok,knn,ocr,,,front,1.0,180,0,0.882,,
+3.5.845.0001.pdf,109,continuation,0,pending,sequence,file_prior,,,ignore,0.463,180,0,0.952,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0001.pdf,110,front,0,ok,knn,ocr,,,front,1.0,180,0,0.95,U-1,
+3.5.845.0001.pdf,111,continuation,0,ok,knn,knn,,,continuation,0.949,0,0,0.955,,
+3.5.845.0001.pdf,112,front,0,ok,knn,ocr,,,front,1.0,180,0,0.95,,
+3.5.845.0001.pdf,113,continuation,0,pending,sequence,file_prior,,,ignore,0.415,180,0,0.951,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0001.pdf,114,front,0,ok,knn,ocr,,,front,0.937,180,0,0.977,,
+3.5.845.0001.pdf,115,front,0,ok,ocr,ocr,,,continuation,0.942,0,0,0.954,U-1,
+3.5.845.0001.pdf,116,front,0,ok,knn,ocr,,,front,0.805,180,0,0.943,U-1,
+3.5.845.0001.pdf,117,front,0,pending,knn,ocr,,,front,0.433,180,0,0.973,,
+3.5.845.0001.pdf,118,front,0,ok,knn,ocr,,,front,1.0,0,0,0.96,U-1,
+3.5.845.0001.pdf,119,continuation,0,pending,knn,file_prior,,,continuation,0.401,180,0,0.945,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,120,front,0,ok,knn,ocr,,,front,1.0,0,0,0.945,U-1,
+3.5.845.0001.pdf,121,continuation,0,pending,sequence,file_prior,,,ignore,0.404,180,0,0.947,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0001.pdf,122,front,0,pending,knn,ocr,,,front,0.599,180,0,0.959,U-1,
+3.5.845.0001.pdf,123,continuation,0,pending,ocr_words,file_prior,,,front,0.496,180,0,0.943,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,124,front,0,ok,knn,ocr,,,front,1.0,0,0,0.952,U-1,
+3.5.845.0001.pdf,125,continuation,0,pending,ocr_words,file_prior,,,front,0.428,180,0,0.948,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,126,front,0,pending,ocr_words,ocr,,,continuation,0.61,180,0,1.0,,
+3.5.845.0001.pdf,127,continuation,0,pending,ocr_words,file_prior,,,front,0.379,180,0,0.954,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,128,front,0,ok,knn,ocr,,,front,1.0,0,0,0.906,,
+3.5.845.0001.pdf,129,front,0,pending,knn,ocr,,,front,0.631,180,0,0.952,U-1,
+3.5.845.0001.pdf,130,front,0,ok,knn,ocr,,,front,0.938,180,0,0.966,,
+3.5.845.0001.pdf,131,continuation,0,ok,knn,knn,,,continuation,0.941,0,0,0.962,,
+3.5.845.0001.pdf,132,front,0,ok,knn,ocr,,,front,1.0,0,0,0.92,U-1,
+3.5.845.0001.pdf,133,continuation,0,pending,ocr_words,file_prior,,,front,0.383,180,0,0.93,U-1,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,134,front,0,ok,knn,ocr,,,front,1.0,0,0,0.962,,
+3.5.845.0001.pdf,135,continuation,0,pending,ocr_words,file_prior,,,front,0.366,180,0,0.881,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,136,front,0,ok,knn,ocr,,,front,0.868,180,0,0.956,U-1,
+3.5.845.0001.pdf,137,front,0,ok,ocr,ocr,,,ignore,0.452,180,0,0.955,U-1,
+3.5.845.0001.pdf,138,front,0,ok,knn,ocr,,,front,0.872,180,0,0.946,,
+3.5.845.0001.pdf,139,continuation,0,pending,ocr_words,file_prior,,,front,0.6,180,0,0.984,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,140,front,0,ok,knn,ocr,,,front,0.806,180,0,0.922,,
+3.5.845.0001.pdf,141,continuation,0,pending,ocr_words,file_prior,,,front,0.485,180,0,0.945,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,142,front,0,ok,knn,ocr,,,front,0.866,180,0,0.938,U-1,
+3.5.845.0001.pdf,143,continuation,0,pending,ocr_words,file_prior,,,front,0.489,180,0,0.953,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,144,front,0,ok,knn,ocr,,,front,0.935,180,0,0.952,,
+3.5.845.0001.pdf,145,continuation,0,ok,knn,knn,,,continuation,0.865,0,0,0.924,,
+3.5.845.0001.pdf,146,front,0,ok,knn,ocr,,,front,1.0,0,0,0.948,U-1,
+3.5.845.0001.pdf,147,front,0,ok,ocr,ocr,,,ignore,0.597,180,0,0.944,U-1,
+3.5.845.0001.pdf,148,front,0,ok,knn,ocr,,,front,1.0,180,0,0.938,U-1,
+3.5.845.0001.pdf,149,continuation,0,pending,ocr_words,file_prior,,,front,0.423,180,0,0.932,U-1,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,150,front,0,ok,knn,ocr,,,front,1.0,180,0,0.975,U-1,
+3.5.845.0001.pdf,151,continuation,0,pending,sequence,file_prior,,,ignore,0.459,180,0,0.954,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0001.pdf,152,front,0,ok,knn,ocr,,,front,1.0,180,0,0.904,U-1,
+3.5.845.0001.pdf,153,continuation,0,pending,ocr_words,file_prior,,,front,0.429,180,0,0.963,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0001.pdf,154,front,0,ok,knn,ocr,,,front,1.0,180,0,0.919,U-1,
+3.5.845.0001.pdf,155,continuation,0,pending,ocr_words,file_prior,,,front,0.505,180,0,0.937,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,1,front,0,ok,knn,ocr,,,front,1.0,180,0,0.942,U-1,
+3.5.845.0002.pdf,2,continuation,0,pending,ocr_words,file_prior,,,front,0.424,180,0,0.945,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,3,front,0,ok,knn,ocr,,,front,0.931,180,0,0.893,U-1,
+3.5.845.0002.pdf,4,continuation,0,pending,sequence,file_prior,,,ignore,0.463,180,0,0.966,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0002.pdf,5,front,0,ok,knn,ocr,,,front,0.931,180,0,0.93,,
+3.5.845.0002.pdf,6,continuation,0,pending,ocr_words,file_prior,,,front,0.542,180,0,0.963,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,7,front,0,ok,knn,ocr,,,front,0.931,180,0,0.99,U-1,
+3.5.845.0002.pdf,8,continuation,0,pending,sequence,file_prior,,,ignore,0.351,180,0,0.939,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0002.pdf,9,front,0,ok,knn,ocr,,,front,1.0,180,0,0.924,U-1,
+3.5.845.0002.pdf,10,front,0,ok,ocr,ocr,,,ignore,0.466,180,0,0.952,U-1,
+3.5.845.0002.pdf,11,front,0,ok,knn,ocr,,,front,1.0,180,0,0.91,U-1,
+3.5.845.0002.pdf,12,continuation,0,pending,ocr_words,file_prior,,,front,0.56,180,0,0.971,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,13,front,0,ok,knn,ocr,,,front,1.0,0,0,0.903,U-1,
+3.5.845.0002.pdf,14,front,0,ok,ocr,ocr,,,continuation,0.829,0,0,0.967,U-1,
+3.5.845.0002.pdf,15,front,0,pending,knn,ocr,,,front,0.599,180,0,0.963,,
+3.5.845.0002.pdf,16,continuation,0,pending,knn,knn,,,continuation,0.528,0,0,0.953,,
+3.5.845.0002.pdf,17,front,0,pending,knn,ocr,,,front,0.793,180,0,0.911,U-1,
+3.5.845.0002.pdf,18,continuation,0,pending,ocr_words,file_prior,,,front,0.546,180,0,0.97,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,19,front,0,ok,knn,ocr,,,front,1.0,0,0,0.934,U-1,
+3.5.845.0002.pdf,20,continuation,0,pending,knn,file_prior,,,continuation,0.506,180,0,0.946,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,21,front,0,ok,knn,ocr,,,front,1.0,0,0,0.918,U-1,
+3.5.845.0002.pdf,22,continuation,0,pending,ocr_words,file_prior,,,front,0.594,180,0,0.93,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,23,front,0,ok,knn,ocr,,,front,1.0,0,0,0.951,U-1,
+3.5.845.0002.pdf,24,front,0,ok,ocr,ocr,,,continuation,0.673,0,0,0.954,U-1,
+3.5.845.0002.pdf,25,front,0,ok,knn,ocr,,,front,1.0,0,0,0.923,,
+3.5.845.0002.pdf,26,continuation,0,ok,knn,knn,,,continuation,0.928,0,0,0.907,,
+3.5.845.0002.pdf,27,front,0,pending,knn,ocr,,,front,0.531,180,0,0.982,U-1,
+3.5.845.0002.pdf,28,continuation,0,ok,knn,knn,,,continuation,0.946,0,0,0.908,,
+3.5.845.0002.pdf,29,front,0,ok,knn,ocr,,,front,0.931,180,0,0.934,U-1,
+3.5.845.0002.pdf,30,continuation,0,ok,knn,knn,,,continuation,0.944,0,0,0.963,,
+3.5.845.0002.pdf,31,front,0,ok,knn,ocr,,,front,1.0,0,0,0.965,,
+3.5.845.0002.pdf,32,continuation,0,ok,knn,knn,,,continuation,0.813,0,0,0.911,,
+3.5.845.0002.pdf,33,front,0,ok,knn,ocr,,,front,1.0,180,0,0.938,,
+3.5.845.0002.pdf,34,front,0,ok,ocr,ocr,,,continuation,0.946,0,0,0.949,U-1,
+3.5.845.0002.pdf,35,front,0,ok,knn,ocr,,,front,1.0,0,0,0.901,U-1,
+3.5.845.0002.pdf,36,continuation,0,pending,knn,knn,,,continuation,0.743,0,0,0.969,,
+3.5.845.0002.pdf,37,front,0,ok,knn,ocr,,,front,1.0,0,0,0.93,,
+3.5.845.0002.pdf,38,continuation,0,ok,knn,knn,,,continuation,0.87,0,0,0.953,,
+3.5.845.0002.pdf,39,front,0,ok,knn,ocr,,,front,1.0,0,0,0.924,U-1,
+3.5.845.0002.pdf,40,continuation,0,ok,knn,knn,,,continuation,0.944,0,0,0.939,,
+3.5.845.0002.pdf,41,front,0,ok,knn,ocr,,,front,1.0,0,0,0.971,,
+3.5.845.0002.pdf,42,continuation,0,ok,knn,knn,,,continuation,0.942,0,0,0.96,,
+3.5.845.0002.pdf,43,front,0,ok,knn,ocr,,,front,1.0,0,0,0.929,U-1,
+3.5.845.0002.pdf,44,continuation,0,ok,knn,knn,,,continuation,0.824,0,0,0.943,,
+3.5.845.0002.pdf,45,front,0,ok,knn,ocr,,,front,1.0,0,0,0.913,,
+3.5.845.0002.pdf,46,continuation,0,pending,knn,knn,,,continuation,0.756,0,0,0.942,,
+3.5.845.0002.pdf,47,front,0,ok,knn,ocr,,,front,1.0,0,0,0.948,U-1,
+3.5.845.0002.pdf,48,continuation,0,pending,knn,knn,,,continuation,0.657,0,0,0.903,,
+3.5.845.0002.pdf,49,front,0,ok,knn,ocr,,,front,1.0,180,0,0.981,,
+3.5.845.0002.pdf,50,front,0,ok,ocr,ocr,,,continuation,0.678,0,0,0.934,U-1,
+3.5.845.0002.pdf,51,front,0,ok,knn,ocr,,,front,1.0,0,0,0.938,,
+3.5.845.0002.pdf,52,continuation,0,ok,knn,knn,,,continuation,0.819,0,0,0.937,,
+3.5.845.0002.pdf,53,front,0,pending,knn,ocr,,,front,0.748,0,0,0.966,U-1,
+3.5.845.0002.pdf,54,continuation,0,pending,knn,knn,,,continuation,0.738,0,0,0.947,,
+3.5.845.0002.pdf,55,front,0,ok,knn,ocr,,,front,1.0,0,0,0.937,U-1,
+3.5.845.0002.pdf,56,continuation,0,pending,ocr_words,file_prior,,,front,0.503,180,0,0.969,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,57,front,0,ok,knn,ocr,,,front,1.0,0,0,0.928,,
+3.5.845.0002.pdf,58,continuation,0,pending,ocr_words,file_prior,,,front,0.37,180,0,0.942,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,59,front,0,pending,knn,ocr,,,front,0.474,180,0,0.941,,
+3.5.845.0002.pdf,60,front,0,ok,ocr,ocr,,,continuation,0.88,0,0,0.935,U-1,
+3.5.845.0002.pdf,61,front,0,ok,knn,ocr,,,front,0.932,0,0,0.91,,
+3.5.845.0002.pdf,62,continuation,0,pending,knn,knn,,,continuation,0.458,0,0,0.946,,
+3.5.845.0002.pdf,63,front,0,pending,knn,ocr,,,front,0.668,180,0,0.944,U-1,
+3.5.845.0002.pdf,64,front,0,ok,ocr,ocr,,,continuation,0.823,0,0,0.947,U-1,
+3.5.845.0002.pdf,65,front,0,ok,knn,ocr,,,front,0.802,180,0,0.972,U-1,
+3.5.845.0002.pdf,66,continuation,0,ok,knn,knn,,,continuation,0.874,0,0,0.945,,
+3.5.845.0002.pdf,67,front,0,pending,knn,ocr,,,front,0.667,180,0,0.889,U-1,
+3.5.845.0002.pdf,68,continuation,0,ok,knn,knn,,,continuation,0.804,0,0,0.962,,
+3.5.845.0002.pdf,69,front,0,ok,knn,ocr,,,front,1.0,0,0,0.966,,
+3.5.845.0002.pdf,70,continuation,0,ok,knn,knn,,,continuation,0.802,0,0,0.935,,
+3.5.845.0002.pdf,71,front,0,ok,knn,ocr,,,front,1.0,0,0,0.942,U-1,
+3.5.845.0002.pdf,72,continuation,0,ok,knn,knn,,,continuation,0.815,0,0,0.944,,
+3.5.845.0002.pdf,73,front,0,ok,knn,ocr,,,front,1.0,180,0,0.956,U-1,
+3.5.845.0002.pdf,74,continuation,0,ok,knn,knn,,,continuation,0.878,0,0,0.952,,
+3.5.845.0002.pdf,75,front,0,ok,knn,ocr,,,front,1.0,180,0,0.941,,
+3.5.845.0002.pdf,76,front,0,ok,ocr,ocr,,,continuation,0.878,0,0,0.931,U-1,
+3.5.845.0002.pdf,77,front,0,ok,knn,ocr,,,front,1.0,180,0,0.905,U-1,
+3.5.845.0002.pdf,78,continuation,0,pending,knn,knn,,,continuation,0.671,0,0,0.958,,
+3.5.845.0002.pdf,79,front,0,ok,knn,ocr,,,front,1.0,180,0,0.976,,
+3.5.845.0002.pdf,80,continuation,0,ok,knn,knn,,,continuation,0.875,0,0,0.942,,
+3.5.845.0002.pdf,81,front,0,ok,knn,ocr,,,front,0.934,180,0,0.938,U-1,
+3.5.845.0002.pdf,82,continuation,0,pending,knn,knn,,,continuation,0.733,0,0,0.939,,
+3.5.845.0002.pdf,83,front,0,ok,knn,ocr,,,front,1.0,0,0,0.934,U-1,
+3.5.845.0002.pdf,84,continuation,0,ok,knn,knn,,,continuation,0.829,0,0,0.943,,
+3.5.845.0002.pdf,85,front,0,ok,knn,ocr,,,front,1.0,0,0,0.943,U-1,
+3.5.845.0002.pdf,86,continuation,0,pending,ocr_words,file_prior,,,front,0.494,180,0,0.923,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,87,front,0,ok,knn,ocr,,,front,1.0,0,0,0.939,U-1,
+3.5.845.0002.pdf,88,continuation,0,pending,knn,knn,,,continuation,0.768,0,0,0.943,,
+3.5.845.0002.pdf,89,front,0,ok,knn,ocr,,,front,1.0,0,0,0.978,U-1,
+3.5.845.0002.pdf,90,front,0,ok,ocr,ocr,,,continuation,0.937,0,0,0.978,U-1,
+3.5.845.0002.pdf,91,front,0,ok,knn,ocr,,,front,1.0,0,0,0.965,,
+3.5.845.0002.pdf,92,continuation,0,ok,knn,knn,,,continuation,0.878,0,0,0.974,,
+3.5.845.0002.pdf,93,front,0,pending,knn,ocr,,,front,0.585,180,0,0.9,U-1,
+3.5.845.0002.pdf,94,continuation,0,pending,knn,knn,,,continuation,0.736,0,0,0.939,,
+3.5.845.0002.pdf,95,front,0,pending,knn,ocr,,,front,0.66,180,0,0.968,U-1,
+3.5.845.0002.pdf,96,continuation,0,pending,knn,knn,,,continuation,0.746,0,0,0.918,,
+3.5.845.0002.pdf,97,front,0,ok,knn,ocr,,,front,1.0,0,0,0.938,,
+3.5.845.0002.pdf,98,continuation,0,pending,knn,knn,,,continuation,0.682,0,0,0.954,,
+3.5.845.0002.pdf,99,front,0,ok,knn,ocr,,,front,1.0,0,0,0.953,U-1,
+3.5.845.0002.pdf,100,continuation,0,pending,ocr_words,file_prior,,,front,0.503,180,0,0.958,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,101,front,0,pending,ocr_words,ocr,,,continuation,0.797,180,0,0.984,,
+3.5.845.0002.pdf,102,continuation,0,pending,ocr_words,file_prior,,,front,0.424,180,0,0.941,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,103,front,0,ok,knn,ocr,,,front,1.0,0,0,0.922,U-1,
+3.5.845.0002.pdf,104,continuation,0,pending,ocr_words,file_prior,,,front,0.516,180,0,0.89,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,105,front,0,ok,knn,ocr,,,front,1.0,0,0,0.921,U-1,
+3.5.845.0002.pdf,106,continuation,0,pending,ocr_words,file_prior,,,front,0.437,180,0,0.977,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,107,front,0,ok,knn,ocr,,,front,0.939,0,0,0.956,,
+3.5.845.0002.pdf,108,continuation,0,pending,knn,file_prior,,,continuation,0.496,180,0,0.956,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,109,front,0,ok,knn,ocr,,,front,0.878,180,0,0.961,U-1,
+3.5.845.0002.pdf,110,continuation,0,pending,ocr_words,file_prior,,,front,0.403,180,0,0.925,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,111,front,0,ok,knn,ocr,,,front,1.0,0,0,0.925,U-1,
+3.5.845.0002.pdf,112,continuation,0,pending,ocr_words,file_prior,,,front,0.436,180,0,0.927,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,113,front,0,pending,knn,ocr,,,front,0.797,180,0,0.924,,
+3.5.845.0002.pdf,114,continuation,0,ok,knn,knn,,,continuation,0.935,0,0,0.936,,
+3.5.845.0002.pdf,115,front,0,ok,knn,ocr,,,front,1.0,0,0,0.949,U-1,
+3.5.845.0002.pdf,116,continuation,0,pending,knn,knn,,,continuation,0.733,0,0,0.926,,
+3.5.845.0002.pdf,117,front,0,ok,knn,ocr,,,front,0.828,180,0,0.952,U-1,
+3.5.845.0002.pdf,118,continuation,0,pending,ocr_words,file_prior,,,front,0.408,180,0,0.976,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,119,front,0,ok,knn,ocr,,,front,0.94,0,0,0.95,U-1,
+3.5.845.0002.pdf,120,continuation,0,pending,knn,file_prior,,,continuation,0.419,180,0,0.96,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,121,front,0,ok,knn,ocr,,,front,1.0,0,0,0.96,U-1,
+3.5.845.0002.pdf,122,continuation,0,pending,ocr_words,file_prior,,,front,0.427,180,0,0.918,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,123,front,0,pending,knn,ocr,,,front,0.59,180,0,0.945,U-1,
+3.5.845.0002.pdf,124,continuation,0,ok,knn,knn,,,continuation,0.931,0,0,0.978,,
+3.5.845.0002.pdf,125,front,0,ok,knn,ocr,,,front,1.0,0,0,0.972,U-1,
+3.5.845.0002.pdf,126,continuation,0,pending,knn,file_prior,,,continuation,0.411,180,0,0.933,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,127,front,0,pending,knn,ocr,,,front,0.538,180,0,0.921,U-1,
+3.5.845.0002.pdf,128,continuation,0,pending,ocr_words,file_prior,,,front,0.522,180,0,0.922,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,129,front,0,ok,knn,ocr,,,front,0.821,180,0,0.918,U-1,
+3.5.845.0002.pdf,130,continuation,0,pending,ocr_words,file_prior,,,front,0.428,180,0,0.977,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,131,front,0,ok,knn,ocr,,,front,1.0,180,0,0.966,U-1,
+3.5.845.0002.pdf,132,continuation,0,pending,ocr_words,file_prior,,,front,0.387,180,0,0.939,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,133,front,0,ok,knn,ocr,,,front,0.942,180,0,0.962,U-1,
+3.5.845.0002.pdf,134,continuation,0,pending,ocr_words,file_prior,,,front,0.428,180,0,0.913,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,135,front,0,ok,knn,ocr,,,front,1.0,0,0,0.954,U-1,
+3.5.845.0002.pdf,136,continuation,0,ok,knn,knn,,,continuation,0.931,0,0,0.931,,
+3.5.845.0002.pdf,137,front,0,ok,knn,ocr,,,front,1.0,0,0,0.933,U-1,
+3.5.845.0002.pdf,138,continuation,0,pending,ocr_words,file_prior,,,front,0.419,180,0,0.961,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,139,front,0,ok,knn,ocr,,,front,0.817,180,0,0.918,U-1,
+3.5.845.0002.pdf,140,continuation,0,pending,ocr_words,file_prior,,,front,0.592,180,0,0.953,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,141,front,0,pending,knn,ocr,,,front,0.769,180,0,0.948,U-1,
+3.5.845.0002.pdf,142,continuation,0,pending,knn,file_prior,,,continuation,0.429,180,0,0.96,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,143,front,0,ok,knn,ocr,,,front,0.887,180,0,0.952,,
+3.5.845.0002.pdf,144,continuation,0,pending,ocr_words,file_prior,,,front,0.65,180,0,0.914,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,145,front,0,pending,knn,ocr,,,front,0.772,180,0,0.936,U-1,
+3.5.845.0002.pdf,146,continuation,0,ok,knn,knn,,,continuation,0.868,0,0,0.948,,
+3.5.845.0002.pdf,147,front,0,pending,knn,ocr,,,front,0.385,180,0,0.929,U-1,
+3.5.845.0002.pdf,148,continuation,0,pending,ocr_words,file_prior,,,front,0.49,180,0,0.949,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,149,front,0,ok,knn,ocr,,,front,1.0,0,0,0.934,U-1,
+3.5.845.0002.pdf,150,continuation,0,pending,ocr_words,file_prior,,,front,0.522,180,0,0.934,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,151,front,0,ok,knn,ocr,,,front,1.0,0,0,0.937,U-1,
+3.5.845.0002.pdf,152,continuation,0,pending,ocr_words,file_prior,,,front,0.508,180,0,0.984,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,153,front,0,ok,knn,ocr,,,front,1.0,0,0,0.916,U-1,
+3.5.845.0002.pdf,154,continuation,0,pending,ocr_words,file_prior,,,front,0.429,180,0,0.881,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,155,front,0,ok,knn,ocr,,,front,1.0,0,0,0.934,U-1,
+3.5.845.0002.pdf,156,continuation,0,pending,ocr_words,file_prior,,,front,0.573,180,0,0.969,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,157,front,0,pending,knn,ocr,,,front,0.443,180,0,0.959,U-1,
+3.5.845.0002.pdf,158,continuation,0,pending,ocr_words,file_prior,,,front,0.494,180,0,0.897,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0002.pdf,159,front,0,ok,knn,ocr,,,front,0.883,180,0,0.945,U-1,
+3.5.845.0002.pdf,160,continuation,0,pending,ocr_words,file_prior,,,front,0.535,180,0,0.911,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,1,front,0,ok,knn,ocr,,,front,0.877,180,0,0.935,U-1,
+3.5.845.0003.pdf,2,continuation,0,pending,knn,file_prior,,,continuation,0.367,180,0,0.921,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,3,front,0,pending,knn,ocr,,,front,0.751,180,0,0.921,U-1,
+3.5.845.0003.pdf,4,continuation,0,pending,ocr_words,file_prior,,,front,0.5,180,0,0.986,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,5,front,0,pending,knn,ocr,,,front,0.522,180,0,0.954,U-1,
+3.5.845.0003.pdf,6,continuation,0,pending,knn,knn,,,continuation,0.526,0,0,0.961,,
+3.5.845.0003.pdf,7,front,0,ok,knn,ocr,,,front,1.0,0,0,0.926,U-1,
+3.5.845.0003.pdf,8,continuation,0,pending,ocr_words,file_prior,,,front,0.654,180,0,0.98,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,9,front,0,ok,knn,ocr,,,front,1.0,0,0,0.918,U-1,
+3.5.845.0003.pdf,10,continuation,0,pending,ocr_words,file_prior,,,front,0.443,180,0,0.966,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,11,front,0,ok,knn,ocr,,,front,0.886,180,0,0.955,U-1,
+3.5.845.0003.pdf,12,continuation,0,ok,knn,knn,,,continuation,0.869,0,0,0.928,,
+3.5.845.0003.pdf,13,front,0,ok,knn,ocr,,,front,1.0,0,0,0.931,U-1,
+3.5.845.0003.pdf,14,continuation,0,pending,ocr_words,file_prior,,,front,0.428,180,0,0.95,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,15,front,0,ok,knn,ocr,,,front,0.941,180,0,0.924,,
+3.5.845.0003.pdf,16,continuation,0,pending,knn,knn,,,continuation,0.672,0,0,0.951,,
+3.5.845.0003.pdf,17,front,0,ok,knn,ocr,,,front,0.874,180,0,0.932,U-1,
+3.5.845.0003.pdf,18,continuation,0,pending,ocr_words,file_prior,,,front,0.57,180,0,0.948,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,19,front,0,ok,knn,ocr,,,front,0.885,180,0,0.937,U-1,
+3.5.845.0003.pdf,20,continuation,0,ok,knn,knn,,,continuation,0.87,0,0,0.941,,
+3.5.845.0003.pdf,21,front,0,ok,knn,ocr,,,front,1.0,180,0,0.962,U-1,
+3.5.845.0003.pdf,22,continuation,0,pending,knn,knn,,,continuation,0.52,0,0,0.922,,
+3.5.845.0003.pdf,23,front,0,ok,knn,ocr,,,front,0.883,180,0,0.958,U-1,
+3.5.845.0003.pdf,24,continuation,0,pending,ocr_words,file_prior,,,front,0.575,180,0,0.92,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,25,front,0,ok,knn,ocr,,,front,0.879,180,0,0.939,U-1,
+3.5.845.0003.pdf,26,continuation,0,pending,ocr_words,file_prior,,,front,0.369,180,0,0.911,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,27,front,0,ok,knn,ocr,,,front,1.0,0,0,0.94,U-1,
+3.5.845.0003.pdf,28,continuation,0,ok,knn,knn,,,continuation,0.941,0,0,0.976,,
+3.5.845.0003.pdf,29,front,0,ok,knn,ocr,,,front,1.0,0,0,0.943,U-1,
+3.5.845.0003.pdf,30,continuation,0,pending,knn,file_prior,,,continuation,0.419,180,0,0.92,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,31,front,0,pending,knn,ocr,,,front,0.603,180,0,0.937,U-1,
+3.5.845.0003.pdf,32,continuation,0,ok,knn,knn,,,continuation,1.0,0,0,0.983,,
+3.5.845.0003.pdf,33,front,0,ok,knn,ocr,,,front,1.0,0,0,0.951,U-1,
+3.5.845.0003.pdf,34,continuation,0,ok,knn,knn,,,continuation,0.881,0,0,0.96,,
+3.5.845.0003.pdf,35,front,0,pending,knn,ocr,,,front,0.726,180,0,0.944,U-1,
+3.5.845.0003.pdf,36,continuation,0,ok,knn,knn,,,continuation,0.87,0,0,0.961,,
+3.5.845.0003.pdf,37,front,0,ok,knn,ocr,,,front,0.878,180,0,0.943,,
+3.5.845.0003.pdf,38,continuation,0,pending,ocr_words,file_prior,,,front,0.437,180,0,0.977,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,39,front,0,ok,knn,ocr,,,front,0.937,0,0,0.973,U-1,
+3.5.845.0003.pdf,40,continuation,0,pending,ocr_words,file_prior,,,front,0.448,180,0,0.974,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,41,front,0,pending,ocr_words,ocr,,,continuation,0.603,180,0,0.944,,
+3.5.845.0003.pdf,42,continuation,0,ok,knn,knn,,,continuation,0.934,0,0,0.934,,
+3.5.845.0003.pdf,43,front,0,ok,knn,ocr,,,front,0.812,180,0,0.913,U-1,
+3.5.845.0003.pdf,44,front,0,ok,knn,ocr,,,front,0.812,180,0,0.942,,
+3.5.845.0003.pdf,45,continuation,0,ok,knn,knn,,,continuation,0.814,0,0,0.926,,
+3.5.845.0003.pdf,46,front,0,pending,knn,ocr,,,front,0.674,180,0,0.97,U-1,
+3.5.845.0003.pdf,47,front,0,ok,knn,ocr,,,front,0.877,180,0,0.962,U-1,
+3.5.845.0003.pdf,48,continuation,0,pending,knn,file_prior,,,continuation,0.391,180,0,0.968,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,49,front,0,ok,knn,ocr,,,front,1.0,0,0,0.924,U-1,
+3.5.845.0003.pdf,50,continuation,0,pending,sequence,file_prior,,,ignore,0.452,180,0,0.952,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0003.pdf,51,front,0,ok,knn,ocr,,,front,1.0,0,0,0.935,U-1,
+3.5.845.0003.pdf,52,continuation,0,pending,knn,file_prior,,,continuation,0.487,180,0,0.941,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,53,front,0,ok,knn,ocr,,,front,0.873,0,0,0.94,U-1,
+3.5.845.0003.pdf,54,continuation,0,pending,ocr_words,file_prior,,,front,0.425,180,0,0.967,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,55,front,0,pending,knn,ocr,,,front,0.793,180,0,0.962,,
+3.5.845.0003.pdf,56,continuation,0,pending,knn,file_prior,,,continuation,0.356,180,0,1.0,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,57,front,0,pending,ocr_words,ocr,,,continuation,0.429,180,0,0.933,,
+3.5.845.0003.pdf,58,continuation,0,pending,ocr_words,file_prior,,,front,0.368,180,0,0.957,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,59,front,0,pending,ocr_words,ocr,,,ignore,0.44,180,0,0.948,,
+3.5.845.0003.pdf,60,continuation,0,ok,knn,knn,,,continuation,1.0,0,0,0.954,,
+3.5.845.0003.pdf,61,front,0,ok,knn,ocr,,,front,0.942,0,0,0.961,,
+3.5.845.0003.pdf,62,continuation,0,pending,ocr_words,file_prior,,,front,0.557,180,0,0.957,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,63,front,0,pending,knn,ocr,,,front,0.79,180,0,0.944,U-1,
+3.5.845.0003.pdf,64,continuation,0,ok,knn,knn,,,continuation,0.882,0,0,0.946,,
+3.5.845.0003.pdf,65,front,0,ok,knn,ocr,,,front,0.928,0,0,0.956,U-1,
+3.5.845.0003.pdf,66,continuation,0,pending,knn,knn,,,continuation,0.674,0,0,0.949,,
+3.5.845.0003.pdf,67,front,0,ok,knn,ocr,,,front,1.0,0,0,0.949,U-1,
+3.5.845.0003.pdf,68,continuation,0,ok,knn,knn,,,continuation,0.872,0,0,0.95,,
+3.5.845.0003.pdf,69,front,0,ok,knn,ocr,,,front,1.0,0,0,0.946,U-1,
+3.5.845.0003.pdf,70,continuation,0,ok,knn,knn,,,continuation,0.817,0,0,0.945,,
+3.5.845.0003.pdf,71,front,0,ok,knn,ocr,,,front,1.0,0,0,0.944,U-1,
+3.5.845.0003.pdf,72,continuation,0,ok,knn,knn,,,continuation,0.812,0,0,0.915,,
+3.5.845.0003.pdf,73,front,0,pending,knn,ocr,,,front,0.769,180,0,0.97,U-1,
+3.5.845.0003.pdf,74,continuation,0,ok,knn,knn,,,continuation,0.881,0,0,0.944,,
+3.5.845.0003.pdf,75,front,0,pending,knn,ocr,,,front,0.76,180,0,0.969,U-1,
+3.5.845.0003.pdf,76,continuation,0,ok,knn,knn,,,continuation,0.881,0,0,0.926,,
+3.5.845.0003.pdf,77,front,0,ok,knn,ocr,,,front,1.0,0,0,0.941,U-1,
+3.5.845.0003.pdf,78,continuation,0,pending,ocr_words,file_prior,,,front,0.559,180,0,0.947,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,79,front,0,ok,knn,ocr,,,front,1.0,0,0,0.951,U-1,
+3.5.845.0003.pdf,80,continuation,0,ok,knn,knn,,,continuation,0.811,0,0,0.965,,
+3.5.845.0003.pdf,81,front,0,ok,knn,ocr,,,front,1.0,0,0,0.939,U-1,
+3.5.845.0003.pdf,82,continuation,0,pending,knn,knn,,,continuation,0.755,0,0,0.948,,
+3.5.845.0003.pdf,83,front,0,ok,knn,ocr,,,front,1.0,0,0,0.938,U-1,
+3.5.845.0003.pdf,84,continuation,0,pending,knn,knn,,,continuation,0.76,0,0,0.934,,
+3.5.845.0003.pdf,85,front,0,ok,knn,ocr,,,front,1.0,0,0,0.955,U-1,
+3.5.845.0003.pdf,86,continuation,0,pending,knn,knn,,,continuation,0.757,0,0,0.956,,
+3.5.845.0003.pdf,87,front,0,ok,knn,ocr,,,front,1.0,0,0,0.944,U-1,
+3.5.845.0003.pdf,88,continuation,0,ok,knn,knn,,,continuation,0.942,0,0,0.966,,
+3.5.845.0003.pdf,89,front,0,pending,knn,ocr,,,front,0.764,180,0,0.955,U-1,
+3.5.845.0003.pdf,90,continuation,0,pending,sequence,file_prior,,,ignore,0.461,180,0,0.956,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0003.pdf,91,front,0,ok,knn,ocr,,,front,1.0,0,0,0.926,U-1,
+3.5.845.0003.pdf,92,continuation,0,pending,ocr_words,file_prior,,,front,0.51,180,0,0.949,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,93,front,0,ok,knn,ocr,,,front,0.829,180,0,0.933,U-1,
+3.5.845.0003.pdf,94,continuation,0,pending,ocr_words,file_prior,,,front,0.605,180,0,0.965,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,95,front,0,ok,knn,ocr,,,front,0.937,0,0,0.953,U-1,
+3.5.845.0003.pdf,96,continuation,0,pending,knn,knn,,,continuation,0.614,0,0,0.937,,
+3.5.845.0003.pdf,97,front,0,pending,knn,ocr,,,front,0.653,180,0,0.963,,
+3.5.845.0003.pdf,98,continuation,0,ok,knn,knn,,,continuation,0.875,0,0,0.91,,
+3.5.845.0003.pdf,99,front,0,ok,knn,ocr,,,front,1.0,0,0,0.93,U-1,
+3.5.845.0003.pdf,100,continuation,0,ok,knn,knn,,,continuation,0.877,0,0,0.931,,
+3.5.845.0003.pdf,101,front,0,ok,knn,ocr,,,front,1.0,0,0,0.941,U-1,
+3.5.845.0003.pdf,102,continuation,0,ok,knn,knn,,,continuation,0.879,0,0,0.946,,
+3.5.845.0003.pdf,103,front,0,ok,knn,ocr,,,front,1.0,180,0,0.978,U-1,
+3.5.845.0003.pdf,104,continuation,0,pending,knn,knn,,,continuation,0.761,0,0,0.957,,
+3.5.845.0003.pdf,105,front,0,ok,knn,ocr,,,front,1.0,0,0,0.936,,
+3.5.845.0003.pdf,106,continuation,0,pending,ocr_words,file_prior,,,front,0.416,180,0,0.965,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,107,front,0,ok,knn,ocr,,,front,0.875,180,0,0.916,U-1,
+3.5.845.0003.pdf,108,continuation,0,pending,ocr_words,file_prior,,,front,0.438,180,0,0.962,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,109,front,0,ok,ocr,ocr,,,ignore,0.473,180,0,0.955,U-1,
+3.5.845.0003.pdf,110,continuation,0,ok,knn,knn,,,continuation,0.878,0,0,0.975,,
+3.5.845.0003.pdf,111,front,0,ok,knn,ocr,,,front,0.936,0,0,0.94,U-1,
+3.5.845.0003.pdf,112,continuation,0,pending,knn,knn,,,continuation,0.671,0,0,0.909,,
+3.5.845.0003.pdf,113,front,0,ok,knn,ocr,,,front,0.94,0,0,0.942,,
+3.5.845.0003.pdf,114,continuation,0,ok,knn,knn,,,continuation,1.0,0,0,0.963,,
+3.5.845.0003.pdf,115,front,0,ok,knn,ocr,,,front,1.0,0,0,0.929,U-1,
+3.5.845.0003.pdf,116,continuation,0,pending,ocr_words,file_prior,,,front,0.342,180,0,0.974,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,117,front,0,ok,knn,ocr,,,front,0.826,180,0,0.928,U-1,
+3.5.845.0003.pdf,118,continuation,0,ok,knn,knn,,,continuation,0.873,0,0,0.96,,
+3.5.845.0003.pdf,119,front,0,ok,knn,ocr,,,front,1.0,0,0,0.948,U-1,
+3.5.845.0003.pdf,120,continuation,0,ok,knn,knn,,,continuation,0.931,0,0,0.966,,
+3.5.845.0003.pdf,121,front,0,ok,knn,ocr,,,front,0.884,180,0,0.952,U-1,
+3.5.845.0003.pdf,122,continuation,0,ok,knn,knn,,,continuation,0.817,0,0,0.939,,
+3.5.845.0003.pdf,123,front,0,ok,knn,ocr,,,front,1.0,180,0,0.926,U-1,
+3.5.845.0003.pdf,124,continuation,0,ok,knn,knn,,,continuation,0.872,0,0,0.982,,
+3.5.845.0003.pdf,125,front,0,ok,knn,ocr,,,front,1.0,0,0,0.927,U-1,
+3.5.845.0003.pdf,126,continuation,0,ok,knn,knn,,,continuation,0.87,0,0,0.917,,
+3.5.845.0003.pdf,127,front,0,ok,knn,ocr,,,front,0.885,180,0,0.93,U-1,
+3.5.845.0003.pdf,128,continuation,0,pending,knn,knn,,,continuation,0.749,0,0,0.947,,
+3.5.845.0003.pdf,129,front,0,ok,knn,ocr,,,front,0.884,180,0,0.926,,
+3.5.845.0003.pdf,130,continuation,0,pending,ocr_words,file_prior,,,front,0.342,180,0,0.938,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,131,front,0,pending,knn,ocr,,,front,0.682,180,0,0.951,U-1,
+3.5.845.0003.pdf,132,continuation,0,pending,knn,file_prior,,,continuation,0.392,180,0,0.922,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,133,front,0,ok,knn,ocr,,,front,0.945,180,0,0.934,U-1,
+3.5.845.0003.pdf,134,continuation,0,ok,knn,knn,,,continuation,0.876,0,0,0.94,,
+3.5.845.0003.pdf,135,front,0,ok,knn,ocr,,,front,1.0,0,0,0.933,U-1,
+3.5.845.0003.pdf,136,continuation,0,pending,sequence,file_prior,,,ignore,0.387,180,0,0.978,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0003.pdf,137,front,0,ok,knn,ocr,,,front,1.0,180,0,0.95,U-1,
+3.5.845.0003.pdf,138,continuation,0,pending,ocr_words,file_prior,,,front,0.549,180,0,0.931,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,139,front,0,ok,knn,ocr,,,front,1.0,0,0,0.948,,
+3.5.845.0003.pdf,140,continuation,0,ok,knn,knn,,,continuation,1.0,0,0,0.933,,
+3.5.845.0003.pdf,141,front,0,ok,knn,ocr,,,front,1.0,0,0,0.941,U-1,
+3.5.845.0003.pdf,142,continuation,0,pending,knn,file_prior,,,continuation,0.391,180,0,0.925,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,143,front,0,ok,knn,ocr,,,front,1.0,0,0,0.917,U-1,
+3.5.845.0003.pdf,144,continuation,0,pending,ocr_words,file_prior,,,front,0.621,180,0,0.962,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,145,front,0,ok,knn,ocr,,,front,0.818,180,0,0.958,,
+3.5.845.0003.pdf,146,continuation,0,pending,ocr_words,file_prior,,,front,0.416,180,0,0.974,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0003.pdf,147,front,0,ok,knn,ocr,,,front,1.0,0,0,0.965,U-1,
+3.5.845.0003.pdf,148,continuation,0,ok,knn,knn,,,continuation,0.94,0,0,0.965,,
+3.5.845.0003.pdf,149,front,0,ok,knn,ocr,,,front,1.0,0,0,0.919,U-1,
+3.5.845.0003.pdf,150,continuation,0,ok,knn,knn,,,continuation,0.939,0,0,0.968,,
+3.5.845.0003.pdf,151,front,0,ok,knn,ocr,,,front,1.0,0,0,0.976,,
+3.5.845.0003.pdf,152,continuation,0,ok,knn,knn,,,continuation,0.939,0,0,0.982,,
+3.5.845.0003.pdf,153,front,0,ok,knn,ocr,,,front,1.0,0,0,0.896,,
+3.5.845.0003.pdf,154,continuation,0,pending,ocr_words,file_prior,,,front,0.499,180,0,0.934,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,1,front,0,ok,knn,ocr,,,front,1.0,0,0,0.928,,
+3.5.845.0004.pdf,2,continuation,0,ok,knn,knn,,,continuation,0.818,0,0,0.967,,
+3.5.845.0004.pdf,3,front,0,ok,knn,ocr,,,front,1.0,0,0,0.959,U-1,
+3.5.845.0004.pdf,4,continuation,0,pending,sequence,file_prior,,,ignore,0.457,180,0,0.965,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0004.pdf,5,front,0,ok,knn,ocr,,,front,1.0,0,0,0.922,U-1,
+3.5.845.0004.pdf,6,continuation,0,pending,sequence,file_prior,,,ignore,0.374,180,0,0.971,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0004.pdf,7,front,0,ok,knn,ocr,,,front,1.0,0,0,0.936,U-1,
+3.5.845.0004.pdf,8,continuation,0,ok,knn,knn,,,continuation,0.941,0,0,0.937,,
+3.5.845.0004.pdf,9,front,0,ok,knn,ocr,,,front,1.0,0,0,0.916,U-1,
+3.5.845.0004.pdf,10,continuation,0,ok,knn,knn,,,continuation,0.817,0,0,0.965,,
+3.5.845.0004.pdf,11,front,0,ok,knn,ocr,,,front,1.0,0,0,0.958,U-1,
+3.5.845.0004.pdf,12,continuation,0,ok,knn,knn,,,continuation,0.814,0,0,0.923,,
+3.5.845.0004.pdf,13,front,0,ok,knn,ocr,,,front,1.0,0,0,0.965,U-1,
+3.5.845.0004.pdf,14,continuation,0,pending,sequence,file_prior,,,ignore,0.335,180,0,0.947,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0004.pdf,15,front,0,ok,knn,ocr,,,front,1.0,0,0,0.943,,
+3.5.845.0004.pdf,16,continuation,0,ok,knn,knn,,,continuation,0.834,0,0,0.905,,
+3.5.845.0004.pdf,17,front,0,ok,knn,ocr,,,front,1.0,0,0,0.966,,
+3.5.845.0004.pdf,18,continuation,0,ok,knn,knn,,,continuation,0.876,0,0,0.911,,
+3.5.845.0004.pdf,19,front,0,ok,knn,ocr,,,front,1.0,0,0,0.964,,
+3.5.845.0004.pdf,20,continuation,0,pending,knn,knn,,,continuation,0.474,0,0,0.903,,
+3.5.845.0004.pdf,21,front,0,pending,knn,ocr,,,front,0.741,180,0,0.958,U-1,
+3.5.845.0004.pdf,22,continuation,0,pending,ocr_words,file_prior,,,front,0.737,180,0,0.917,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,23,front,0,ok,knn,ocr,,,front,1.0,0,0,0.91,U-1,
+3.5.845.0004.pdf,24,continuation,0,pending,knn,file_prior,,,continuation,0.561,180,0,0.949,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,25,front,0,ok,knn,ocr,,,front,1.0,0,0,0.95,U-1,
+3.5.845.0004.pdf,26,continuation,0,pending,knn,file_prior,,,continuation,0.497,180,0,0.939,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,27,front,0,ok,knn,ocr,,,front,1.0,0,0,0.928,U-1,
+3.5.845.0004.pdf,28,continuation,0,pending,knn,file_prior,,,continuation,0.474,180,0,0.91,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,29,front,0,ok,knn,ocr,,,front,1.0,0,0,0.931,U-1,
+3.5.845.0004.pdf,30,continuation,0,pending,ocr_words,file_prior,,,front,0.569,180,0,0.932,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,31,front,0,pending,knn,ocr,,,front,0.588,180,0,0.939,U-1,
+3.5.845.0004.pdf,32,continuation,0,pending,sequence,file_prior,,,ignore,0.464,180,0,0.928,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0004.pdf,33,front,0,ok,knn,ocr,,,front,0.807,180,0,0.945,U-1,
+3.5.845.0004.pdf,34,continuation,0,pending,ocr_words,file_prior,,,front,0.36,180,0,0.964,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,35,front,0,pending,knn,ocr,,,front,0.518,180,0,0.927,,
+3.5.845.0004.pdf,36,continuation,0,ok,knn,knn,,,continuation,0.817,0,0,0.93,,
+3.5.845.0004.pdf,37,front,0,ok,knn,ocr,,,front,1.0,0,0,0.948,U-1,
+3.5.845.0004.pdf,38,continuation,0,pending,knn,file_prior,,,continuation,0.391,180,0,0.918,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,39,front,0,ok,knn,ocr,,,front,1.0,0,0,0.937,U-1,
+3.5.845.0004.pdf,40,continuation,0,ok,knn,knn,,,continuation,0.881,0,0,0.955,,
+3.5.845.0004.pdf,41,front,0,ok,knn,ocr,,,front,1.0,0,0,0.933,U-1,
+3.5.845.0004.pdf,42,continuation,0,pending,ocr_words,file_prior,,,front,0.429,180,0,0.959,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,43,front,0,ok,knn,ocr,,,front,0.879,180,0,0.942,U-1,
+3.5.845.0004.pdf,44,continuation,0,ok,knn,knn,,,continuation,0.819,0,0,0.939,,
+3.5.845.0004.pdf,45,front,0,ok,knn,ocr,,,front,1.0,180,0,0.948,U-1,
+3.5.845.0004.pdf,46,continuation,0,pending,knn,file_prior,,,continuation,0.399,180,0,0.942,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,47,front,0,ok,knn,ocr,,,front,1.0,0,0,0.93,U-1,
+3.5.845.0004.pdf,48,continuation,0,ok,knn,knn,,,continuation,0.882,0,0,0.959,,
+3.5.845.0004.pdf,49,front,0,ok,knn,ocr,,,front,1.0,180,0,0.939,U-1,
+3.5.845.0004.pdf,50,continuation,0,pending,knn,knn,,,continuation,0.533,0,0,0.943,,
+3.5.845.0004.pdf,51,front,0,ok,knn,ocr,,,front,1.0,0,0,0.956,,
+3.5.845.0004.pdf,52,continuation,0,pending,knn,file_prior,,,continuation,0.379,180,0,0.953,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,53,front,0,ok,knn,ocr,,,front,0.886,180,0,0.947,U-1,
+3.5.845.0004.pdf,54,continuation,0,pending,knn,knn,,,continuation,0.748,0,0,0.932,,
+3.5.845.0004.pdf,55,front,0,ok,knn,ocr,,,front,1.0,0,0,0.918,,
+3.5.845.0004.pdf,56,continuation,0,ok,knn,knn,,,continuation,0.941,0,0,0.941,,
+3.5.845.0004.pdf,57,front,0,ok,knn,ocr,,,front,1.0,0,0,0.893,U-1,
+3.5.845.0004.pdf,58,continuation,0,ok,knn,knn,,,continuation,0.94,0,0,0.939,,
+3.5.845.0004.pdf,59,front,0,ok,knn,ocr,,,front,1.0,0,0,0.948,,
+3.5.845.0004.pdf,60,continuation,0,pending,ocr_words,file_prior,,,front,0.596,180,0,0.91,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,61,front,0,ok,knn,ocr,,,front,1.0,0,0,0.973,U-1,
+3.5.845.0004.pdf,62,continuation,0,ok,knn,knn,,,continuation,0.939,0,0,0.933,,
+3.5.845.0004.pdf,63,front,0,ok,knn,ocr,,,front,1.0,0,0,0.922,U-1,
+3.5.845.0004.pdf,64,continuation,0,pending,ocr_words,file_prior,,,front,0.347,180,0,0.948,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,65,front,0,ok,knn,ocr,,,front,1.0,0,0,0.943,,
+3.5.845.0004.pdf,66,continuation,0,pending,ocr_words,file_prior,,,front,0.56,180,0,0.934,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,67,front,0,pending,knn,ocr,,,front,0.517,180,0,0.911,,
+3.5.845.0004.pdf,68,continuation,0,pending,ocr_words,knn,,,front,0.47,0,0,0.946,,
+3.5.845.0004.pdf,69,front,0,pending,knn,ocr,,,front,0.581,180,0,0.944,U-1,
+3.5.845.0004.pdf,70,continuation,0,pending,ocr_words,file_prior,,,front,0.436,180,0,0.956,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,71,front,0,pending,ocr_words,ocr,,,continuation,0.669,180,0,0.968,,
+3.5.845.0004.pdf,72,continuation,0,pending,ocr_words,file_prior,,,front,0.516,180,0,0.958,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,73,front,0,ok,ocr,ocr,,,continuation,0.598,180,0,0.979,U-1,
+3.5.845.0004.pdf,74,continuation,0,pending,ocr_words,file_prior,,,front,0.368,180,0,0.954,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,75,front,0,pending,ocr_words,ocr,,,continuation,0.797,180,0,0.973,,
+3.5.845.0004.pdf,76,continuation,0,ok,knn,knn,,,continuation,0.876,0,0,0.943,,
+3.5.845.0004.pdf,77,front,0,ok,knn,ocr,,,front,0.938,0,0,0.944,,
+3.5.845.0004.pdf,78,continuation,0,ok,knn,knn,,,continuation,0.938,0,0,0.948,,
+3.5.845.0004.pdf,79,front,0,ok,knn,ocr,,,front,0.931,0,0,0.95,,
+3.5.845.0004.pdf,80,continuation,0,ok,knn,knn,,,continuation,0.94,0,0,0.938,,
+3.5.845.0004.pdf,81,front,0,ok,knn,ocr,,,front,1.0,0,0,0.933,,
+3.5.845.0004.pdf,82,continuation,0,pending,ocr_words,file_prior,,,front,0.494,180,0,0.922,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,83,front,0,ok,knn,ocr,,,front,1.0,0,0,0.962,U-1,
+3.5.845.0004.pdf,84,continuation,0,ok,knn,knn,,,continuation,0.818,0,0,0.965,,
+3.5.845.0004.pdf,85,front,0,ok,knn,ocr,,,front,1.0,0,0,0.961,U-1,
+3.5.845.0004.pdf,86,continuation,0,ok,knn,knn,,,continuation,0.875,0,0,0.971,,
+3.5.845.0004.pdf,87,front,0,ok,knn,ocr,,,front,1.0,0,0,0.922,U-1,
+3.5.845.0004.pdf,88,continuation,0,ok,knn,knn,,,continuation,1.0,0,0,0.945,,
+3.5.845.0004.pdf,89,front,0,ok,knn,ocr,,,front,1.0,0,0,0.928,U-1,
+3.5.845.0004.pdf,90,continuation,0,pending,ocr_words,file_prior,,,front,0.573,180,0,0.951,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,91,front,0,ok,knn,ocr,,,front,1.0,0,0,0.943,,
+3.5.845.0004.pdf,92,continuation,0,ok,knn,knn,,,continuation,0.823,0,0,0.957,,
+3.5.845.0004.pdf,93,front,0,ok,knn,ocr,,,front,1.0,0,0,0.938,U-1,
+3.5.845.0004.pdf,94,continuation,0,ok,knn,knn,,,continuation,0.879,0,0,0.972,,
+3.5.845.0004.pdf,95,front,0,ok,knn,ocr,,,front,1.0,0,0,0.961,U-1,
+3.5.845.0004.pdf,96,continuation,0,ok,knn,knn,,,continuation,0.875,0,0,0.98,,
+3.5.845.0004.pdf,97,front,0,ok,knn,ocr,,,front,1.0,0,0,0.934,,
+3.5.845.0004.pdf,98,continuation,0,ok,knn,knn,,,continuation,0.82,0,0,0.94,,
+3.5.845.0004.pdf,99,front,0,ok,knn,ocr,,,front,1.0,0,0,0.945,U-1,
+3.5.845.0004.pdf,100,continuation,0,ok,knn,knn,,,continuation,0.881,0,0,0.949,,
+3.5.845.0004.pdf,101,front,0,ok,knn,ocr,,,front,1.0,0,0,0.929,U-1,
+3.5.845.0004.pdf,102,continuation,0,ok,knn,knn,,,continuation,0.877,0,0,0.935,,
+3.5.845.0004.pdf,103,front,0,ok,knn,ocr,,,front,1.0,0,0,0.946,U-1,
+3.5.845.0004.pdf,104,continuation,0,pending,ocr_words,file_prior,,,front,0.357,180,0,0.943,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,105,front,0,ok,knn,ocr,,,front,0.884,180,0,0.97,U-1,
+3.5.845.0004.pdf,106,continuation,0,pending,knn,knn,,,continuation,0.654,0,0,0.941,,
+3.5.845.0004.pdf,107,front,0,ok,knn,ocr,,,front,0.813,180,0,0.93,U-1,
+3.5.845.0004.pdf,108,continuation,0,pending,knn,knn,,,continuation,0.711,0,0,0.912,,
+3.5.845.0004.pdf,109,front,0,ok,knn,ocr,,,front,0.821,180,0,0.939,U-1,
+3.5.845.0004.pdf,110,continuation,0,pending,ocr_words,file_prior,,,front,0.597,180,0,0.916,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,111,front,0,ok,knn,ocr,,,front,0.876,180,0,0.913,,
+3.5.845.0004.pdf,112,continuation,0,pending,knn,knn,,,continuation,0.73,0,0,0.925,,
+3.5.845.0004.pdf,113,front,0,ok,knn,ocr,,,front,1.0,180,0,0.946,,
+3.5.845.0004.pdf,114,continuation,0,pending,knn,file_prior,,,continuation,0.581,180,0,0.931,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,115,front,0,ok,knn,ocr,,,front,0.886,180,0,0.877,U-1,
+3.5.845.0004.pdf,116,continuation,0,pending,ocr_words,file_prior,,,front,0.45,180,0,0.931,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,117,front,0,ok,knn,ocr,,,front,1.0,0,0,0.953,,
+3.5.845.0004.pdf,118,continuation,0,pending,knn,knn,,,continuation,0.602,0,0,0.911,,
+3.5.845.0004.pdf,119,front,0,pending,knn,ocr,,,front,0.754,180,0,0.921,U-1,
+3.5.845.0004.pdf,120,continuation,0,pending,knn,knn,,,continuation,0.474,0,0,0.92,,
+3.5.845.0004.pdf,121,front,0,ok,knn,ocr,,,front,1.0,0,0,0.907,,
+3.5.845.0004.pdf,122,continuation,0,pending,knn,knn,,,continuation,0.654,0,0,0.914,,
+3.5.845.0004.pdf,123,front,0,pending,knn,ocr,,,front,0.799,180,0,0.931,,
+3.5.845.0004.pdf,124,continuation,0,pending,knn,knn,,,continuation,0.656,0,0,0.933,,
+3.5.845.0004.pdf,125,front,0,ok,knn,ocr,,,front,0.871,180,0,0.943,U-1,
+3.5.845.0004.pdf,126,continuation,0,pending,knn,knn,,,continuation,0.659,0,0,0.919,,
+3.5.845.0004.pdf,127,front,0,ok,knn,ocr,,,front,0.872,180,0,0.96,U-1,
+3.5.845.0004.pdf,128,continuation,0,ok,knn,knn,,,continuation,0.87,0,0,0.939,,
+3.5.845.0004.pdf,129,front,0,pending,knn,ocr,,,front,0.759,180,0,0.939,,
+3.5.845.0004.pdf,130,continuation,0,ok,knn,knn,,,continuation,1.0,0,0,0.963,,
+3.5.845.0004.pdf,131,front,0,ok,knn,ocr,,,front,1.0,0,0,0.96,U-1,
+3.5.845.0004.pdf,132,continuation,0,pending,ocr_words,file_prior,,,front,0.44,180,0,0.937,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,133,front,0,ok,knn,ocr,,,front,1.0,0,0,0.94,U-1,
+3.5.845.0004.pdf,134,continuation,0,pending,ocr_words,file_prior,,,front,0.566,180,0,0.963,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,135,front,0,ok,knn,ocr,,,front,1.0,0,0,0.911,U-1,
+3.5.845.0004.pdf,136,continuation,0,ok,knn,knn,,,continuation,0.875,0,0,0.973,,
+3.5.845.0004.pdf,137,front,0,ok,knn,ocr,,,front,1.0,0,0,0.946,U-1,
+3.5.845.0004.pdf,138,continuation,0,pending,ocr_words,file_prior,,,front,0.567,180,0,0.943,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,139,front,0,ok,knn,ocr,,,front,1.0,0,0,0.934,U-1,
+3.5.845.0004.pdf,140,continuation,0,ok,knn,knn,,,continuation,0.82,0,0,0.947,,
+3.5.845.0004.pdf,141,front,0,ok,knn,ocr,,,front,1.0,0,0,0.907,U-1,
+3.5.845.0004.pdf,142,continuation,0,ok,knn,knn,,,continuation,0.941,0,0,0.963,,
+3.5.845.0004.pdf,143,front,0,ok,knn,ocr,,,front,1.0,0,0,0.949,U-1,
+3.5.845.0004.pdf,144,continuation,0,ok,knn,knn,,,continuation,0.94,0,0,0.944,,
+3.5.845.0004.pdf,145,front,0,ok,knn,ocr,,,front,1.0,0,0,0.951,,
+3.5.845.0004.pdf,146,continuation,0,ok,knn,knn,,,continuation,0.819,0,0,0.869,,
+3.5.845.0004.pdf,147,front,0,ok,knn,ocr,,,front,0.943,180,0,0.926,,
+3.5.845.0004.pdf,148,continuation,0,ok,knn,knn,,,continuation,0.812,0,0,0.94,,
+3.5.845.0004.pdf,149,front,0,ok,knn,ocr,,,front,1.0,0,0,0.963,,
+3.5.845.0004.pdf,150,continuation,0,ok,knn,knn,,,continuation,0.81,0,0,0.902,,
+3.5.845.0004.pdf,151,front,0,ok,knn,ocr,,,front,1.0,0,0,0.953,U-1,
+3.5.845.0004.pdf,152,continuation,0,pending,knn,knn,,,continuation,0.734,0,0,0.953,,
+3.5.845.0004.pdf,153,front,0,ok,knn,ocr,,,front,0.94,0,0,0.934,U-1,
+3.5.845.0004.pdf,154,continuation,0,pending,ocr_words,file_prior,,,front,0.363,180,0,0.969,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0004.pdf,155,front,0,ok,knn,ocr,,,front,0.875,180,0,0.93,U-1,
+3.5.845.0004.pdf,156,continuation,0,pending,knn,knn,,,continuation,0.654,0,0,0.946,,
+3.5.845.0004.pdf,157,front,0,ok,knn,ocr,,,front,0.8,180,0,0.925,U-1,
+3.5.845.0004.pdf,158,continuation,0,pending,knn,knn,,,continuation,0.706,0,0,0.913,,
+3.5.845.0004.pdf,159,front,0,ok,knn,ocr,,,front,0.882,180,0,0.956,U-1,
+3.5.845.0004.pdf,160,continuation,0,pending,knn,file_prior,,,continuation,0.444,180,0,0.938,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0005.pdf,1,front,0,ok,knn,ocr,,,front,1.0,0,0,0.93,U-1,
+3.5.845.0005.pdf,2,continuation,0,pending,knn,knn,,,continuation,0.712,0,0,0.909,,
+3.5.845.0005.pdf,3,front,0,ok,knn,ocr,,,front,0.881,180,0,0.925,U-1,
+3.5.845.0005.pdf,4,continuation,0,pending,knn,file_prior,,,continuation,0.436,180,0,0.928,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0005.pdf,5,front,0,ok,knn,ocr,,,front,0.88,180,0,0.963,U-1,
+3.5.845.0005.pdf,6,continuation,0,pending,knn,knn,,,continuation,0.713,0,0,0.907,,
+3.5.845.0005.pdf,7,front,0,ok,knn,ocr,,,front,0.881,180,0,0.955,U-1,
+3.5.845.0005.pdf,8,continuation,0,pending,knn,knn,,,continuation,0.743,0,0,0.939,,
+3.5.845.0005.pdf,9,front,0,ok,knn,ocr,,,front,1.0,0,0,0.947,U-1,
+3.5.845.0005.pdf,10,continuation,0,ok,knn,knn,,,continuation,0.801,0,0,0.915,,
+3.5.845.0005.pdf,11,front,0,ok,knn,ocr,,,front,1.0,0,0,0.922,U-1,
+3.5.845.0005.pdf,12,continuation,0,pending,ocr_words,file_prior,,,front,0.597,180,0,0.948,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0005.pdf,13,front,0,ok,knn,ocr,,,front,1.0,0,0,0.931,,
+3.5.845.0005.pdf,14,continuation,0,pending,ocr_words,file_prior,,,front,0.405,180,0,0.994,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0005.pdf,15,front,0,ok,knn,ocr,,,front,1.0,0,0,0.936,U-1,
+3.5.845.0005.pdf,16,continuation,0,pending,ocr_words,file_prior,,,front,0.494,180,0,0.949,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0005.pdf,17,front,0,ok,knn,ocr,,,front,1.0,0,0,0.96,,
+3.5.845.0005.pdf,18,continuation,0,pending,ocr_words,file_prior,,,front,0.434,180,0,0.933,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0005.pdf,19,front,0,ok,knn,ocr,,,front,1.0,0,0,0.917,,
+3.5.845.0005.pdf,20,continuation,0,ok,knn,knn,,,continuation,0.818,0,0,0.968,,
+3.5.845.0005.pdf,21,front,0,ok,knn,ocr,,,front,1.0,0,0,0.947,U-1,
+3.5.845.0005.pdf,22,continuation,0,ok,knn,knn,,,continuation,0.831,0,0,0.945,,
+3.5.845.0005.pdf,23,front,0,ok,knn,ocr,,,front,0.873,180,0,0.934,U-1,
+3.5.845.0005.pdf,24,continuation,0,ok,knn,knn,,,continuation,0.937,0,0,0.971,,
+3.5.845.0005.pdf,25,front,0,ok,knn,ocr,,,front,1.0,0,0,0.94,U-1,
+3.5.845.0005.pdf,26,continuation,0,pending,knn,knn,,,continuation,0.749,0,0,0.944,,
+3.5.845.0005.pdf,27,front,0,ok,knn,ocr,,,front,1.0,0,0,0.902,U-1,
+3.5.845.0005.pdf,28,continuation,0,ok,knn,knn,,,continuation,1.0,0,0,0.978,,
+3.5.845.0005.pdf,29,front,0,ok,knn,ocr,,,front,1.0,0,0,0.922,U-1,
+3.5.845.0005.pdf,30,continuation,0,pending,knn,knn,,,continuation,0.581,0,0,0.934,,
+3.5.845.0005.pdf,31,front,0,ok,knn,ocr,,,front,0.871,180,0,0.931,,
+3.5.845.0005.pdf,32,continuation,0,pending,knn,knn,,,continuation,0.656,0,0,0.937,,
+3.5.845.0005.pdf,33,front,0,ok,knn,ocr,,,front,0.87,180,0,0.943,U-1,
+3.5.845.0005.pdf,34,continuation,0,ok,knn,knn,,,continuation,0.941,0,0,0.943,,
+3.5.845.0005.pdf,35,front,0,ok,knn,ocr,,,front,0.936,0,0,0.945,U-1,
+3.5.845.0005.pdf,36,continuation,0,pending,knn,knn,,,continuation,0.723,0,0,0.939,,
+3.5.845.0005.pdf,37,front,0,ok,knn,ocr,,,front,1.0,0,0,0.908,U-1,
+3.5.845.0005.pdf,38,continuation,0,pending,ocr_words,file_prior,,,front,0.523,180,0,0.958,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0005.pdf,39,front,0,ok,knn,ocr,,,front,0.874,180,0,0.956,U-1,
+3.5.845.0005.pdf,40,continuation,0,pending,knn,knn,,,continuation,0.509,0,0,0.925,,
+3.5.845.0005.pdf,41,front,0,ok,knn,ocr,,,front,1.0,0,0,0.948,U-1,
+3.5.845.0005.pdf,42,continuation,0,pending,knn,knn,,,continuation,0.586,0,0,0.903,,
+3.5.845.0005.pdf,43,front,0,ok,knn,ocr,,,front,1.0,0,0,0.927,U-1,
+3.5.845.0005.pdf,44,continuation,0,pending,knn,knn,,,continuation,0.711,0,0,0.881,,
+3.5.845.0005.pdf,45,front,0,ok,knn,ocr,,,front,0.829,180,0,0.928,U-1,
+3.5.845.0005.pdf,46,continuation,0,pending,knn,knn,,,continuation,0.642,0,0,0.897,,
+3.5.845.0005.pdf,47,front,0,pending,knn,ocr,,,front,0.799,180,0,0.944,,
+3.5.845.0005.pdf,48,continuation,0,pending,knn,knn,,,continuation,0.644,0,0,0.921,,
+3.5.845.0005.pdf,49,front,0,ok,knn,ocr,,,front,1.0,0,0,0.934,U-1,
+3.5.845.0005.pdf,50,continuation,0,pending,ocr_words,file_prior,,,front,0.489,180,0,0.935,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0005.pdf,51,front,0,ok,knn,ocr,,,front,0.877,180,0,0.958,,
+3.5.845.0005.pdf,52,continuation,0,ok,knn,knn,,,continuation,0.807,0,0,0.945,,
+3.5.845.0005.pdf,53,front,0,ok,knn,ocr,,,front,1.0,0,0,0.898,U-1,
+3.5.845.0005.pdf,54,continuation,0,ok,knn,knn,,,continuation,0.872,0,0,0.939,,
+3.5.845.0005.pdf,55,front,0,ok,knn,ocr,,,front,1.0,0,0,0.968,U-1,
+3.5.845.0005.pdf,56,continuation,0,pending,knn,knn,,,continuation,0.777,0,0,0.913,,
+3.5.845.0005.pdf,57,front,0,ok,knn,ocr,,,front,0.808,180,0,0.961,U-1,
+3.5.845.0005.pdf,58,continuation,0,pending,knn,knn,,,continuation,0.72,0,0,0.933,,
+3.5.845.0005.pdf,59,front,0,ok,knn,ocr,,,front,0.883,180,0,0.928,U-1,
+3.5.845.0005.pdf,60,continuation,0,pending,knn,file_prior,,,continuation,0.5,180,0,0.941,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0005.pdf,61,front,0,ok,knn,ocr,,,front,0.828,180,0,0.947,U-1,
+3.5.845.0005.pdf,62,continuation,0,pending,ocr_words,file_prior,,,front,0.436,180,0,0.911,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0005.pdf,63,front,0,ok,knn,ocr,,,front,0.804,180,0,0.935,U-1,
+3.5.845.0005.pdf,64,continuation,0,pending,knn,knn,,,continuation,0.713,0,0,0.93,,
+3.5.845.0005.pdf,65,front,0,ok,knn,ocr,,,front,0.821,180,0,0.917,U-1,
+3.5.845.0005.pdf,66,continuation,0,pending,knn,knn,,,continuation,0.726,0,0,0.931,,
+3.5.845.0005.pdf,67,front,0,ok,knn,ocr,,,front,0.942,180,0,0.949,U-1,
+3.5.845.0005.pdf,68,continuation,0,pending,knn,knn,,,continuation,0.717,0,0,0.901,,
+3.5.845.0005.pdf,69,front,0,ok,knn,ocr,,,front,0.806,180,0,0.929,,
+3.5.845.0005.pdf,70,continuation,0,pending,knn,knn,,,continuation,0.58,0,0,0.934,,
+3.5.845.0005.pdf,71,front,0,ok,knn,ocr,,,front,1.0,0,0,0.912,U-1,
+3.5.845.0005.pdf,72,continuation,0,pending,knn,knn,,,continuation,0.719,0,0,0.92,,
+3.5.845.0005.pdf,73,front,0,ok,knn,ocr,,,front,0.815,180,0,0.913,,
+3.5.845.0005.pdf,74,continuation,0,pending,ocr_words,file_prior,,,front,0.447,180,0,0.915,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0005.pdf,75,front,0,ok,knn,ocr,,,front,0.812,180,0,0.954,U-1,
+3.5.845.0005.pdf,76,continuation,0,pending,knn,file_prior,,,continuation,0.439,180,0,0.932,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0005.pdf,77,front,0,pending,knn,ocr,,,front,0.742,180,0,0.934,U-1,
+3.5.845.0005.pdf,78,continuation,0,pending,knn,knn,,,continuation,0.581,0,0,0.937,,
+3.5.845.0005.pdf,79,front,0,ok,knn,ocr,,,front,0.883,180,0,0.929,U-1,
+3.5.845.0005.pdf,80,continuation,0,pending,knn,knn,,,continuation,0.575,0,0,0.924,,
+3.5.845.0005.pdf,81,front,0,pending,knn,ocr,,,front,0.797,180,0,0.941,U-1,
+3.5.845.0005.pdf,82,continuation,0,pending,knn,file_prior,,,continuation,0.513,180,0,0.92,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0005.pdf,83,front,0,ok,knn,ocr,,,front,1.0,0,0,0.908,U-1,
+3.5.845.0005.pdf,84,continuation,0,pending,ocr_words,file_prior,,,front,0.532,180,0,0.935,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0005.pdf,85,front,0,ok,knn,ocr,,,front,1.0,0,0,0.897,U-1,
+3.5.845.0005.pdf,86,continuation,0,pending,knn,knn,,,continuation,0.648,0,0,0.921,,
+3.5.845.0005.pdf,87,front,0,ok,knn,ocr,,,front,1.0,0,0,0.96,U-1,
+3.5.845.0005.pdf,88,continuation,0,pending,knn,knn,,,continuation,0.695,0,0,0.895,,
+3.5.845.0005.pdf,89,front,0,ok,knn,ocr,,,front,1.0,0,0,0.949,U-1,
+3.5.845.0005.pdf,90,continuation,0,pending,knn,knn,,,continuation,0.707,0,0,0.928,,
+3.5.845.0005.pdf,91,front,0,ok,knn,ocr,,,front,0.83,180,0,0.903,U-1,
+3.5.845.0005.pdf,92,continuation,0,pending,knn,file_prior,,,continuation,0.507,180,0,0.88,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0005.pdf,93,front,0,ok,knn,ocr,,,front,0.94,0,0,0.929,U-1,
+3.5.845.0005.pdf,94,continuation,0,pending,knn,knn,,,continuation,0.588,0,0,0.92,,
+3.5.845.0005.pdf,95,front,0,ok,knn,ocr,,,front,0.883,180,0,0.93,U-1,
+3.5.845.0005.pdf,96,continuation,0,pending,knn,knn,,,continuation,0.641,0,0,0.936,,
+3.5.845.0005.pdf,97,front,0,ok,knn,ocr,,,front,0.887,180,0,0.949,U-1,
+3.5.845.0005.pdf,98,continuation,0,pending,ocr_words,file_prior,,,front,0.432,180,0,0.914,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0005.pdf,99,front,0,ok,knn,ocr,,,front,1.0,0,0,0.905,U-1,
+3.5.845.0005.pdf,100,continuation,0,pending,knn,file_prior,,,continuation,0.568,180,0,0.898,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0005.pdf,101,front,0,ok,knn,ocr,,,front,1.0,0,0,0.934,U-1,
+3.5.845.0005.pdf,102,continuation,0,pending,ocr_words,file_prior,,,front,0.533,180,0,0.925,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0005.pdf,103,front,0,ok,knn,ocr,,,front,0.88,180,0,0.936,U-1,
+3.5.845.0005.pdf,104,continuation,0,pending,knn,knn,,,continuation,0.584,0,0,0.914,,
+3.5.845.0005.pdf,105,front,0,pending,knn,ocr,,,front,0.796,180,0,0.948,U-1,
+3.5.845.0005.pdf,106,continuation,0,pending,knn,knn,,,continuation,0.71,0,0,0.865,,
+3.5.845.0005.pdf,107,front,0,ok,knn,ocr,,,front,1.0,0,0,0.932,U-1,
+3.5.845.0005.pdf,108,continuation,0,pending,ocr_words,file_prior,,,front,0.59,180,0,0.936,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0005.pdf,109,front,0,ok,knn,ocr,,,front,0.887,180,0,0.934,U-1,
+3.5.845.0005.pdf,110,continuation,0,pending,knn,knn,,,continuation,0.651,0,0,0.928,,
+3.5.845.0005.pdf,111,front,0,ok,knn,ocr,,,front,1.0,0,0,0.923,U-1,
+3.5.845.0005.pdf,112,continuation,0,pending,knn,knn,,,continuation,0.66,0,0,0.923,,
+3.5.845.0005.pdf,113,front,0,ok,knn,ocr,,,front,0.813,180,0,0.896,U-1,
+3.5.845.0005.pdf,114,continuation,0,pending,knn,knn,,,continuation,0.655,0,0,0.917,,
+3.5.845.0005.pdf,115,front,0,ok,knn,ocr,,,front,1.0,0,0,0.916,U-1,
+3.5.845.0005.pdf,116,continuation,0,pending,knn,knn,,,continuation,0.714,0,0,0.924,,
+3.5.845.0005.pdf,117,front,0,ok,knn,ocr,,,front,0.821,180,0,0.91,U-1,
+3.5.845.0005.pdf,118,continuation,0,pending,knn,knn,,,continuation,0.579,0,0,0.928,,
+3.5.845.0005.pdf,119,front,0,ok,knn,ocr,,,front,0.943,180,0,0.923,U-1,
+3.5.845.0005.pdf,120,continuation,0,pending,knn,knn,,,continuation,0.581,0,0,0.942,,
+3.5.845.0005.pdf,121,front,0,ok,knn,ocr,,,front,0.885,180,0,0.929,U-1,
+3.5.845.0005.pdf,122,continuation,0,pending,knn,knn,,,continuation,0.707,0,0,0.929,,
+3.5.845.0005.pdf,123,front,0,pending,knn,ocr,,,front,0.773,180,0,0.932,U-1,
+3.5.845.0005.pdf,124,continuation,0,pending,knn,knn,,,continuation,0.57,0,0,0.926,,
+3.5.845.0005.pdf,125,front,0,ok,knn,ocr,,,front,0.819,180,0,0.906,U-1,
+3.5.845.0005.pdf,126,continuation,0,pending,knn,knn,,,continuation,0.6,0,0,0.928,,
+3.5.845.0005.pdf,127,front,0,pending,knn,ocr,,,front,0.707,180,0,0.934,U-1,
+3.5.845.0005.pdf,128,continuation,0,pending,knn,knn,,,continuation,0.722,0,0,0.926,,
+3.5.845.0005.pdf,129,front,0,ok,knn,ocr,,,front,1.0,0,0,0.93,U-1,
+3.5.845.0005.pdf,130,continuation,0,pending,knn,knn,,,continuation,0.582,0,0,0.925,,
+3.5.845.0005.pdf,131,front,0,ok,knn,ocr,,,front,0.866,180,0,0.924,,
+3.5.845.0005.pdf,132,continuation,0,pending,knn,knn,,,continuation,0.663,0,0,0.919,,
+3.5.845.0005.pdf,133,front,0,ok,knn,ocr,,,front,0.882,180,0,0.955,U-1,
+3.5.845.0005.pdf,134,continuation,0,pending,knn,knn,,,continuation,0.718,0,0,0.913,,
+3.5.845.0005.pdf,135,front,0,ok,knn,ocr,,,front,0.877,180,0,0.943,U-1,
+3.5.845.0005.pdf,136,continuation,0,pending,knn,knn,,,continuation,0.67,0,0,0.972,,
+3.5.845.0005.pdf,137,front,0,pending,knn,ocr,,,front,0.55,180,0,0.916,U-1,
+3.5.845.0005.pdf,138,continuation,0,pending,knn,knn,,,continuation,0.569,0,0,0.947,,
+3.5.845.0005.pdf,139,front,0,ok,knn,ocr,,,front,1.0,0,0,0.941,U-1,
+3.5.845.0005.pdf,140,continuation,0,pending,knn,knn,,,continuation,0.567,0,0,0.944,,
+3.5.845.0005.pdf,141,front,0,pending,knn,ocr,,,front,0.711,180,0,0.918,,
+3.5.845.0005.pdf,142,continuation,0,pending,knn,knn,,,continuation,0.646,0,0,0.925,,
+3.5.845.0005.pdf,143,front,0,ok,knn,ocr,,,front,1.0,0,0,0.907,,
+3.5.845.0005.pdf,144,continuation,0,pending,knn,knn,,,continuation,0.559,0,0,0.933,,
+3.5.845.0005.pdf,145,front,0,pending,knn,ocr,,,front,0.749,180,0,0.937,U-1,
+3.5.845.0005.pdf,146,continuation,0,pending,knn,knn,,,continuation,0.58,0,0,0.912,,
+3.5.845.0005.pdf,147,front,0,ok,knn,ocr,,,front,0.825,180,0,0.926,U-1,
+3.5.845.0005.pdf,148,continuation,0,pending,knn,knn,,,continuation,0.711,0,0,0.917,,
+3.5.845.0005.pdf,149,front,0,ok,knn,ocr,,,front,0.878,180,0,0.964,U-1,
+3.5.845.0005.pdf,150,continuation,0,pending,knn,knn,,,continuation,0.487,0,0,0.944,,
+3.5.845.0006.pdf,1,front,0,ok,knn,ocr,,,front,0.889,180,0,0.895,U-1,
+3.5.845.0006.pdf,2,continuation,0,pending,knn,knn,,,continuation,0.725,0,0,0.942,,
+3.5.845.0006.pdf,3,front,0,ok,knn,ocr,,,front,1.0,0,0,0.922,U-1,
+3.5.845.0006.pdf,4,continuation,0,pending,knn,knn,,,continuation,0.713,0,0,0.936,,
+3.5.845.0006.pdf,5,front,0,ok,knn,ocr,,,front,0.889,180,0,0.916,U-1,
+3.5.845.0006.pdf,6,continuation,0,pending,knn,knn,,,continuation,0.71,0,0,0.91,,
+3.5.845.0006.pdf,7,front,0,pending,knn,ocr,,,front,0.77,180,0,0.942,U-1,
+3.5.845.0006.pdf,8,continuation,0,pending,knn,knn,,,continuation,0.575,0,0,0.924,,
+3.5.845.0006.pdf,9,front,0,ok,knn,ocr,,,front,0.888,180,0,0.94,U-1,
+3.5.845.0006.pdf,10,continuation,0,pending,ocr_words,file_prior,,,front,0.453,180,0,0.918,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,11,front,0,pending,knn,ocr,,,front,0.723,180,0,0.944,U-1,
+3.5.845.0006.pdf,12,continuation,0,pending,knn,knn,,,continuation,0.582,0,0,0.921,,
+3.5.845.0006.pdf,13,front,0,ok,knn,ocr,,,front,0.944,180,0,0.928,,
+3.5.845.0006.pdf,14,continuation,0,pending,knn,knn,,,continuation,0.496,0,0,0.897,,
+3.5.845.0006.pdf,15,front,0,ok,knn,ocr,,,front,0.946,180,0,0.963,U-1,
+3.5.845.0006.pdf,16,continuation,0,pending,ocr_words,file_prior,,,front,0.456,180,0,0.907,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,17,front,0,ok,knn,ocr,,,front,1.0,0,0,0.938,U-1,
+3.5.845.0006.pdf,18,continuation,0,pending,ocr_words,file_prior,,,front,0.428,180,0,0.936,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,19,front,0,ok,knn,ocr,,,front,1.0,0,0,0.913,U-1,
+3.5.845.0006.pdf,20,continuation,0,pending,knn,file_prior,,,continuation,0.449,180,0,0.948,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,21,front,0,ok,knn,ocr,,,front,1.0,0,0,0.919,U-1,
+3.5.845.0006.pdf,22,continuation,0,pending,knn,knn,,,continuation,0.735,0,0,0.949,,
+3.5.845.0006.pdf,23,front,0,ok,knn,ocr,,,front,0.827,180,0,0.936,U-1,
+3.5.845.0006.pdf,24,continuation,0,pending,knn,knn,,,continuation,0.659,0,0,0.925,,
+3.5.845.0006.pdf,25,front,0,ok,knn,ocr,,,front,0.865,180,0,0.942,U-1,
+3.5.845.0006.pdf,26,continuation,0,pending,knn,knn,,,continuation,0.524,0,0,0.906,,
+3.5.845.0006.pdf,27,front,0,ok,knn,ocr,,,front,1.0,0,0,0.968,U-1,
+3.5.845.0006.pdf,28,continuation,0,pending,knn,knn,,,continuation,0.651,0,0,0.915,,
+3.5.845.0006.pdf,29,front,0,pending,knn,ocr,,,front,0.739,180,0,0.937,U-1,
+3.5.845.0006.pdf,30,continuation,0,pending,knn,knn,,,continuation,0.591,0,0,0.92,,
+3.5.845.0006.pdf,31,front,0,ok,knn,ocr,,,front,0.804,180,0,0.938,U-1,
+3.5.845.0006.pdf,32,continuation,0,pending,knn,file_prior,,,continuation,0.567,180,0,0.931,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,33,front,0,ok,knn,ocr,,,front,0.874,180,0,0.937,U-1,
+3.5.845.0006.pdf,34,continuation,0,pending,knn,file_prior,,,continuation,0.443,180,0,0.948,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,35,front,0,ok,knn,ocr,,,front,1.0,0,0,0.941,U-1,
+3.5.845.0006.pdf,36,continuation,0,pending,ocr_words,file_prior,,,front,0.44,180,0,0.892,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,37,front,0,ok,knn,ocr,,,front,0.877,180,0,0.948,U-1,
+3.5.845.0006.pdf,38,continuation,0,pending,knn,knn,,,continuation,0.655,0,0,0.938,,
+3.5.845.0006.pdf,39,front,0,ok,knn,ocr,,,front,0.875,180,0,0.931,U-1,
+3.5.845.0006.pdf,40,continuation,0,pending,knn,knn,,,continuation,0.603,0,0,0.909,,
+3.5.845.0006.pdf,41,front,0,ok,knn,ocr,,,front,1.0,0,0,0.94,U-1,
+3.5.845.0006.pdf,42,continuation,0,pending,knn,knn,,,continuation,0.793,0,0,0.919,,
+3.5.845.0006.pdf,43,front,0,ok,knn,ocr,,,front,0.862,180,0,0.916,U-1,
+3.5.845.0006.pdf,44,continuation,0,pending,knn,knn,,,continuation,0.78,0,0,0.955,,
+3.5.845.0006.pdf,45,front,0,ok,knn,ocr,,,front,1.0,0,0,0.955,U-1,
+3.5.845.0006.pdf,46,continuation,0,pending,knn,file_prior,,,continuation,0.515,180,0,0.935,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,47,front,0,ok,knn,ocr,,,front,0.929,180,0,0.948,U-1,
+3.5.845.0006.pdf,48,continuation,0,pending,knn,knn,,,continuation,0.652,0,0,0.894,,
+3.5.845.0006.pdf,49,front,0,ok,knn,ocr,,,front,1.0,0,0,0.93,,
+3.5.845.0006.pdf,50,continuation,0,pending,ocr_words,file_prior,,,front,0.388,180,0,0.896,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,51,front,0,ok,knn,ocr,,,front,0.88,180,0,0.916,U-1,
+3.5.845.0006.pdf,52,continuation,0,pending,ocr_words,knn,,,front,0.547,0,0,0.905,,
+3.5.845.0006.pdf,53,front,0,ok,knn,ocr,,,front,1.0,180,0,0.956,,
+3.5.845.0006.pdf,54,continuation,0,pending,ocr_words,file_prior,,,front,0.616,180,0,0.9,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,55,front,0,ok,knn,ocr,,,front,0.932,0,0,0.969,,
+3.5.845.0006.pdf,56,continuation,0,pending,knn,knn,,,continuation,0.453,0,0,0.9,,
+3.5.845.0006.pdf,57,front,0,ok,knn,ocr,,,front,0.863,180,0,0.911,U-1,
+3.5.845.0006.pdf,58,continuation,0,pending,knn,knn,,,continuation,0.433,0,0,0.981,,
+3.5.845.0006.pdf,59,front,0,ok,knn,ocr,,,front,1.0,0,0,0.938,U-1,
+3.5.845.0006.pdf,60,continuation,0,pending,knn,knn,,,continuation,0.569,0,0,0.976,,
+3.5.845.0006.pdf,61,front,0,ok,knn,ocr,,,front,0.869,180,0,0.952,,
+3.5.845.0006.pdf,62,continuation,0,pending,knn,knn,,,continuation,0.651,0,0,0.933,,
+3.5.845.0006.pdf,63,front,0,ok,knn,ocr,,,front,0.871,180,0,0.944,U-1,
+3.5.845.0006.pdf,64,continuation,0,pending,knn,knn,,,continuation,0.645,0,0,0.948,,
+3.5.845.0006.pdf,65,front,0,ok,knn,ocr,,,front,1.0,0,0,0.928,U-1,
+3.5.845.0006.pdf,66,continuation,0,pending,ocr_words,knn,,,front,0.387,0,0,0.939,,
+3.5.845.0006.pdf,67,front,0,ok,knn,ocr,,,front,1.0,0,0,0.946,U-1,
+3.5.845.0006.pdf,68,continuation,0,pending,knn,knn,,,continuation,0.644,0,0,0.926,,
+3.5.845.0006.pdf,69,front,0,ok,knn,ocr,,,front,1.0,0,0,0.981,U-1,
+3.5.845.0006.pdf,70,continuation,0,pending,knn,knn,,,continuation,0.495,0,0,0.974,,
+3.5.845.0006.pdf,71,front,0,pending,knn,ocr,,,front,0.661,0,0,0.975,,
+3.5.845.0006.pdf,72,continuation,0,pending,knn,file_prior,,,continuation,0.442,180,0,0.952,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,73,front,0,ok,knn,ocr,,,front,1.0,0,0,0.971,,
+3.5.845.0006.pdf,74,continuation,0,ok,knn,knn,,,continuation,0.867,0,0,0.953,,
+3.5.845.0006.pdf,75,front,0,ok,knn,ocr,,,front,1.0,0,0,0.968,U-1,
+3.5.845.0006.pdf,76,continuation,0,pending,knn,file_prior,,,continuation,0.51,180,0,0.95,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,77,front,0,ok,knn,ocr,,,front,1.0,0,0,0.927,U-1,
+3.5.845.0006.pdf,78,continuation,0,pending,knn,knn,,,continuation,0.703,0,0,0.945,,
+3.5.845.0006.pdf,79,front,0,pending,knn,ocr,,,front,0.561,180,0,0.924,U-1,
+3.5.845.0006.pdf,80,continuation,0,pending,ocr_words,file_prior,,,front,0.589,180,0,0.928,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,81,front,0,ok,knn,ocr,,,front,0.932,0,0,0.938,U-1,
+3.5.845.0006.pdf,82,continuation,0,pending,knn,knn,,,continuation,0.568,0,0,0.919,,
+3.5.845.0006.pdf,83,front,0,ok,knn,ocr,,,front,1.0,0,0,0.929,U-1,
+3.5.845.0006.pdf,84,continuation,0,pending,knn,file_prior,,,continuation,0.516,180,0,0.95,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,85,front,0,ok,knn,ocr,,,front,1.0,0,0,0.954,U-1,
+3.5.845.0006.pdf,86,continuation,0,pending,ocr_words,file_prior,,,front,0.497,180,0,0.968,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,87,front,0,ok,knn,ocr,,,front,1.0,0,0,0.91,U-1,
+3.5.845.0006.pdf,88,continuation,0,pending,ocr_words,knn,,,front,0.713,0,0,0.954,,
+3.5.845.0006.pdf,89,front,0,ok,knn,ocr,,,front,1.0,0,0,0.972,U-1,
+3.5.845.0006.pdf,90,continuation,0,pending,knn,knn,,,continuation,0.648,0,0,0.962,,
+3.5.845.0006.pdf,91,front,0,ok,knn,ocr,,,front,1.0,0,0,0.967,U-1,
+3.5.845.0006.pdf,92,continuation,0,pending,knn,knn,,,continuation,0.709,0,0,0.969,,
+3.5.845.0006.pdf,93,front,0,ok,knn,ocr,,,front,0.931,180,0,0.964,U-1,
+3.5.845.0006.pdf,94,continuation,0,pending,ocr_words,file_prior,,,front,0.421,180,0,0.941,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,95,front,0,ok,knn,ocr,,,front,1.0,0,0,0.977,,
+3.5.845.0006.pdf,96,continuation,0,pending,knn,file_prior,,,continuation,0.437,180,0,0.936,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,97,front,0,ok,knn,ocr,,,front,1.0,0,0,0.953,U-1,
+3.5.845.0006.pdf,98,continuation,0,pending,knn,knn,,,continuation,0.656,0,0,0.921,,
+3.5.845.0006.pdf,99,front,0,ok,knn,ocr,,,front,1.0,0,0,0.925,U-1,
+3.5.845.0006.pdf,100,continuation,0,pending,knn,knn,,,continuation,0.715,0,0,0.95,,
+3.5.845.0006.pdf,101,front,0,ok,knn,ocr,,,front,1.0,0,0,0.909,U-1,
+3.5.845.0006.pdf,102,continuation,0,pending,ocr_words,file_prior,,,front,0.492,180,0,0.917,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,103,front,0,ok,knn,ocr,,,front,1.0,0,0,0.955,U-1,
+3.5.845.0006.pdf,104,continuation,0,pending,knn,file_prior,,,continuation,0.563,180,0,0.938,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,105,front,0,ok,knn,ocr,,,front,1.0,0,0,0.935,U-1,
+3.5.845.0006.pdf,106,continuation,0,pending,knn,file_prior,,,continuation,0.448,180,0,0.954,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,107,front,0,pending,knn,ocr,,,front,0.705,180,0,0.936,U-1,
+3.5.845.0006.pdf,108,continuation,0,pending,knn,knn,,,continuation,0.582,0,0,0.926,,
+3.5.845.0006.pdf,109,front,0,ok,knn,ocr,,,front,1.0,0,0,0.936,U-1,
+3.5.845.0006.pdf,110,continuation,0,pending,knn,file_prior,,,continuation,0.517,180,0,0.935,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,111,front,0,ok,knn,ocr,,,front,1.0,0,0,0.947,U-1,
+3.5.845.0006.pdf,112,continuation,0,pending,knn,knn,,,continuation,0.697,0,0,0.94,,
+3.5.845.0006.pdf,113,front,0,ok,knn,ocr,,,front,1.0,0,0,0.949,U-1,
+3.5.845.0006.pdf,114,continuation,0,pending,knn,file_prior,,,continuation,0.51,180,0,0.944,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,115,front,0,ok,knn,ocr,,,front,1.0,0,0,0.949,U-1,
+3.5.845.0006.pdf,116,continuation,0,pending,knn,knn,,,continuation,0.659,0,0,0.924,,
+3.5.845.0006.pdf,117,front,0,ok,knn,ocr,,,front,0.863,180,0,0.937,U-1,
+3.5.845.0006.pdf,118,continuation,0,pending,knn,knn,,,continuation,0.703,0,0,0.931,,
+3.5.845.0006.pdf,119,front,0,ok,knn,ocr,,,front,1.0,0,0,0.932,U-1,
+3.5.845.0006.pdf,120,continuation,0,pending,ocr_words,file_prior,,,front,0.437,180,0,0.947,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,121,front,0,ok,knn,ocr,,,front,1.0,0,0,0.945,U-1,
+3.5.845.0006.pdf,122,continuation,0,pending,ocr_words,file_prior,,,front,0.589,180,0,0.906,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,123,front,0,ok,knn,ocr,,,front,1.0,0,0,0.932,U-1,
+3.5.845.0006.pdf,124,continuation,0,pending,knn,knn,,,continuation,0.422,0,0,0.923,,
+3.5.845.0006.pdf,125,front,0,pending,knn,ocr,,,front,0.736,180,0,0.934,U-1,
+3.5.845.0006.pdf,126,continuation,0,pending,knn,file_prior,,,continuation,0.439,180,0,0.972,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,127,front,0,pending,knn,ocr,,,front,0.796,180,0,0.932,,
+3.5.845.0006.pdf,128,continuation,0,pending,ocr_words,file_prior,,,front,0.434,180,0,0.933,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,129,front,0,ok,knn,ocr,,,front,1.0,0,0,0.924,,
+3.5.845.0006.pdf,130,continuation,0,pending,knn,knn,,,continuation,0.711,0,0,0.932,,
+3.5.845.0006.pdf,131,front,0,ok,knn,ocr,,,front,0.942,180,0,0.944,U-1,
+3.5.845.0006.pdf,132,continuation,0,pending,knn,knn,,,continuation,0.631,0,0,0.933,,
+3.5.845.0006.pdf,133,front,0,ok,knn,ocr,,,front,1.0,0,0,0.937,U-1,
+3.5.845.0006.pdf,134,continuation,0,pending,knn,knn,,,continuation,0.637,0,0,0.932,,
+3.5.845.0006.pdf,135,front,0,ok,knn,ocr,,,front,1.0,0,0,0.978,,
+3.5.845.0006.pdf,136,continuation,0,pending,knn,file_prior,,,continuation,0.573,180,0,0.95,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,137,front,0,ok,knn,ocr,,,front,1.0,0,0,0.943,U-1,
+3.5.845.0006.pdf,138,continuation,0,pending,knn,file_prior,,,continuation,0.383,180,0,0.986,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,139,front,0,pending,knn,ocr,,,front,0.388,180,0,0.895,,
+3.5.845.0006.pdf,140,continuation,0,pending,knn,knn,,,continuation,0.507,0,0,0.958,,
+3.5.845.0006.pdf,141,front,0,ok,knn,ocr,,,front,1.0,0,0,0.943,U-1,
+3.5.845.0006.pdf,142,continuation,0,pending,ocr_words,file_prior,,,front,0.46,180,0,0.973,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,143,front,0,ok,knn,ocr,,,front,1.0,0,0,0.898,U-1,
+3.5.845.0006.pdf,144,continuation,0,pending,knn,knn,,,continuation,0.576,0,0,0.947,,
+3.5.845.0006.pdf,145,front,0,ok,knn,ocr,,,front,1.0,0,0,0.945,U-1,
+3.5.845.0006.pdf,146,continuation,0,pending,knn,knn,,,continuation,0.64,0,0,0.943,,
+3.5.845.0006.pdf,147,front,0,ok,knn,ocr,,,front,1.0,0,0,0.927,U-1,
+3.5.845.0006.pdf,148,continuation,0,pending,ocr_words,file_prior,,,front,0.452,180,0,0.968,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,149,front,0,ok,knn,ocr,,,front,1.0,0,0,0.937,,
+3.5.845.0006.pdf,150,continuation,0,pending,ocr_words,file_prior,,,front,0.465,180,0,0.955,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,151,front,0,ok,knn,ocr,,,front,1.0,0,0,0.989,,
+3.5.845.0006.pdf,152,continuation,0,pending,knn,knn,,,continuation,0.646,0,0,0.957,,
+3.5.845.0006.pdf,153,front,0,ok,knn,ocr,,,front,0.817,0,0,0.917,,
+3.5.845.0006.pdf,154,continuation,0,pending,knn,knn,,,continuation,0.582,0,0,0.964,,
+3.5.845.0006.pdf,155,front,0,pending,knn,ocr,,,front,0.799,0,0,0.945,U-1,
+3.5.845.0006.pdf,156,continuation,0,pending,knn,knn,,,continuation,0.638,0,0,0.943,,
+3.5.845.0006.pdf,157,front,0,pending,knn,ocr,,,front,0.596,180,0,0.916,U-1,
+3.5.845.0006.pdf,158,continuation,0,pending,ocr_words,file_prior,,,front,0.451,180,0,0.966,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0006.pdf,159,front,0,ok,knn,ocr,,,front,0.806,0,0,0.935,,
+3.5.845.0006.pdf,160,continuation,0,pending,knn,knn,,,continuation,0.638,0,0,0.931,,
+3.5.845.0007.pdf,1,front,0,ok,knn,ocr,,,front,0.878,180,0,0.932,U-1,
+3.5.845.0007.pdf,2,continuation,0,pending,knn,knn,,,continuation,0.57,0,0,0.928,,
+3.5.845.0007.pdf,3,front,0,pending,knn,ocr,,,front,0.767,180,0,0.951,U-1,
+3.5.845.0007.pdf,4,continuation,0,pending,knn,knn,,,continuation,0.703,0,0,0.937,,
+3.5.845.0007.pdf,5,front,0,ok,knn,ocr,,,front,1.0,0,0,0.921,U-1,
+3.5.845.0007.pdf,6,continuation,0,pending,knn,knn,,,continuation,0.573,0,0,0.915,,
+3.5.845.0007.pdf,7,front,0,ok,knn,ocr,,,front,1.0,0,0,0.953,U-1,
+3.5.845.0007.pdf,8,continuation,0,pending,ocr_words,file_prior,,,front,0.386,180,0,0.95,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,9,front,0,ok,knn,ocr,,,front,1.0,0,0,0.918,U-1,
+3.5.845.0007.pdf,10,continuation,0,pending,knn,knn,,,continuation,0.636,0,0,0.92,,
+3.5.845.0007.pdf,11,front,0,ok,knn,ocr,,,front,1.0,0,0,0.915,,
+3.5.845.0007.pdf,12,continuation,0,pending,knn,file_prior,,,continuation,0.489,180,0,0.949,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,13,front,0,ok,knn,ocr,,,front,1.0,0,0,0.899,U-1,
+3.5.845.0007.pdf,14,continuation,0,pending,knn,knn,,,continuation,0.643,0,0,0.939,,
+3.5.845.0007.pdf,15,front,0,pending,knn,ocr,,,front,0.677,180,0,0.967,U-1,
+3.5.845.0007.pdf,16,continuation,0,pending,ocr_words,file_prior,,,front,0.384,180,0,0.911,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,17,front,0,ok,ocr,ocr,,,ignore,0.508,180,0,0.92,U-1,
+3.5.845.0007.pdf,18,continuation,0,pending,knn,knn,,,continuation,0.701,0,0,0.833,,
+3.5.845.0007.pdf,19,front,0,ok,knn,ocr,,,front,1.0,0,0,0.931,U-1,
+3.5.845.0007.pdf,20,continuation,0,pending,knn,knn,,,continuation,0.63,0,0,0.954,,
+3.5.845.0007.pdf,21,front,0,ok,knn,ocr,,,front,0.803,180,0,0.909,U-1,
+3.5.845.0007.pdf,22,continuation,0,pending,ocr_words,file_prior,,,front,0.447,180,0,0.938,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,23,front,0,ok,knn,ocr,,,front,0.809,180,0,0.936,,
+3.5.845.0007.pdf,24,continuation,0,pending,knn,file_prior,,,continuation,0.509,180,0,0.873,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,25,front,0,ok,knn,ocr,,,front,0.812,0,0,0.894,U-1,
+3.5.845.0007.pdf,26,continuation,0,pending,ocr_words,knn,,,front,0.387,0,0,0.928,,
+3.5.845.0007.pdf,27,front,0,ok,knn,ocr,,,front,0.816,0,0,0.951,U-1,
+3.5.845.0007.pdf,28,continuation,0,pending,knn,file_prior,,,continuation,0.515,180,0,0.929,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,29,front,0,ok,knn,ocr,,,front,1.0,0,0,0.929,U-1,
+3.5.845.0007.pdf,30,continuation,0,pending,knn,knn,,,continuation,0.698,0,0,0.921,,
+3.5.845.0007.pdf,31,front,0,ok,knn,ocr,,,front,1.0,0,0,0.921,U-1,
+3.5.845.0007.pdf,32,continuation,0,pending,knn,file_prior,,,continuation,0.503,180,0,0.968,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,33,front,0,ok,knn,ocr,,,front,1.0,0,0,0.946,U-1,
+3.5.845.0007.pdf,34,continuation,0,pending,ocr_words,file_prior,,,front,0.451,180,0,0.952,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,35,front,0,ok,knn,ocr,,,front,1.0,0,0,0.959,U-1,
+3.5.845.0007.pdf,36,continuation,0,pending,knn,knn,,,continuation,0.711,0,0,0.94,,
+3.5.845.0007.pdf,37,front,0,ok,knn,ocr,,,front,1.0,0,0,0.927,U-1,
+3.5.845.0007.pdf,38,continuation,0,pending,knn,knn,,,continuation,0.793,0,0,0.893,,
+3.5.845.0007.pdf,39,front,0,ok,knn,ocr,,,front,1.0,0,0,0.93,U-1,
+3.5.845.0007.pdf,40,continuation,0,pending,knn,file_prior,,,continuation,0.453,180,0,0.973,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,41,front,0,ok,knn,ocr,,,front,1.0,0,0,0.946,U-1,
+3.5.845.0007.pdf,42,continuation,0,pending,ocr_words,knn,,,front,0.644,0,0,0.904,,
+3.5.845.0007.pdf,43,front,0,ok,knn,ocr,,,front,1.0,0,0,0.919,U-1,
+3.5.845.0007.pdf,44,continuation,0,pending,knn,knn,,,continuation,0.655,0,0,0.968,,
+3.5.845.0007.pdf,45,front,0,ok,knn,ocr,,,front,1.0,0,0,0.943,U-1,
+3.5.845.0007.pdf,46,continuation,0,pending,knn,knn,,,continuation,0.775,0,0,0.94,,
+3.5.845.0007.pdf,47,front,0,ok,knn,ocr,,,front,1.0,0,0,0.937,U-1,
+3.5.845.0007.pdf,48,continuation,0,pending,ocr_words,file_prior,,,front,0.515,180,0,0.949,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,49,front,0,pending,knn,ocr,,,front,0.747,180,0,0.958,U-1,
+3.5.845.0007.pdf,50,continuation,0,pending,knn,file_prior,,,continuation,0.504,180,0,0.964,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,51,front,0,pending,knn,ocr,,,front,0.741,180,0,0.979,U-1,
+3.5.845.0007.pdf,52,continuation,0,pending,knn,file_prior,,,continuation,0.576,180,0,0.954,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,53,front,0,ok,knn,ocr,,,front,1.0,0,0,0.954,U-1,
+3.5.845.0007.pdf,54,continuation,0,pending,ocr_words,file_prior,,,front,0.452,180,0,0.942,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,55,front,0,pending,knn,ocr,,,front,0.744,180,0,0.959,U-1,
+3.5.845.0007.pdf,56,continuation,0,pending,ocr_words,file_prior,,,front,0.448,180,0,0.967,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,57,front,0,ok,knn,ocr,,,front,1.0,0,0,0.935,U-1,
+3.5.845.0007.pdf,58,continuation,0,pending,sequence,knn,,,ignore,0.487,0,0,0.916,,between two fronts
+3.5.845.0007.pdf,59,front,0,ok,knn,ocr,,,front,1.0,0,0,0.957,U-1,
+3.5.845.0007.pdf,60,continuation,0,pending,ocr_words,knn,,,front,0.722,0,0,0.973,,
+3.5.845.0007.pdf,61,front,0,ok,knn,ocr,,,front,1.0,0,0,0.966,U-1,
+3.5.845.0007.pdf,62,continuation,0,pending,sequence,knn,,,ignore,0.486,0,0,0.959,,between two fronts
+3.5.845.0007.pdf,63,front,0,ok,knn,ocr,,,front,1.0,0,0,0.907,U-1,
+3.5.845.0007.pdf,64,continuation,0,pending,sequence,knn,,,ignore,0.494,0,0,0.966,,between two fronts
+3.5.845.0007.pdf,65,front,0,ok,knn,ocr,,,front,1.0,0,0,0.942,U-1,
+3.5.845.0007.pdf,66,continuation,0,pending,ocr_words,knn,,,front,0.464,0,0,0.982,,
+3.5.845.0007.pdf,67,front,0,ok,knn,ocr,,,front,1.0,0,0,0.92,U-1,
+3.5.845.0007.pdf,68,continuation,0,pending,knn,knn,,,continuation,0.585,0,0,0.935,,
+3.5.845.0007.pdf,69,front,0,ok,knn,ocr,,,front,1.0,0,0,0.907,U-1,
+3.5.845.0007.pdf,70,continuation,0,pending,knn,knn,,,continuation,0.704,0,0,0.912,,
+3.5.845.0007.pdf,71,front,0,ok,knn,ocr,,,front,1.0,0,0,0.963,U-1,
+3.5.845.0007.pdf,72,continuation,0,pending,ocr_words,file_prior,,,front,0.449,180,0,0.968,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,73,front,0,ok,knn,ocr,,,front,1.0,0,0,0.936,,
+3.5.845.0007.pdf,74,continuation,0,pending,knn,file_prior,,,continuation,0.525,180,0,0.929,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,75,front,0,pending,knn,ocr,,,front,0.796,180,0,0.947,U-1,
+3.5.845.0007.pdf,76,continuation,0,pending,knn,file_prior,,,continuation,0.503,180,0,0.932,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,77,front,0,ok,knn,ocr,,,front,1.0,0,0,0.926,U-1,
+3.5.845.0007.pdf,78,continuation,0,pending,ocr_words,file_prior,,,front,0.437,180,0,0.926,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,79,front,0,ok,knn,ocr,,,front,1.0,0,0,0.929,U-1,
+3.5.845.0007.pdf,80,continuation,0,pending,ocr_words,file_prior,,,front,0.512,180,0,0.889,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,81,front,0,ok,knn,ocr,,,front,1.0,0,0,0.947,U-1,
+3.5.845.0007.pdf,82,continuation,0,pending,knn,file_prior,,,continuation,0.521,180,0,0.918,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,83,front,0,ok,knn,ocr,,,front,1.0,0,0,0.945,U-1,
+3.5.845.0007.pdf,84,continuation,0,pending,knn,file_prior,,,continuation,0.505,180,0,0.95,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,85,front,0,ok,knn,ocr,,,front,1.0,0,0,0.961,U-1,
+3.5.845.0007.pdf,86,continuation,0,pending,knn,file_prior,,,continuation,0.514,180,0,0.964,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,87,front,0,ok,knn,ocr,,,front,1.0,0,0,0.956,U-1,
+3.5.845.0007.pdf,88,continuation,0,pending,ocr_words,file_prior,,,front,0.448,180,0,0.927,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,89,front,0,ok,knn,ocr,,,front,1.0,0,0,0.953,U-1,
+3.5.845.0007.pdf,90,continuation,0,pending,knn,file_prior,,,continuation,0.51,180,0,0.948,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,91,front,0,ok,knn,ocr,,,front,1.0,0,0,0.959,U-1,
+3.5.845.0007.pdf,92,continuation,0,pending,ocr_words,file_prior,,,front,0.525,180,0,0.962,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,93,front,0,ok,knn,ocr,,,front,0.812,0,0,0.964,,
+3.5.845.0007.pdf,94,continuation,0,pending,knn,file_prior,,,continuation,0.581,180,0,0.979,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,95,front,0,ok,knn,ocr,,,front,0.872,0,0,0.903,U-1,
+3.5.845.0007.pdf,96,continuation,0,pending,knn,knn,,,continuation,0.643,0,0,0.946,,
+3.5.845.0007.pdf,97,front,0,ok,knn,ocr,,,front,1.0,0,0,0.941,U-1,
+3.5.845.0007.pdf,98,continuation,0,pending,knn,knn,,,continuation,0.425,0,0,0.949,,
+3.5.845.0007.pdf,99,front,0,ok,knn,ocr,,,front,0.81,0,0,0.923,U-1,
+3.5.845.0007.pdf,100,continuation,0,pending,knn,file_prior,,,continuation,0.526,180,0,0.956,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,101,front,0,ok,knn,ocr,,,front,1.0,0,0,0.916,U-1,
+3.5.845.0007.pdf,102,continuation,0,pending,knn,knn,,,continuation,0.369,0,0,0.905,,
+3.5.845.0007.pdf,103,front,0,ok,knn,ocr,,,front,1.0,0,0,0.93,U-1,
+3.5.845.0007.pdf,104,continuation,0,pending,sequence,knn,,,ignore,0.545,0,0,0.972,,between two fronts
+3.5.845.0007.pdf,105,front,0,ok,knn,ocr,,,front,1.0,0,0,0.952,U-1,
+3.5.845.0007.pdf,106,continuation,0,pending,sequence,knn,,,ignore,0.47,0,0,0.903,,between two fronts
+3.5.845.0007.pdf,107,front,0,ok,knn,ocr,,,front,1.0,0,0,0.958,U-1,
+3.5.845.0007.pdf,108,continuation,0,pending,ocr_words,knn,,,front,0.446,0,0,0.902,,
+3.5.845.0007.pdf,109,front,0,ok,knn,ocr,,,front,0.871,180,0,0.948,U-1,
+3.5.845.0007.pdf,110,continuation,0,pending,ocr_words,file_prior,,,front,0.509,180,0,0.914,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,111,ignore,0,pending,knn,file_prior,,,ignore,0.422,180,0,0.942,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,112,front,0,ok,knn,ocr,,,front,1.0,180,0,0.906,U-1,
+3.5.845.0007.pdf,113,continuation,0,pending,ocr_words,knn,,,front,0.394,0,0,0.904,,
+3.5.845.0007.pdf,114,front,0,pending,knn,ocr,,,front,0.791,180,0,0.923,U-1,
+3.5.845.0007.pdf,115,continuation,0,pending,sequence,knn,,,ignore,0.518,0,0,0.899,,between two fronts
+3.5.845.0007.pdf,116,front,0,ok,knn,ocr,,,front,0.932,0,0,0.924,U-1,
+3.5.845.0007.pdf,117,continuation,0,pending,ocr_words,knn,,,front,0.636,0,0,0.85,,
+3.5.845.0007.pdf,118,front,0,ok,knn,ocr,,,front,0.937,0,0,0.947,U-1,
+3.5.845.0007.pdf,119,continuation,0,pending,sequence,knn,,,ignore,0.406,0,0,0.95,,between two fronts
+3.5.845.0007.pdf,120,front,0,ok,knn,ocr,,,front,1.0,0,0,0.942,,
+3.5.845.0007.pdf,121,continuation,0,pending,ocr_words,knn,,,front,0.507,0,0,0.962,,
+3.5.845.0007.pdf,122,front,0,pending,knn,ocr,,,front,0.728,0,0,0.946,U-1,
+3.5.845.0007.pdf,123,continuation,0,pending,ocr_words,knn,,,front,0.716,0,0,0.927,,
+3.5.845.0007.pdf,124,front,0,ok,knn,ocr,,,front,1.0,0,0,0.938,,
+3.5.845.0007.pdf,125,continuation,0,pending,ocr_words,knn,,,front,0.712,0,0,0.937,,
+3.5.845.0007.pdf,126,front,0,ok,knn,ocr,,,front,0.939,0,0,0.956,U-1,
+3.5.845.0007.pdf,127,front,0,ok,knn,ocr,,,front,0.814,180,0,0.933,,
+3.5.845.0007.pdf,128,front,0,ok,knn,ocr,,,front,0.86,180,0,0.948,U-1,
+3.5.845.0007.pdf,129,continuation,0,pending,ocr_words,file_prior,,,front,0.714,0,180,1.0,,"kNN says 0 deg, OCR says 180 deg"
+3.5.845.0007.pdf,130,front,0,ok,knn,ocr,,,front,1.0,0,0,0.913,U-1,
+3.5.845.0007.pdf,131,continuation,0,pending,ocr_words,knn,,,front,0.718,0,0,0.93,,
+3.5.845.0007.pdf,132,front,0,ok,knn,ocr,,,front,0.863,0,0,0.955,,
+3.5.845.0007.pdf,133,continuation,0,pending,ocr_words,knn,,,front,0.42,0,0,0.932,,
+3.5.845.0007.pdf,134,front,0,pending,knn,ocr,,,front,0.665,180,0,0.911,,
+3.5.845.0007.pdf,135,continuation,0,pending,ocr_words,file_prior,,,front,0.662,180,0,0.939,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0007.pdf,136,front,0,ok,knn,ocr,,,front,1.0,0,0,0.936,U-1,
+3.5.845.0007.pdf,137,continuation,0,pending,sequence,knn,,,ignore,0.485,0,0,0.945,,between two fronts
+3.5.845.0007.pdf,138,front,0,pending,knn,ocr,,,front,0.664,0,0,0.974,U-1,
+3.5.845.0007.pdf,139,continuation,0,pending,sequence,knn,,,ignore,0.42,0,0,0.922,,between two fronts
+3.5.845.0007.pdf,140,front,0,ok,knn,ocr,,,front,0.868,0,0,0.955,U-1,
+3.5.845.0007.pdf,141,continuation,0,pending,sequence,knn,,,ignore,0.454,0,0,0.945,,between two fronts
+3.5.845.0007.pdf,142,front,0,ok,knn,ocr,,,front,1.0,0,0,0.946,,
+3.5.845.0007.pdf,143,continuation,0,pending,sequence,file_prior,,,ignore,0.545,0,180,0.972,,"kNN says 0 deg, OCR says 180 deg; between two fronts"
+3.5.845.0007.pdf,144,front,180,ok,knn,ocr,,,front,1.0,180,180,0.922,,
+3.5.845.0007.pdf,145,continuation,0,pending,sequence,file_prior,,,ignore,0.473,180,0,0.921,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0007.pdf,146,front,0,pending,knn,ocr,,,front,0.525,0,0,0.938,,
+3.5.845.0007.pdf,147,continuation,0,pending,sequence,knn,,,ignore,0.402,0,0,0.949,,between two fronts
+3.5.845.0007.pdf,148,front,0,pending,knn,ocr,,,front,0.748,180,0,0.971,U-1,
+3.5.845.0007.pdf,149,continuation,0,pending,ocr_words,knn,,,front,0.719,0,0,0.899,,
+3.5.845.0007.pdf,150,front,0,ok,knn,ocr,,,front,1.0,0,0,0.903,U-1,
+3.5.845.0007.pdf,151,continuation,0,pending,sequence,knn,,,ignore,0.527,0,0,0.868,,between two fronts
+3.5.845.0007.pdf,152,front,0,ok,knn,ocr,,,front,0.864,0,0,0.964,U-1,
+3.5.845.0007.pdf,153,continuation,0,pending,ocr_words,knn,,,front,0.477,0,0,0.968,,
+3.5.845.0007.pdf,154,front,0,ok,knn,ocr,,,front,1.0,0,0,0.942,U-1,
+3.5.845.0007.pdf,155,continuation,0,pending,sequence,knn,,,ignore,0.476,0,0,0.928,,between two fronts
+3.5.845.0007.pdf,156,front,0,ok,knn,ocr,,,front,1.0,0,0,0.909,U-1,
+3.5.845.0007.pdf,157,continuation,0,pending,ocr_words,knn,,,front,0.431,0,0,0.899,,
+3.5.845.0007.pdf,158,front,0,ok,knn,ocr,,,front,0.936,0,0,0.934,U-1,
+3.5.845.0007.pdf,159,ignore,0,pending,knn,knn,,,ignore,0.544,0,0,0.912,,
+3.5.845.0008.pdf,1,front,0,ok,knn,ocr,,,front,1.0,0,0,0.948,U-1,
+3.5.845.0008.pdf,2,continuation,0,pending,sequence,knn,,,ignore,0.462,0,0,0.911,,between two fronts
+3.5.845.0008.pdf,3,front,0,ok,knn,ocr,,,front,0.869,0,0,0.908,,
+3.5.845.0008.pdf,4,continuation,0,pending,ocr_words,file_prior,,,front,0.633,180,0,0.935,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0008.pdf,5,front,0,ok,knn,ocr,,,front,1.0,0,0,0.944,U-1,
+3.5.845.0008.pdf,6,front,0,pending,ocr_words,ocr,,,continuation,0.632,180,0,0.913,,
+3.5.845.0008.pdf,7,continuation,0,pending,ocr_words,file_prior,,,front,0.663,180,0,0.897,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0008.pdf,8,front,0,ok,knn,ocr,,,front,0.934,0,0,0.97,U-1,
+3.5.845.0008.pdf,9,continuation,0,pending,sequence,knn,,,ignore,0.395,0,0,0.961,,between two fronts
+3.5.845.0008.pdf,10,front,0,ok,knn,ocr,,,front,1.0,0,0,0.94,U-1,
+3.5.845.0008.pdf,11,continuation,0,pending,sequence,knn,,,ignore,0.384,0,0,0.927,,between two fronts
+3.5.845.0008.pdf,12,front,0,ok,knn,ocr,,,front,1.0,0,0,0.933,U-1,
+3.5.845.0008.pdf,13,continuation,0,pending,ocr_words,file_prior,,,front,0.482,180,0,0.967,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0008.pdf,14,front,0,ok,knn,ocr,,,front,0.805,0,0,0.956,U-1,
+3.5.845.0008.pdf,15,continuation,0,pending,ocr_words,knn,,,front,0.571,0,0,0.943,,
+3.5.845.0008.pdf,16,front,0,ok,knn,ocr,,,front,1.0,0,0,0.953,U-1,
+3.5.845.0008.pdf,17,continuation,0,pending,ocr_words,knn,,,front,0.723,0,0,0.969,,
+3.5.845.0008.pdf,18,front,0,ok,knn,ocr,,,front,1.0,0,0,0.961,,
+3.5.845.0008.pdf,19,continuation,0,pending,sequence,knn,,,ignore,0.4,0,0,0.922,,between two fronts
+3.5.845.0008.pdf,20,front,0,ok,knn,ocr,,,front,1.0,0,0,0.938,U-1,
+3.5.845.0008.pdf,21,continuation,0,pending,sequence,knn,,,ignore,0.524,0,0,0.96,,between two fronts
+3.5.845.0008.pdf,22,front,0,ok,knn,ocr,,,front,1.0,0,0,0.913,U-1,
+3.5.845.0008.pdf,23,continuation,0,pending,sequence,knn,,,ignore,0.514,0,0,0.914,,between two fronts
+3.5.845.0008.pdf,24,front,0,ok,knn,ocr,,,front,0.939,0,0,0.953,,
+3.5.845.0008.pdf,25,continuation,0,pending,sequence,knn,,,ignore,0.497,0,0,0.942,,between two fronts
+3.5.845.0008.pdf,26,front,0,ok,knn,ocr,,,front,0.931,0,0,0.97,U-1,
+3.5.845.0008.pdf,27,continuation,0,pending,sequence,knn,,,ignore,0.536,0,0,0.935,,between two fronts
+3.5.845.0008.pdf,28,front,0,ok,knn,ocr,,,front,1.0,0,0,0.944,U-1,
+3.5.845.0008.pdf,29,continuation,0,pending,ocr_words,file_prior,,,front,0.639,180,0,1.0,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0008.pdf,30,front,0,ok,knn,ocr,,,front,1.0,0,0,0.934,U-1,
+3.5.845.0008.pdf,31,continuation,0,pending,sequence,knn,,,ignore,0.54,0,0,0.938,,between two fronts
+3.5.845.0008.pdf,32,front,0,ok,knn,ocr,,,front,1.0,0,0,0.897,U-1,
+3.5.845.0008.pdf,33,continuation,0,pending,ocr_words,file_prior,,,front,0.557,180,0,0.979,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0008.pdf,34,front,0,ok,knn,ocr,,,front,1.0,0,0,0.964,U-1,
+3.5.845.0008.pdf,35,continuation,0,pending,ocr_words,knn,,,front,0.53,0,0,0.974,,
+3.5.845.0008.pdf,36,front,0,ok,knn,ocr,,,front,0.933,0,0,0.939,U-1,
+3.5.845.0008.pdf,37,continuation,0,pending,sequence,knn,,,ignore,0.542,0,0,0.964,,between two fronts
+3.5.845.0008.pdf,38,front,0,ok,knn,ocr,,,front,1.0,0,0,0.952,U-1,
+3.5.845.0008.pdf,39,continuation,0,pending,ocr_words,knn,,,front,0.444,0,0,0.939,,
+3.5.845.0008.pdf,40,front,0,ok,knn,ocr,,,front,1.0,0,0,0.905,U-1,
+3.5.845.0008.pdf,41,continuation,0,pending,ocr_words,knn,,,front,0.409,0,0,0.929,,
+3.5.845.0008.pdf,42,front,0,ok,knn,ocr,,,front,0.802,0,0,0.946,,
+3.5.845.0008.pdf,43,continuation,180,pending,ocr_words,knn,,,front,0.618,180,180,1.0,,
+3.5.845.0008.pdf,44,front,0,ok,knn,ocr,,,front,1.0,0,0,0.946,U-1,
+3.5.845.0008.pdf,45,continuation,0,pending,knn,file_prior,,,continuation,0.438,180,0,0.922,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0008.pdf,46,front,0,ok,knn,ocr,,,front,1.0,0,0,0.952,U-1,
+3.5.845.0008.pdf,47,continuation,0,pending,sequence,knn,,,ignore,0.49,0,0,0.959,,between two fronts
+3.5.845.0008.pdf,48,front,0,ok,knn,ocr,,,front,1.0,0,0,0.943,,
+3.5.845.0008.pdf,49,continuation,0,pending,sequence,knn,,,ignore,0.547,0,0,0.968,,between two fronts
+3.5.845.0008.pdf,50,front,0,ok,knn,ocr,,,front,1.0,0,0,0.957,U-1,
+3.5.845.0008.pdf,51,continuation,0,pending,ocr_words,file_prior,,,front,0.57,180,0,0.919,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0008.pdf,52,front,0,pending,knn,ocr,,,front,0.795,0,0,0.929,,
+3.5.845.0008.pdf,53,continuation,0,pending,knn,knn,,,continuation,0.495,0,0,0.926,,
+3.5.845.0008.pdf,54,front,0,pending,ocr_words,ocr,,,continuation,0.613,0,0,0.93,,
+3.5.845.0008.pdf,55,continuation,0,pending,sequence,knn,,,ignore,0.399,0,0,0.833,,between two fronts
+3.5.845.0008.pdf,56,front,0,ok,knn,ocr,,,front,1.0,0,0,0.974,U-1,
+3.5.845.0008.pdf,57,continuation,0,pending,sequence,file_prior,,,ignore,0.436,180,0,0.944,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0008.pdf,58,front,0,ok,knn,ocr,,,front,1.0,0,0,0.931,U-1,
+3.5.845.0008.pdf,59,continuation,0,pending,knn,knn,,,continuation,0.575,0,0,0.879,,
+3.5.845.0008.pdf,60,front,0,ok,knn,ocr,,,front,1.0,0,0,0.955,U-1,
+3.5.845.0008.pdf,61,continuation,0,pending,sequence,knn,,,ignore,0.538,0,0,0.931,,between two fronts
+3.5.845.0008.pdf,62,front,0,ok,knn,ocr,,,front,1.0,0,0,0.955,U-1,
+3.5.845.0008.pdf,63,continuation,0,pending,ocr_words,knn,,,front,0.706,0,0,0.942,,
+3.5.845.0008.pdf,64,front,0,ok,knn,ocr,,,front,1.0,0,0,0.958,,
+3.5.845.0008.pdf,65,continuation,0,pending,ocr_words,file_prior,,,front,0.621,180,0,0.862,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0008.pdf,66,front,0,ok,knn,ocr,,,front,1.0,0,0,0.971,U-1,
+3.5.845.0008.pdf,67,continuation,0,pending,sequence,knn,,,ignore,0.471,0,0,0.924,,between two fronts
+3.5.845.0008.pdf,68,front,0,ok,knn,ocr,,,front,1.0,0,0,0.927,U-1,
+3.5.845.0008.pdf,69,continuation,0,pending,sequence,knn,,,ignore,0.538,0,0,0.938,,between two fronts
+3.5.845.0008.pdf,70,front,0,ok,knn,ocr,,,front,1.0,0,0,0.928,U-1,
+3.5.845.0008.pdf,71,continuation,0,pending,ocr_words,knn,,,front,0.431,0,0,0.906,,
+3.5.845.0008.pdf,72,front,0,ok,knn,ocr,,,front,1.0,0,0,0.902,,
+3.5.845.0008.pdf,73,continuation,0,pending,sequence,knn,,,ignore,0.446,0,0,0.895,,between two fronts
+3.5.845.0008.pdf,74,front,0,ok,knn,ocr,,,front,0.939,0,0,0.96,U-1,
+3.5.845.0008.pdf,75,continuation,0,pending,knn,knn,,,continuation,0.447,0,0,0.956,,
+3.5.845.0008.pdf,76,front,0,ok,knn,ocr,,,front,1.0,0,0,0.964,U-1,
+3.5.845.0008.pdf,77,continuation,0,pending,sequence,knn,,,ignore,0.471,0,0,0.926,,between two fronts
+3.5.845.0008.pdf,78,front,0,ok,knn,ocr,,,front,1.0,0,0,0.95,U-1,
+3.5.845.0008.pdf,79,continuation,0,pending,knn,knn,,,continuation,0.439,0,0,0.971,,
+3.5.845.0008.pdf,80,front,0,ok,knn,ocr,,,front,1.0,0,0,0.945,,
+3.5.845.0008.pdf,81,continuation,0,pending,knn,knn,,,continuation,0.535,0,0,0.943,,
+3.5.845.0008.pdf,82,front,0,ok,knn,ocr,,,front,1.0,0,0,0.958,U-1,
+3.5.845.0008.pdf,83,continuation,0,pending,ocr_words,knn,,,front,0.636,0,0,0.964,,
+3.5.845.0008.pdf,84,front,0,ok,knn,ocr,,,front,1.0,0,0,0.893,U-1,
+3.5.845.0008.pdf,85,continuation,0,pending,ocr_words,knn,,,front,0.462,0,0,0.913,,
+3.5.845.0008.pdf,86,front,0,ok,knn,ocr,,,front,1.0,0,0,0.939,,
+3.5.845.0008.pdf,87,continuation,0,pending,sequence,knn,,,ignore,0.535,0,0,0.961,,between two fronts
+3.5.845.0008.pdf,88,front,0,ok,knn,ocr,,,front,1.0,0,0,0.911,U-1,
+3.5.845.0008.pdf,89,continuation,0,pending,sequence,knn,,,ignore,0.476,0,0,0.926,,between two fronts
+3.5.845.0008.pdf,90,front,0,ok,knn,ocr,,,front,1.0,0,0,0.96,,
+3.5.845.0008.pdf,91,continuation,0,pending,ocr_words,knn,,,front,0.588,0,0,0.923,,
+3.5.845.0008.pdf,92,front,0,ok,knn,ocr,,,front,1.0,0,0,0.924,U-1,
+3.5.845.0008.pdf,93,continuation,0,pending,sequence,knn,,,ignore,0.515,0,0,0.929,,between two fronts
+3.5.845.0008.pdf,94,front,0,ok,knn,ocr,,,front,1.0,0,0,0.945,,
+3.5.845.0008.pdf,95,continuation,0,pending,sequence,knn,,,ignore,0.456,0,0,0.915,,between two fronts
+3.5.845.0008.pdf,96,front,0,ok,knn,ocr,,,front,0.934,0,0,0.959,U-1,
+3.5.845.0008.pdf,97,continuation,0,pending,ocr_words,file_prior,,,front,0.641,180,0,0.935,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0008.pdf,98,front,0,ok,knn,ocr,,,front,1.0,0,0,0.916,U-1,
+3.5.845.0008.pdf,99,continuation,0,pending,sequence,knn,,,ignore,0.487,0,0,0.944,,between two fronts
+3.5.845.0008.pdf,100,front,0,ok,knn,ocr,,,front,1.0,0,0,0.942,U-1,
+3.5.845.0008.pdf,101,continuation,0,pending,sequence,knn,,,ignore,0.536,0,0,0.948,,between two fronts
+3.5.845.0008.pdf,102,front,0,ok,knn,ocr,,,front,1.0,0,0,0.948,U-1,
+3.5.845.0008.pdf,103,continuation,0,pending,ocr_words,knn,,,front,0.405,0,0,0.816,,
+3.5.845.0008.pdf,104,front,0,ok,knn,ocr,,,front,1.0,0,0,0.951,U-1,
+3.5.845.0008.pdf,105,continuation,0,pending,ocr_words,knn,,,front,0.463,0,0,0.937,,
+3.5.845.0008.pdf,106,front,0,ok,knn,ocr,,,front,1.0,0,0,0.89,U-1,
+3.5.845.0008.pdf,107,continuation,0,pending,sequence,knn,,,ignore,0.455,0,0,0.963,,between two fronts
+3.5.845.0008.pdf,108,front,0,ok,knn,ocr,,,front,1.0,0,0,0.962,U-1,
+3.5.845.0008.pdf,109,continuation,0,pending,ocr_words,knn,,,front,0.575,0,0,0.946,,
+3.5.845.0008.pdf,110,front,0,ok,knn,ocr,,,front,1.0,0,0,0.951,U-1,
+3.5.845.0008.pdf,111,continuation,0,pending,sequence,knn,,,ignore,0.454,0,0,0.91,,between two fronts
+3.5.845.0008.pdf,112,front,0,ok,knn,ocr,,,front,1.0,0,0,0.962,U-1,
+3.5.845.0008.pdf,113,continuation,0,pending,sequence,knn,,,ignore,0.508,0,0,0.904,,between two fronts
+3.5.845.0008.pdf,114,front,0,ok,knn,ocr,,,front,1.0,0,0,0.949,U-1,
+3.5.845.0008.pdf,115,continuation,0,pending,sequence,knn,,,ignore,0.454,0,0,0.935,,between two fronts
+3.5.845.0008.pdf,116,front,0,ok,knn,ocr,,,front,1.0,0,0,0.926,U-1,
+3.5.845.0008.pdf,117,continuation,0,pending,sequence,knn,,,ignore,0.457,0,0,0.951,,between two fronts
+3.5.845.0008.pdf,118,front,0,ok,knn,ocr,,,front,1.0,0,0,0.954,,
+3.5.845.0008.pdf,119,continuation,0,pending,knn,knn,,,continuation,0.616,0,0,0.952,,
+3.5.845.0008.pdf,120,front,0,ok,knn,ocr,,,front,1.0,0,0,0.906,U-1,
+3.5.845.0008.pdf,121,continuation,0,pending,sequence,file_prior,,,ignore,0.432,180,0,0.962,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0008.pdf,122,front,0,ok,knn,ocr,,,front,0.937,0,0,0.959,,
+3.5.845.0008.pdf,123,continuation,0,pending,sequence,knn,,,ignore,0.51,0,0,0.875,,between two fronts
+3.5.845.0008.pdf,124,front,0,ok,knn,ocr,,,front,1.0,0,0,0.967,U-1,
+3.5.845.0008.pdf,125,continuation,0,pending,ocr_words,knn,,,front,0.646,0,0,0.936,,
+3.5.845.0008.pdf,126,front,0,ok,knn,ocr,,,front,1.0,0,0,0.932,,
+3.5.845.0008.pdf,127,continuation,0,pending,sequence,knn,,,ignore,0.413,0,0,0.915,,between two fronts
+3.5.845.0008.pdf,128,front,0,ok,knn,ocr,,,front,1.0,0,0,0.936,U-1,
+3.5.845.0008.pdf,129,continuation,0,pending,sequence,knn,,,ignore,0.462,0,0,0.921,,between two fronts
+3.5.845.0008.pdf,130,front,0,ok,knn,ocr,,,front,1.0,0,0,0.969,U-1,
+3.5.845.0008.pdf,131,continuation,0,pending,sequence,file_prior,,,ignore,0.437,180,0,0.938,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0008.pdf,132,front,0,ok,knn,ocr,,,front,1.0,0,0,0.921,U-1,
+3.5.845.0008.pdf,133,continuation,0,pending,ocr_words,knn,,,front,0.463,0,0,0.943,,
+3.5.845.0008.pdf,134,front,0,ok,knn,ocr,,,front,1.0,0,0,0.927,U-1,
+3.5.845.0008.pdf,135,continuation,0,pending,sequence,file_prior,,,ignore,0.481,180,0,0.921,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0008.pdf,136,front,0,pending,knn,ocr,,,front,0.658,0,0,0.981,U-1,
+3.5.845.0008.pdf,137,continuation,0,pending,sequence,knn,,,ignore,0.424,0,0,0.964,,between two fronts
+3.5.845.0008.pdf,138,front,0,ok,knn,ocr,,,front,0.873,0,0,0.943,U-1,
+3.5.845.0008.pdf,139,continuation,0,pending,sequence,knn,,,ignore,0.469,0,0,0.966,,between two fronts
+3.5.845.0008.pdf,140,front,0,ok,knn,ocr,,,front,0.934,0,0,0.958,U-1,
+3.5.845.0008.pdf,141,continuation,0,pending,ocr_words,file_prior,,,front,0.663,180,0,0.914,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0008.pdf,142,front,0,pending,knn,ocr,,,front,0.668,0,0,0.947,,
+3.5.845.0008.pdf,143,continuation,0,pending,sequence,knn,,,ignore,0.412,0,0,0.902,,between two fronts
+3.5.845.0008.pdf,144,front,0,ok,knn,ocr,,,front,1.0,0,0,0.921,U-1,
+3.5.845.0008.pdf,145,continuation,0,pending,knn,knn,,,continuation,0.495,0,0,0.855,,
+3.5.845.0008.pdf,146,front,0,ok,knn,ocr,,,front,1.0,0,0,0.959,U-1,
+3.5.845.0008.pdf,147,continuation,0,pending,knn,knn,,,continuation,0.411,0,0,0.947,,
+3.5.845.0008.pdf,148,front,0,ok,knn,ocr,,,front,1.0,0,0,0.936,U-1,
+3.5.845.0008.pdf,149,continuation,0,pending,ocr_words,knn,,,front,0.71,0,0,0.902,,
+3.5.845.0008.pdf,150,front,0,ok,knn,ocr,,,front,1.0,0,0,0.917,,
+3.5.845.0008.pdf,151,continuation,0,pending,sequence,knn,,,ignore,0.536,0,0,0.947,,between two fronts
+3.5.845.0008.pdf,152,front,0,pending,knn,ocr,,,front,0.742,0,0,0.937,U-1,
+3.5.845.0008.pdf,153,continuation,0,pending,sequence,knn,,,ignore,0.54,0,0,0.923,,between two fronts
+3.5.845.0008.pdf,154,front,0,ok,knn,ocr,,,front,1.0,0,0,0.916,U-1,
+3.5.845.0008.pdf,155,continuation,0,pending,sequence,knn,,,ignore,0.522,0,0,0.936,,between two fronts
+3.5.845.0008.pdf,156,front,0,pending,knn,ocr,,,front,0.677,0,0,0.926,U-1,
+3.5.845.0008.pdf,157,continuation,0,pending,sequence,knn,,,ignore,0.546,0,0,0.952,,between two fronts
+3.5.845.0008.pdf,158,front,0,ok,knn,ocr,,,front,1.0,0,0,0.937,U-1,
+3.5.845.0008.pdf,159,ignore,0,pending,knn,file_prior,,,ignore,0.522,180,0,0.971,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0009.pdf,1,front,0,ok,knn,ocr,,,front,1.0,0,0,0.944,U-1,
+3.5.845.0009.pdf,2,continuation,0,pending,sequence,knn,,,ignore,0.549,0,0,0.966,,between two fronts
+3.5.845.0009.pdf,3,front,0,ok,knn,ocr,,,front,1.0,0,0,0.969,U-1,
+3.5.845.0009.pdf,4,continuation,0,pending,sequence,knn,,,ignore,0.505,0,0,0.91,,between two fronts
+3.5.845.0009.pdf,5,front,0,ok,knn,ocr,,,front,1.0,0,0,0.941,U-1,
+3.5.845.0009.pdf,6,continuation,0,pending,sequence,file_prior,,,ignore,0.429,180,0,0.964,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0009.pdf,7,front,0,ok,knn,ocr,,,front,1.0,0,0,0.954,,
+3.5.845.0009.pdf,8,continuation,0,pending,sequence,knn,,,ignore,0.537,0,0,0.908,,between two fronts
+3.5.845.0009.pdf,9,front,0,ok,knn,ocr,,,front,1.0,0,0,0.9,U-1,
+3.5.845.0009.pdf,10,continuation,0,pending,ocr_words,file_prior,,,front,0.719,180,0,0.974,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0009.pdf,11,front,0,ok,knn,ocr,,,front,1.0,0,0,0.94,,
+3.5.845.0009.pdf,12,continuation,0,pending,ocr_words,file_prior,,,front,0.608,180,0,0.954,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0009.pdf,13,front,0,ok,knn,ocr,,,front,1.0,0,0,0.93,U-1,
+3.5.845.0009.pdf,14,continuation,0,pending,sequence,knn,,,ignore,0.476,0,0,0.929,,between two fronts
+3.5.845.0009.pdf,15,front,0,ok,knn,ocr,,,front,1.0,0,0,0.951,U-1,
+3.5.845.0009.pdf,16,continuation,0,pending,sequence,knn,,,ignore,0.56,0,0,0.966,,between two fronts
+3.5.845.0009.pdf,17,front,0,ok,knn,ocr,,,front,1.0,0,0,0.936,U-1,
+3.5.845.0009.pdf,18,continuation,0,pending,sequence,knn,,,ignore,0.528,0,0,0.929,,between two fronts
+3.5.845.0009.pdf,19,front,0,ok,knn,ocr,,,front,0.938,0,0,0.941,U-1,
+3.5.845.0009.pdf,20,continuation,0,pending,sequence,knn,,,ignore,0.463,0,0,0.933,,between two fronts
+3.5.845.0009.pdf,21,front,0,ok,knn,ocr,,,front,1.0,0,0,0.941,U-1,
+3.5.845.0009.pdf,22,continuation,0,pending,sequence,knn,,,ignore,0.406,0,0,0.952,,between two fronts
+3.5.845.0009.pdf,23,front,0,ok,knn,ocr,,,front,0.933,0,0,0.971,U-1,
+3.5.845.0009.pdf,24,continuation,0,pending,ocr_words,file_prior,,,front,0.651,180,0,0.902,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0009.pdf,25,front,0,ok,knn,ocr,,,front,1.0,0,0,0.892,U-1,
+3.5.845.0009.pdf,26,continuation,0,pending,sequence,knn,,,ignore,0.533,0,0,0.91,,between two fronts
+3.5.845.0009.pdf,27,front,0,pending,knn,ocr,,,front,0.737,0,0,0.942,,
+3.5.845.0009.pdf,28,continuation,0,pending,ocr_words,knn,,,front,0.44,0,0,0.9,,
+3.5.845.0009.pdf,29,front,0,ok,knn,ocr,,,front,1.0,0,0,0.938,U-1,
+3.5.845.0009.pdf,30,continuation,0,pending,sequence,knn,,,ignore,0.477,0,0,0.903,,between two fronts
+3.5.845.0009.pdf,31,front,0,ok,knn,ocr,,,front,1.0,0,0,0.948,U-1,
+3.5.845.0009.pdf,32,continuation,0,pending,sequence,knn,,,ignore,0.476,0,0,0.899,,between two fronts
+3.5.845.0009.pdf,33,front,0,ok,knn,ocr,,,front,1.0,0,0,0.939,U-1,
+3.5.845.0009.pdf,34,continuation,0,pending,ocr_words,file_prior,,,front,0.705,180,0,0.958,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0009.pdf,35,front,0,pending,knn,ocr,,,front,0.733,0,0,0.956,U-1,
+3.5.845.0009.pdf,36,continuation,0,pending,ocr_words,knn,,,front,0.516,0,0,0.971,,
+3.5.845.0009.pdf,37,front,0,ok,knn,ocr,,,front,0.936,0,0,0.93,,
+3.5.845.0009.pdf,38,continuation,0,pending,sequence,knn,,,ignore,0.578,0,0,0.934,,between two fronts
+3.5.845.0009.pdf,39,front,0,ok,knn,ocr,,,front,0.804,0,0,0.974,U-1,
+3.5.845.0009.pdf,40,continuation,0,pending,sequence,knn,,,ignore,0.48,0,0,0.95,,between two fronts
+3.5.845.0009.pdf,41,front,0,ok,knn,ocr,,,front,1.0,0,0,0.955,,
+3.5.845.0009.pdf,42,continuation,0,pending,ocr_words,knn,,,front,0.63,0,0,0.889,,
+3.5.845.0009.pdf,43,front,0,pending,knn,ocr,,,front,0.683,0,0,0.954,U-1,
+3.5.845.0009.pdf,44,continuation,0,pending,sequence,knn,,,ignore,0.486,0,0,0.982,,between two fronts
+3.5.845.0009.pdf,45,front,0,ok,knn,ocr,,,front,1.0,0,0,0.954,U-1,
+3.5.845.0009.pdf,46,continuation,0,pending,sequence,knn,,,ignore,0.45,0,0,0.904,,between two fronts
+3.5.845.0009.pdf,47,front,0,ok,knn,ocr,,,front,1.0,0,0,0.909,U-1,
+3.5.845.0009.pdf,48,continuation,0,pending,ocr_words,file_prior,,,front,0.511,180,0,0.913,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0009.pdf,49,front,0,ok,knn,ocr,,,front,1.0,0,0,0.94,U-1,
+3.5.845.0009.pdf,50,continuation,0,pending,sequence,knn,,,ignore,0.525,0,0,0.948,,between two fronts
+3.5.845.0009.pdf,51,front,0,ok,knn,ocr,,,front,1.0,0,0,0.909,U-1,
+3.5.845.0009.pdf,52,continuation,0,pending,sequence,knn,,,ignore,0.544,0,0,0.924,,between two fronts
+3.5.845.0009.pdf,53,front,0,ok,knn,ocr,,,front,0.873,0,0,0.906,,
+3.5.845.0009.pdf,54,continuation,0,pending,sequence,knn,,,ignore,0.371,0,0,0.94,,between two fronts
+3.5.845.0009.pdf,55,front,0,ok,knn,ocr,,,front,1.0,0,0,0.941,U-1,
+3.5.845.0009.pdf,56,continuation,0,pending,sequence,knn,,,ignore,0.48,0,0,0.92,,between two fronts
+3.5.845.0009.pdf,57,front,0,ok,knn,ocr,,,front,1.0,0,0,0.925,U-1,
+3.5.845.0009.pdf,58,continuation,0,pending,sequence,knn,,,ignore,0.495,0,0,0.956,,between two fronts
+3.5.845.0009.pdf,59,front,0,ok,knn,ocr,,,front,1.0,0,0,0.923,U-1,
+3.5.845.0009.pdf,60,continuation,0,pending,sequence,knn,,,ignore,0.477,0,0,0.919,,between two fronts
+3.5.845.0009.pdf,61,front,0,ok,knn,ocr,,,front,1.0,0,0,0.954,U-1,
+3.5.845.0009.pdf,62,continuation,0,pending,sequence,knn,,,ignore,0.484,0,0,0.934,,between two fronts
+3.5.845.0009.pdf,63,front,0,ok,knn,ocr,,,front,1.0,0,0,0.944,U-1,
+3.5.845.0009.pdf,64,continuation,0,pending,ocr_words,knn,,,front,0.699,0,0,0.916,,
+3.5.845.0009.pdf,65,front,0,ok,knn,ocr,,,front,1.0,0,0,0.913,U-1,
+3.5.845.0009.pdf,66,continuation,0,pending,sequence,knn,,,ignore,0.425,0,0,0.949,,between two fronts
+3.5.845.0009.pdf,67,front,0,ok,knn,ocr,,,front,0.934,0,0,0.916,U-1,
+3.5.845.0009.pdf,68,continuation,0,pending,ocr_words,file_prior,,,front,0.651,180,0,0.914,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0009.pdf,69,front,0,ok,knn,ocr,,,front,1.0,0,0,0.936,U-1,
+3.5.845.0009.pdf,70,continuation,0,pending,ocr_words,file_prior,,,front,0.578,180,0,0.928,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0009.pdf,71,front,0,ok,knn,ocr,,,front,1.0,0,0,0.936,U-1,
+3.5.845.0009.pdf,72,continuation,0,pending,ocr_words,knn,,,front,0.571,0,0,0.92,,
+3.5.845.0009.pdf,73,front,0,ok,knn,ocr,,,front,0.932,0,0,0.929,U-1,
+3.5.845.0009.pdf,74,continuation,0,pending,sequence,knn,,,ignore,0.472,0,0,0.955,,between two fronts
+3.5.845.0009.pdf,75,front,0,ok,knn,ocr,,,front,1.0,0,0,0.943,U-1,
+3.5.845.0009.pdf,76,continuation,0,pending,sequence,knn,,,ignore,0.474,0,0,0.925,,between two fronts
+3.5.845.0009.pdf,77,front,0,ok,knn,ocr,,,front,1.0,0,0,0.953,U-1,
+3.5.845.0009.pdf,78,continuation,0,pending,ocr_words,file_prior,,,front,0.647,180,0,0.929,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0009.pdf,79,front,0,ok,knn,ocr,,,front,1.0,0,0,0.943,,
+3.5.845.0009.pdf,80,continuation,0,pending,ocr_words,file_prior,,,front,0.656,180,0,0.985,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0009.pdf,81,front,0,ok,knn,ocr,,,front,1.0,0,0,0.939,,
+3.5.845.0009.pdf,82,continuation,0,pending,ocr_words,knn,,,front,0.466,0,0,0.904,,
+3.5.845.0009.pdf,83,front,0,ok,knn,ocr,,,front,1.0,0,0,0.953,U-1,
+3.5.845.0009.pdf,84,continuation,0,ok,knn,knn,,,continuation,1.0,0,0,1.0,,
+3.5.845.0009.pdf,85,front,0,pending,knn,ocr,,,front,0.474,180,0,0.951,,
+3.5.845.0009.pdf,86,continuation,0,pending,sequence,knn,,,ignore,0.471,0,0,0.97,,between two fronts
+3.5.845.0009.pdf,87,front,0,ok,knn,ocr,,,front,1.0,0,0,0.965,U-1,
+3.5.845.0009.pdf,88,continuation,0,pending,sequence,knn,,,ignore,0.534,0,0,0.92,,between two fronts
+3.5.845.0009.pdf,89,front,0,pending,knn,ocr,,,front,0.606,180,0,0.954,U-1,
+3.5.845.0009.pdf,90,continuation,0,pending,ocr_words,knn,,,front,0.722,0,0,0.911,,
+3.5.845.0009.pdf,91,front,0,pending,knn,ocr,,,front,0.75,180,0,0.91,U-1,
+3.5.845.0009.pdf,92,continuation,0,pending,ocr_words,file_prior,,,front,0.638,180,0,0.855,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0009.pdf,93,front,0,ok,knn,ocr,,,front,0.879,180,0,0.907,U-1,
+3.5.845.0009.pdf,94,continuation,0,pending,ocr_words,knn,,,front,0.455,0,0,0.927,,
+3.5.845.0009.pdf,95,front,0,ok,knn,ocr,,,front,0.811,180,0,0.941,U-1,
+3.5.845.0009.pdf,96,continuation,0,pending,ocr_words,knn,,,front,0.656,0,0,0.956,,
+3.5.845.0009.pdf,97,front,0,ok,knn,ocr,,,front,0.939,180,0,0.931,U-1,
+3.5.845.0009.pdf,98,continuation,0,pending,ocr_words,knn,,,front,0.362,0,0,0.938,,
+3.5.845.0009.pdf,99,front,0,ok,knn,ocr,,,front,1.0,0,0,0.925,U-1,
+3.5.845.0009.pdf,100,continuation,0,pending,sequence,knn,,,ignore,0.538,0,0,0.918,,between two fronts
+3.5.845.0009.pdf,101,front,0,pending,knn,ocr,,,front,0.74,180,0,0.912,U-1,
+3.5.845.0009.pdf,102,continuation,0,pending,sequence,knn,,,ignore,0.526,0,0,0.949,,between two fronts
+3.5.845.0009.pdf,103,front,0,ok,knn,ocr,,,front,0.817,180,0,0.958,U-1,
+3.5.845.0009.pdf,104,continuation,0,pending,ocr_words,knn,,,front,0.727,0,0,0.918,,
+3.5.845.0009.pdf,105,front,0,ok,knn,ocr,,,front,0.872,180,0,0.949,U-1,
+3.5.845.0009.pdf,106,continuation,0,pending,sequence,file_prior,,,ignore,0.411,180,0,0.923,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0009.pdf,107,front,0,pending,knn,ocr,,,front,0.701,180,0,0.942,,
+3.5.845.0009.pdf,108,continuation,0,pending,ocr_words,knn,,,front,0.566,0,0,0.931,,
+3.5.845.0009.pdf,109,front,0,ok,knn,ocr,,,front,0.81,180,0,0.958,U-1,
+3.5.845.0009.pdf,110,continuation,0,pending,ocr_words,file_prior,,,front,0.607,180,0,0.873,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0009.pdf,111,front,0,pending,knn,ocr,,,front,0.692,180,0,0.939,U-1,
+3.5.845.0009.pdf,112,continuation,0,pending,ocr_words,file_prior,,,front,0.456,180,0,0.873,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0009.pdf,113,front,0,pending,knn,ocr,,,front,0.755,180,0,0.963,U-1,
+3.5.845.0009.pdf,114,continuation,0,pending,sequence,knn,,,ignore,0.538,0,0,0.918,,between two fronts
+3.5.845.0009.pdf,115,front,0,ok,knn,ocr,,,front,0.878,180,0,0.907,U-1,
+3.5.845.0009.pdf,116,continuation,0,pending,ocr_words,file_prior,,,front,0.459,180,0,0.903,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0009.pdf,117,front,0,ok,knn,ocr,,,front,0.814,180,0,0.906,U-1,
+3.5.845.0009.pdf,118,continuation,0,pending,ocr_words,knn,,,front,0.615,0,0,0.927,,
+3.5.845.0009.pdf,119,front,0,pending,knn,ocr,,,front,0.757,180,0,0.935,U-1,
+3.5.845.0009.pdf,120,continuation,0,pending,ocr_words,file_prior,,,front,0.619,180,0,0.932,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0009.pdf,121,front,0,ok,knn,ocr,,,front,0.941,180,0,0.951,U-1,
+3.5.845.0009.pdf,122,continuation,0,pending,sequence,knn,,,ignore,0.467,0,0,0.974,,between two fronts
+3.5.845.0009.pdf,123,front,0,ok,knn,ocr,,,front,0.808,180,0,0.91,U-1,
+3.5.845.0009.pdf,124,continuation,0,pending,ocr_words,knn,,,front,0.687,0,0,0.946,,
+3.5.845.0009.pdf,125,front,0,ok,knn,ocr,,,front,1.0,0,0,0.953,U-1,
+3.5.845.0009.pdf,126,continuation,0,pending,ocr_words,knn,,,front,0.444,0,0,0.945,,
+3.5.845.0009.pdf,127,front,0,ok,knn,ocr,,,front,1.0,0,0,0.955,,
+3.5.845.0009.pdf,128,continuation,0,pending,sequence,knn,,,ignore,0.522,0,0,0.923,,between two fronts
+3.5.845.0009.pdf,129,front,0,ok,knn,ocr,,,front,1.0,0,0,0.973,U-1,
+3.5.845.0009.pdf,130,continuation,0,pending,knn,knn,,,continuation,0.483,0,0,0.925,,
+3.5.845.0009.pdf,131,front,0,ok,knn,ocr,,,front,1.0,0,0,0.952,U-1,
+3.5.845.0009.pdf,132,continuation,0,pending,ocr_words,file_prior,,,front,0.544,180,0,0.887,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0009.pdf,133,front,0,ok,knn,ocr,,,front,0.856,0,0,0.928,,
+3.5.845.0009.pdf,134,continuation,0,pending,sequence,knn,,,ignore,0.532,0,0,0.952,,between two fronts
+3.5.845.0009.pdf,135,front,0,pending,knn,ocr,,,front,0.779,0,0,0.928,,
+3.5.845.0009.pdf,136,continuation,0,pending,sequence,knn,,,ignore,0.47,0,0,0.984,,between two fronts
+3.5.845.0009.pdf,137,front,0,ok,knn,ocr,,,front,0.936,0,0,0.928,,
+3.5.845.0009.pdf,138,continuation,0,pending,sequence,knn,,,ignore,0.59,0,0,0.94,,between two fronts
+3.5.845.0009.pdf,139,front,0,ok,knn,ocr,,,front,1.0,0,0,0.951,,
+3.5.845.0009.pdf,140,continuation,0,pending,sequence,knn,,,ignore,0.421,0,0,0.918,,between two fronts
+3.5.845.0009.pdf,141,front,0,ok,knn,ocr,,,front,0.939,0,0,0.972,U-1,
+3.5.845.0009.pdf,142,continuation,0,pending,ocr_words,knn,,,front,0.73,0,0,0.957,,
+3.5.845.0009.pdf,143,front,0,pending,knn,ocr,,,front,0.749,180,0,0.948,,
+3.5.845.0009.pdf,144,continuation,0,pending,knn,knn,,,continuation,0.554,0,0,0.887,,
+3.5.845.0009.pdf,145,front,0,pending,ocr_words,ocr,,,continuation,0.539,180,0,0.962,,
+3.5.845.0009.pdf,146,continuation,0,pending,sequence,knn,,,ignore,0.424,0,0,0.937,,between two fronts
+3.5.845.0009.pdf,147,front,0,ok,knn,ocr,,,front,0.881,180,0,0.93,,
+3.5.845.0009.pdf,148,continuation,0,pending,ocr_words,knn,,,front,0.427,0,0,0.912,,
+3.5.845.0009.pdf,149,front,0,ok,knn,ocr,,,front,1.0,0,0,0.931,,
+3.5.845.0009.pdf,150,continuation,0,pending,sequence,knn,,,ignore,0.546,0,0,0.94,,between two fronts
+3.5.845.0009.pdf,151,front,0,ok,knn,ocr,,,front,1.0,0,0,0.961,U-1,
+3.5.845.0009.pdf,152,continuation,0,pending,ocr_words,knn,,,front,0.629,0,0,0.958,,
+3.5.845.0009.pdf,153,front,0,ok,knn,ocr,,,front,1.0,0,0,0.915,U-1,
+3.5.845.0009.pdf,154,continuation,0,pending,ocr_words,knn,,,front,0.629,0,0,0.906,,
+3.5.845.0009.pdf,155,front,0,ok,knn,ocr,,,front,1.0,0,0,0.928,U-1,
+3.5.845.0009.pdf,156,continuation,0,pending,ocr_words,knn,,,front,0.351,0,0,0.916,,
+3.5.845.0009.pdf,157,front,0,ok,knn,ocr,,,front,0.802,0,0,0.958,U-1,
+3.5.845.0009.pdf,158,ignore,0,pending,knn,knn,,,ignore,0.474,0,0,0.965,,
+3.5.845.0010.pdf,1,front,0,ok,knn,ocr,,,front,1.0,0,0,0.916,,
+3.5.845.0010.pdf,2,continuation,0,pending,sequence,knn,,,ignore,0.363,0,0,0.944,,between two fronts
+3.5.845.0010.pdf,3,front,0,ok,knn,ocr,,,front,0.938,0,0,0.949,U-1,
+3.5.845.0010.pdf,4,continuation,0,pending,sequence,knn,,,ignore,0.462,0,0,0.88,,between two fronts
+3.5.845.0010.pdf,5,front,0,ok,knn,ocr,,,front,1.0,0,0,0.958,U-1,
+3.5.845.0010.pdf,6,continuation,0,pending,sequence,knn,,,ignore,0.55,0,0,0.93,,between two fronts
+3.5.845.0010.pdf,7,front,0,ok,knn,ocr,,,front,1.0,0,0,0.954,U-1,
+3.5.845.0010.pdf,8,continuation,0,pending,ocr_words,knn,,,front,0.459,0,0,0.946,,
+3.5.845.0010.pdf,9,front,0,ok,knn,ocr,,,front,1.0,0,0,0.956,,
+3.5.845.0010.pdf,10,continuation,0,pending,ocr_words,knn,,,front,0.706,0,0,0.925,,
+3.5.845.0010.pdf,11,front,0,ok,knn,ocr,,,front,1.0,0,0,0.941,U-1,
+3.5.845.0010.pdf,12,continuation,0,pending,knn,knn,,,continuation,0.39,0,0,0.945,,
+3.5.845.0010.pdf,13,front,0,ok,knn,ocr,,,front,1.0,0,0,0.935,U-1,
+3.5.845.0010.pdf,14,continuation,0,pending,ocr_words,knn,,,front,0.381,0,0,0.936,,
+3.5.845.0010.pdf,15,front,0,ok,knn,ocr,,,front,0.93,180,0,0.931,U-1,
+3.5.845.0010.pdf,16,continuation,0,pending,sequence,knn,,,ignore,0.513,0,0,0.945,,between two fronts
+3.5.845.0010.pdf,17,front,0,ok,knn,ocr,,,front,1.0,0,0,0.935,U-1,
+3.5.845.0010.pdf,18,continuation,0,pending,ocr_words,knn,,,front,0.578,0,0,0.933,,
+3.5.845.0010.pdf,19,front,0,ok,knn,ocr,,,front,1.0,0,0,0.958,U-1,
+3.5.845.0010.pdf,20,continuation,0,pending,ocr_words,file_prior,,,front,0.64,180,0,0.925,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0010.pdf,21,front,0,pending,knn,ocr,,,front,0.667,0,0,0.946,,
+3.5.845.0010.pdf,22,continuation,0,pending,sequence,knn,,,ignore,0.463,0,0,0.95,,between two fronts
+3.5.845.0010.pdf,23,front,0,ok,knn,ocr,,,front,0.808,180,0,0.91,U-1,
+3.5.845.0010.pdf,24,continuation,0,pending,ocr_words,knn,,,front,0.696,0,0,0.922,,
+3.5.845.0010.pdf,25,front,0,ok,knn,ocr,,,front,1.0,0,0,0.934,U-1,
+3.5.845.0010.pdf,26,continuation,0,pending,sequence,knn,,,ignore,0.454,0,0,0.846,,between two fronts
+3.5.845.0010.pdf,27,front,0,ok,knn,ocr,,,front,1.0,0,0,0.962,U-1,
+3.5.845.0010.pdf,28,continuation,0,pending,sequence,knn,,,ignore,0.529,0,0,0.91,,between two fronts
+3.5.845.0010.pdf,29,front,0,ok,ocr,ocr,,,continuation,0.527,180,0,0.947,U-1,
+3.5.845.0010.pdf,30,continuation,0,pending,sequence,knn,,,ignore,0.368,0,0,0.9,,between two fronts
+3.5.845.0010.pdf,31,front,0,ok,knn,ocr,,,front,1.0,0,0,0.977,U-1,
+3.5.845.0010.pdf,32,continuation,0,pending,ocr_words,knn,,,front,0.356,0,0,0.94,,
+3.5.845.0010.pdf,33,front,0,ok,knn,ocr,,,front,1.0,0,0,0.92,U-1,
+3.5.845.0010.pdf,34,continuation,0,pending,ocr_words,knn,,,front,0.62,0,0,0.93,,
+3.5.845.0010.pdf,35,front,0,ok,knn,ocr,,,front,1.0,0,0,0.941,U-1,
+3.5.845.0010.pdf,36,continuation,0,pending,sequence,knn,,,ignore,0.378,0,0,0.919,,between two fronts
+3.5.845.0010.pdf,37,front,0,ok,knn,ocr,,,front,1.0,0,0,0.941,U-1,
+3.5.845.0010.pdf,38,continuation,0,pending,knn,knn,,,continuation,0.512,0,0,0.939,,
+3.5.845.0010.pdf,39,front,0,ok,knn,ocr,,,front,0.94,180,0,0.935,U-1,
+3.5.845.0010.pdf,40,continuation,0,pending,sequence,knn,,,ignore,0.364,0,0,0.907,,between two fronts
+3.5.845.0010.pdf,41,front,0,ok,knn,ocr,,,front,1.0,0,0,0.942,U-1,
+3.5.845.0010.pdf,42,continuation,0,pending,sequence,knn,,,ignore,0.588,0,0,0.947,,between two fronts
+3.5.845.0010.pdf,43,front,0,pending,knn,ocr,,,front,0.737,180,0,0.947,U-1,
+3.5.845.0010.pdf,44,continuation,0,pending,ocr_words,knn,,,front,0.703,0,0,0.916,,
+3.5.845.0010.pdf,45,front,0,ok,knn,ocr,,,front,1.0,0,0,0.965,,
+3.5.845.0010.pdf,46,continuation,0,pending,sequence,knn,,,ignore,0.465,0,0,0.928,,between two fronts
+3.5.845.0010.pdf,47,front,0,ok,knn,ocr,,,front,0.935,180,0,0.889,U-1,
+3.5.845.0010.pdf,48,continuation,0,pending,sequence,knn,,,ignore,0.525,0,0,0.939,,between two fronts
+3.5.845.0010.pdf,49,front,0,ok,knn,ocr,,,front,0.936,180,0,0.91,U-1,
+3.5.845.0010.pdf,50,continuation,0,pending,ocr_words,knn,,,front,0.358,0,0,0.912,,
+3.5.845.0010.pdf,51,front,0,ok,knn,ocr,,,front,0.807,180,0,0.949,,
+3.5.845.0010.pdf,52,continuation,0,pending,sequence,knn,,,ignore,0.479,0,0,0.906,,between two fronts
+3.5.845.0010.pdf,53,front,0,ok,knn,ocr,,,front,1.0,0,0,0.962,U-1,
+3.5.845.0010.pdf,54,continuation,0,pending,ocr_words,knn,,,front,0.436,0,0,0.933,,
+3.5.845.0010.pdf,55,front,0,ok,knn,ocr,,,front,1.0,180,0,0.949,U-1,
+3.5.845.0010.pdf,56,continuation,0,pending,knn,knn,,,continuation,0.631,0,0,0.907,,
+3.5.845.0010.pdf,57,front,0,pending,knn,ocr,,,front,0.538,180,0,0.932,,
+3.5.845.0010.pdf,58,continuation,0,pending,sequence,knn,,,ignore,0.533,0,0,0.946,,between two fronts
+3.5.845.0010.pdf,59,front,0,ok,knn,ocr,,,front,1.0,180,0,0.948,U-1,
+3.5.845.0010.pdf,60,continuation,0,pending,sequence,knn,,,ignore,0.413,0,0,0.913,,between two fronts
+3.5.845.0010.pdf,61,front,0,pending,knn,ocr,,,front,0.56,180,0,0.952,U-1,
+3.5.845.0010.pdf,62,continuation,0,pending,knn,knn,,,continuation,0.527,0,0,0.912,,
+3.5.845.0010.pdf,63,front,0,pending,knn,ocr,,,front,0.547,180,0,0.94,,
+3.5.845.0010.pdf,64,continuation,0,pending,ocr_words,knn,,,front,0.522,0,0,0.927,,
+3.5.845.0010.pdf,65,front,0,ok,knn,ocr,,,front,1.0,0,0,0.979,U-1,
+3.5.845.0010.pdf,66,continuation,0,pending,ocr_words,file_prior,,,front,0.588,180,0,0.958,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0010.pdf,67,front,0,pending,knn,ocr,,,front,0.798,180,0,0.969,U-1,
+3.5.845.0010.pdf,68,continuation,0,pending,ocr_words,knn,,,front,0.707,0,0,0.976,,
+3.5.845.0010.pdf,69,front,0,pending,knn,ocr,,,front,0.675,180,0,0.976,U-1,
+3.5.845.0010.pdf,70,continuation,0,pending,ocr_words,knn,,,front,0.572,0,0,0.872,,
+3.5.845.0010.pdf,71,front,0,ok,knn,ocr,,,front,1.0,0,0,0.937,U-1,
+3.5.845.0010.pdf,72,continuation,0,pending,sequence,knn,,,ignore,0.418,0,0,0.938,,between two fronts
+3.5.845.0010.pdf,73,front,0,pending,knn,ocr,,,front,0.661,180,0,0.892,U-1,
+3.5.845.0010.pdf,74,continuation,0,pending,ocr_words,knn,,,front,0.638,0,0,0.916,,
+3.5.845.0010.pdf,75,front,0,pending,knn,ocr,,,front,0.604,180,0,0.937,,
+3.5.845.0010.pdf,76,continuation,0,pending,sequence,knn,,,ignore,0.362,0,0,0.943,,between two fronts
+3.5.845.0010.pdf,77,front,0,ok,knn,ocr,,,front,0.936,0,0,0.959,U-1,
+3.5.845.0010.pdf,78,continuation,0,pending,sequence,knn,,,ignore,0.474,0,0,0.939,,between two fronts
+3.5.845.0010.pdf,79,front,0,ok,knn,ocr,,,front,0.868,0,0,0.946,U-1,
+3.5.845.0010.pdf,80,continuation,0,pending,sequence,knn,,,ignore,0.488,0,0,0.938,,between two fronts
+3.5.845.0010.pdf,81,front,0,ok,knn,ocr,,,front,0.811,180,0,0.89,,
+3.5.845.0010.pdf,82,continuation,0,pending,ocr_words,knn,,,front,0.705,0,0,0.925,,
+3.5.845.0010.pdf,83,front,0,ok,knn,ocr,,,front,0.872,180,0,0.89,U-1,
+3.5.845.0010.pdf,84,continuation,0,pending,sequence,knn,,,ignore,0.547,0,0,0.934,,between two fronts
+3.5.845.0010.pdf,85,front,0,ok,knn,ocr,,,front,0.937,0,0,0.95,U-1,
+3.5.845.0010.pdf,86,continuation,0,pending,sequence,knn,,,ignore,0.538,0,0,0.926,,between two fronts
+3.5.845.0010.pdf,87,front,0,ok,knn,ocr,,,front,0.918,180,0,0.933,U-1,
+3.5.845.0010.pdf,88,continuation,0,pending,ocr_words,knn,,,front,0.517,0,0,0.906,,
+3.5.845.0010.pdf,89,front,0,pending,knn,ocr,,,front,0.752,180,0,0.914,U-1,
+3.5.845.0010.pdf,90,continuation,0,pending,ocr_words,knn,,,front,0.43,0,0,0.962,,
+3.5.845.0010.pdf,91,front,0,pending,knn,ocr,,,front,0.685,180,0,0.96,U-1,
+3.5.845.0010.pdf,92,continuation,0,pending,sequence,knn,,,ignore,0.438,0,0,0.956,,between two fronts
+3.5.845.0010.pdf,93,front,0,pending,knn,ocr,,,front,0.679,180,0,0.943,U-1,
+3.5.845.0010.pdf,94,continuation,0,pending,ocr_words,knn,,,front,0.434,0,0,0.916,,
+3.5.845.0010.pdf,95,front,0,ok,knn,ocr,,,front,1.0,0,0,0.928,U-1,
+3.5.845.0010.pdf,96,continuation,0,pending,ocr_words,knn,,,front,0.455,0,0,0.977,,
+3.5.845.0010.pdf,97,front,0,pending,knn,ocr,,,front,0.752,180,0,0.932,U-1,
+3.5.845.0010.pdf,98,continuation,0,pending,ocr_words,file_prior,,,front,0.733,180,0,0.925,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0010.pdf,99,front,0,ok,knn,ocr,,,front,0.871,0,0,0.943,U-1,
+3.5.845.0010.pdf,100,continuation,0,pending,ocr_words,knn,,,front,0.463,0,0,0.894,,
+3.5.845.0010.pdf,101,front,0,ok,knn,ocr,,,front,0.813,180,0,0.947,U-1,
+3.5.845.0010.pdf,102,continuation,0,pending,ocr_words,knn,,,front,0.572,0,0,0.936,,
+3.5.845.0011.pdf,1,continuation,0,pending,ocr_words,file_prior,,,front,0.618,180,0,0.954,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0011.pdf,2,continuation,0,pending,ocr_words,knn,,,front,0.376,0,0,0.86,,
+3.5.845.0011.pdf,3,front,0,ok,knn,ocr,,,front,1.0,0,0,0.94,U-1,
+3.5.845.0011.pdf,4,continuation,0,pending,sequence,knn,,,ignore,0.338,0,0,0.953,,between two fronts
+3.5.845.0011.pdf,5,front,0,pending,knn,ocr,,,front,0.685,180,0,0.958,U-1,
+3.5.845.0011.pdf,6,continuation,0,pending,sequence,knn,,,ignore,0.491,0,0,0.91,,between two fronts
+3.5.845.0011.pdf,7,front,0,ok,knn,ocr,,,front,1.0,0,0,0.959,,
+3.5.845.0011.pdf,8,continuation,0,pending,sequence,knn,,,ignore,0.547,0,0,0.93,,between two fronts
+3.5.845.0011.pdf,9,front,0,ok,knn,ocr,,,front,1.0,0,0,0.946,U-1,
+3.5.845.0011.pdf,10,continuation,0,pending,ocr_words,knn,,,front,0.441,0,0,0.944,,
+3.5.845.0011.pdf,11,front,0,ok,knn,ocr,,,front,1.0,0,0,0.94,U-1,
+3.5.845.0011.pdf,12,continuation,0,pending,ocr_words,knn,,,front,0.472,0,0,0.936,,
+3.5.845.0011.pdf,13,front,0,pending,knn,ocr,,,front,0.74,180,0,0.917,U-1,
+3.5.845.0011.pdf,14,continuation,0,pending,sequence,knn,,,ignore,0.491,0,0,0.95,,between two fronts
+3.5.845.0011.pdf,15,front,0,pending,knn,ocr,,,front,0.547,180,0,0.917,U-1,
+3.5.845.0011.pdf,16,continuation,0,pending,ocr_words,knn,,,front,0.342,0,0,0.975,,
+3.5.845.0011.pdf,17,front,0,pending,knn,ocr,,,front,0.685,180,0,0.946,U-1,
+3.5.845.0011.pdf,18,continuation,0,pending,ocr_words,file_prior,,,front,0.582,180,0,0.929,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0011.pdf,19,front,0,pending,knn,ocr,,,front,0.55,180,0,0.932,U-1,
+3.5.845.0011.pdf,20,continuation,0,pending,knn,knn,,,continuation,0.388,0,0,0.907,,
+3.5.845.0011.pdf,21,front,0,pending,knn,ocr,,,front,0.632,180,0,0.94,U-1,
+3.5.845.0011.pdf,22,continuation,0,pending,ocr_words,file_prior,,,front,0.555,180,0,0.925,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0011.pdf,23,front,0,pending,knn,ocr,,,front,0.535,180,0,0.956,U-1,
+3.5.845.0011.pdf,24,continuation,0,pending,knn,file_prior,,,continuation,0.408,180,0,0.969,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0011.pdf,25,front,0,pending,knn,ocr,,,front,0.7,180,0,0.921,U-1,
+3.5.845.0011.pdf,26,continuation,0,pending,sequence,knn,,,ignore,0.607,0,0,0.933,,between two fronts
+3.5.845.0011.pdf,27,front,0,pending,knn,ocr,,,front,0.603,180,0,0.967,U-1,
+3.5.845.0011.pdf,28,continuation,0,pending,knn,knn,,,continuation,0.387,0,0,0.927,,
+3.5.845.0011.pdf,29,front,0,ok,knn,ocr,,,front,1.0,0,0,0.941,U-1,
+3.5.845.0011.pdf,30,continuation,0,pending,sequence,knn,,,ignore,0.558,0,0,0.916,,between two fronts
+3.5.845.0011.pdf,31,front,0,pending,knn,ocr,,,front,0.511,180,0,0.934,U-1,
+3.5.845.0011.pdf,32,continuation,0,pending,ocr_words,knn,,,front,0.366,0,0,0.924,,
+3.5.845.0011.pdf,33,front,0,ok,knn,ocr,,,front,0.867,0,0,0.931,U-1,
+3.5.845.0011.pdf,34,continuation,0,pending,ocr_words,knn,,,front,0.385,0,0,0.988,,
+3.5.845.0011.pdf,35,front,0,ok,knn,ocr,,,front,1.0,0,0,0.948,,
+3.5.845.0011.pdf,36,ignore,0,pending,knn,knn,,,ignore,0.349,0,0,0.932,,
+3.5.845.0012.pdf,1,front,0,pending,knn,ocr,,,front,0.759,180,0,0.905,,
+3.5.845.0012.pdf,2,continuation,0,pending,ocr_words,file_prior,,,front,0.366,180,0,0.906,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0012.pdf,3,front,0,ok,knn,ocr,,,front,0.872,0,0,0.925,U-1,
+3.5.845.0012.pdf,4,continuation,0,pending,ocr_words,knn,,,front,0.365,0,0,0.907,,
+3.5.845.0012.pdf,5,front,0,ok,knn,ocr,,,front,0.874,180,0,0.958,U-1,
+3.5.845.0012.pdf,6,continuation,0,pending,ocr_words,knn,,,front,0.442,0,0,0.937,,
+3.5.845.0012.pdf,7,front,0,pending,knn,ocr,,,front,0.63,180,0,0.9,U-1,
+3.5.845.0012.pdf,8,continuation,0,pending,ocr_words,knn,,,front,0.376,0,0,0.911,,
+3.5.845.0012.pdf,9,front,0,ok,knn,ocr,,,front,0.933,0,0,0.961,U-1,
+3.5.845.0012.pdf,10,continuation,0,pending,ocr_words,knn,,,front,0.372,0,0,0.952,,
+3.5.845.0012.pdf,11,front,0,ok,knn,ocr,,,front,0.865,0,0,0.938,U-1,
+3.5.845.0012.pdf,12,continuation,0,pending,ocr_words,knn,,,front,0.378,0,0,0.913,,
+3.5.845.0012.pdf,13,front,0,pending,knn,ocr,,,front,0.517,180,0,0.938,U-1,
+3.5.845.0012.pdf,14,continuation,0,pending,ocr_words,knn,,,front,0.473,0,0,0.95,,
+3.5.845.0012.pdf,15,front,0,ok,knn,ocr,,,front,0.937,0,0,0.913,U-1,
+3.5.845.0012.pdf,16,continuation,0,pending,ocr_words,knn,,,front,0.382,0,0,0.901,,
+3.5.845.0012.pdf,17,front,0,pending,knn,ocr,,,front,0.505,180,0,0.96,U-1,
+3.5.845.0012.pdf,18,continuation,0,pending,sequence,knn,,,ignore,0.512,0,0,0.937,,between two fronts
+3.5.845.0012.pdf,19,front,0,pending,knn,ocr,,,front,0.559,180,0,0.954,U-1,
+3.5.845.0012.pdf,20,continuation,0,pending,ocr_words,file_prior,,,front,0.46,180,0,0.854,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0012.pdf,21,front,0,pending,knn,ocr,,,front,0.687,180,0,0.929,U-1,
+3.5.845.0012.pdf,22,continuation,0,pending,ocr_words,knn,,,front,0.372,0,0,0.909,,
+3.5.845.0012.pdf,23,front,0,ok,knn,ocr,,,front,1.0,0,0,0.971,U-1,
+3.5.845.0012.pdf,24,continuation,0,pending,sequence,file_prior,,,ignore,0.456,180,0,0.928,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0012.pdf,25,front,0,ok,ocr,ocr,,,continuation,0.498,0,0,0.929,U-1,
+3.5.845.0012.pdf,26,continuation,0,pending,knn,knn,,,continuation,0.389,0,0,0.916,,
+3.5.845.0012.pdf,27,front,0,pending,knn,ocr,,,front,0.511,180,0,0.948,U-1,
+3.5.845.0012.pdf,28,continuation,0,pending,ocr_words,knn,,,front,0.374,0,0,0.911,,
+3.5.845.0012.pdf,29,front,0,ok,knn,ocr,,,front,1.0,0,0,0.935,U-1,
+3.5.845.0012.pdf,30,continuation,0,pending,ocr_words,knn,,,front,0.364,0,0,0.932,,
+3.5.845.0012.pdf,31,front,0,ok,knn,ocr,,,front,0.876,180,0,0.93,U-1,
+3.5.845.0012.pdf,32,continuation,0,pending,ocr_words,knn,,,front,0.365,0,0,0.925,,
+3.5.845.0012.pdf,33,front,0,ok,ocr,ocr,,,continuation,0.486,180,0,0.936,U-1,
+3.5.845.0012.pdf,34,continuation,0,pending,sequence,knn,,,ignore,0.609,0,0,0.959,,between two fronts
+3.5.845.0012.pdf,35,front,0,ok,knn,ocr,,,front,0.871,0,0,0.924,U-1,
+3.5.845.0012.pdf,36,continuation,0,pending,knn,knn,,,continuation,0.391,0,0,0.892,,
+3.5.845.0012.pdf,37,front,0,ok,ocr,ocr,,,continuation,0.49,180,0,0.947,U-1,
+3.5.845.0012.pdf,38,continuation,0,pending,ocr_words,knn,,,front,0.364,0,0,0.934,,
+3.5.845.0012.pdf,39,front,0,pending,knn,ocr,,,front,0.513,180,0,0.943,U-1,
+3.5.845.0012.pdf,40,continuation,0,pending,knn,knn,,,continuation,0.384,0,0,0.964,,
+3.5.845.0012.pdf,41,front,0,pending,knn,ocr,,,front,0.759,180,0,0.927,U-1,
+3.5.845.0012.pdf,42,continuation,0,pending,ocr_words,knn,,,front,0.37,0,0,0.913,,
+3.5.845.0012.pdf,43,front,0,pending,knn,ocr,,,front,0.765,180,0,0.944,U-1,
+3.5.845.0012.pdf,44,continuation,0,pending,ocr_words,knn,,,front,0.378,0,0,0.891,,
+3.5.845.0012.pdf,45,front,0,pending,knn,ocr,,,front,0.791,0,0,0.911,U-1,
+3.5.845.0012.pdf,46,continuation,0,pending,knn,knn,,,continuation,0.405,0,0,0.93,,
+3.5.845.0012.pdf,47,front,0,pending,knn,ocr,,,front,0.697,180,0,0.928,U-1,
+3.5.845.0012.pdf,48,continuation,0,pending,knn,knn,,,continuation,0.376,0,0,0.922,,
+3.5.845.0012.pdf,49,front,0,ok,knn,ocr,,,front,1.0,0,0,0.924,U-1,
+3.5.845.0012.pdf,50,continuation,0,pending,knn,knn,,,continuation,0.389,0,0,0.923,,
+3.5.845.0012.pdf,51,front,0,pending,knn,ocr,,,front,0.637,180,0,0.928,U-1,
+3.5.845.0012.pdf,52,continuation,0,pending,knn,knn,,,continuation,0.467,0,0,0.921,,
+3.5.845.0012.pdf,53,front,0,pending,knn,ocr,,,front,0.763,180,0,0.958,U-1,
+3.5.845.0012.pdf,54,continuation,0,pending,knn,knn,,,continuation,0.387,0,0,0.942,,
+3.5.845.0012.pdf,55,front,0,pending,knn,ocr,,,front,0.729,180,0,0.903,U-1,
+3.5.845.0012.pdf,56,continuation,0,pending,knn,knn,,,continuation,0.373,0,0,0.865,,
+3.5.845.0012.pdf,57,front,0,pending,knn,ocr,,,front,0.591,180,0,0.947,U-1,
+3.5.845.0012.pdf,58,continuation,0,pending,ocr_words,file_prior,,,front,0.434,180,0,0.912,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0012.pdf,59,front,0,pending,knn,ocr,,,front,0.67,180,0,0.948,U-1,
+3.5.845.0012.pdf,60,continuation,0,pending,knn,knn,,,continuation,0.428,0,0,0.901,,
+3.5.845.0012.pdf,61,front,0,pending,knn,ocr,,,front,0.761,180,0,0.926,U-1,
+3.5.845.0012.pdf,62,continuation,0,pending,ocr_words,knn,,,front,0.354,0,0,0.922,,
+3.5.845.0012.pdf,63,front,0,ok,knn,ocr,,,front,0.825,180,0,0.896,U-1,
+3.5.845.0012.pdf,64,continuation,0,pending,knn,knn,,,continuation,0.381,0,0,0.952,,
+3.5.845.0012.pdf,65,front,0,pending,knn,ocr,,,front,0.755,180,0,0.946,U-1,
+3.5.845.0012.pdf,66,continuation,0,pending,knn,knn,,,continuation,0.391,0,0,0.886,,
+3.5.845.0012.pdf,67,front,0,pending,knn,ocr,,,front,0.756,180,0,0.937,U-1,
+3.5.845.0012.pdf,68,continuation,0,pending,sequence,knn,,,ignore,0.678,0,0,0.867,,between two fronts
+3.5.845.0012.pdf,69,front,0,ok,knn,ocr,,,front,1.0,0,0,0.92,U-1,
+3.5.845.0012.pdf,70,continuation,0,pending,knn,knn,,,continuation,0.387,0,0,0.943,,
+3.5.845.0012.pdf,71,front,0,pending,knn,ocr,,,front,0.628,180,0,0.935,U-1,
+3.5.845.0012.pdf,72,front,0,ok,knn,ocr,,,front,1.0,0,0,0.932,U-1,
+3.5.845.0012.pdf,73,continuation,0,pending,knn,knn,,,continuation,0.434,0,0,0.845,,
+3.5.845.0012.pdf,74,front,0,pending,knn,ocr,,,front,0.573,180,0,0.928,U-1,
+3.5.845.0012.pdf,75,continuation,0,pending,ocr_words,file_prior,,,front,0.453,180,0,0.927,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0012.pdf,76,front,0,pending,knn,ocr,,,front,0.539,180,0,0.939,U-1,
+3.5.845.0012.pdf,77,continuation,0,pending,ocr_words,knn,,,front,0.365,0,0,0.922,,
+3.5.845.0012.pdf,78,front,0,pending,knn,ocr,,,front,0.518,180,0,0.922,U-1,
+3.5.845.0012.pdf,79,continuation,0,pending,knn,knn,,,continuation,0.457,0,0,0.939,,
+3.5.845.0012.pdf,80,front,0,pending,knn,ocr,,,front,0.525,180,0,0.903,U-1,
+3.5.845.0012.pdf,81,continuation,0,pending,ocr_words,file_prior,,,front,0.479,180,0,0.971,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0012.pdf,82,front,0,pending,knn,ocr,,,front,0.631,180,0,0.928,U-1,
+3.5.845.0012.pdf,83,continuation,0,pending,knn,knn,,,continuation,0.4,0,0,0.951,,
+3.5.845.0012.pdf,84,front,0,pending,knn,ocr,,,front,0.684,180,0,0.929,U-1,
+3.5.845.0012.pdf,85,continuation,0,pending,ocr_words,knn,,,front,0.369,0,0,0.913,,
+3.5.845.0012.pdf,86,front,0,pending,knn,ocr,,,front,0.522,180,0,0.934,U-1,
+3.5.845.0012.pdf,87,continuation,0,pending,ocr_words,knn,,,front,0.372,0,0,0.901,,
+3.5.845.0012.pdf,88,front,0,pending,knn,ocr,,,front,0.565,180,0,0.924,U-1,
+3.5.845.0012.pdf,89,continuation,0,pending,knn,file_prior,,,continuation,0.406,180,0,0.917,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0012.pdf,90,front,0,pending,knn,ocr,,,front,0.759,180,0,0.931,U-1,
+3.5.845.0012.pdf,91,continuation,0,pending,knn,knn,,,continuation,0.378,0,0,0.897,,
+3.5.845.0012.pdf,92,front,0,pending,knn,ocr,,,front,0.746,180,0,0.926,U-1,
+3.5.845.0012.pdf,93,continuation,0,pending,ocr_words,knn,,,front,0.451,0,0,0.865,,
+3.5.845.0012.pdf,94,front,0,pending,knn,ocr,,,front,0.754,180,0,0.913,U-1,
+3.5.845.0012.pdf,95,continuation,0,pending,knn,knn,,,continuation,0.4,0,0,0.926,,
+3.5.845.0012.pdf,96,front,0,pending,knn,ocr,,,front,0.543,180,0,0.947,U-1,
+3.5.845.0012.pdf,97,continuation,0,pending,knn,file_prior,,,continuation,0.39,180,0,0.927,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0012.pdf,98,front,0,pending,knn,ocr,,,front,0.616,180,0,0.926,U-1,
+3.5.845.0012.pdf,99,continuation,0,pending,ocr_words,knn,,,front,0.46,0,0,0.946,,
+3.5.845.0012.pdf,100,front,0,ok,knn,ocr,,,front,0.939,0,0,0.947,U-1,
+3.5.845.0012.pdf,101,continuation,0,pending,knn,knn,,,continuation,0.386,0,0,0.879,,
+3.5.845.0012.pdf,102,front,0,ok,knn,ocr,,,front,1.0,0,0,0.946,U-1,
+3.5.845.0012.pdf,103,continuation,0,pending,knn,knn,,,continuation,0.388,0,0,0.926,,
+3.5.845.0012.pdf,104,front,0,ok,knn,ocr,,,front,1.0,0,0,0.915,U-1,
+3.5.845.0012.pdf,105,continuation,0,pending,knn,knn,,,continuation,0.398,0,0,0.902,,
+3.5.845.0012.pdf,106,front,0,pending,knn,ocr,,,front,0.621,180,0,0.927,U-1,
+3.5.845.0012.pdf,107,continuation,0,pending,sequence,knn,,,ignore,0.597,0,0,0.93,,between two fronts
+3.5.845.0012.pdf,108,front,0,ok,knn,ocr,,,front,1.0,0,0,0.907,U-1,
+3.5.845.0012.pdf,109,continuation,0,pending,knn,file_prior,,,continuation,0.439,180,0,0.923,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0012.pdf,110,front,0,ok,knn,ocr,,,front,0.87,0,0,0.94,U-1,
+3.5.845.0012.pdf,111,continuation,0,pending,ocr_words,knn,,,front,0.437,0,0,0.929,,
+3.5.845.0012.pdf,112,front,0,pending,knn,ocr,,,front,0.744,180,0,0.919,U-1,
+3.5.845.0012.pdf,113,continuation,0,pending,sequence,knn,,,ignore,0.609,0,0,0.928,,between two fronts
+3.5.845.0012.pdf,114,front,0,ok,knn,ocr,,,front,0.874,0,0,0.951,,
+3.5.845.0012.pdf,115,continuation,0,pending,ocr_words,file_prior,,,front,0.536,180,0,0.853,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0012.pdf,116,front,0,pending,knn,ocr,,,front,0.754,180,0,0.949,U-1,
+3.5.845.0012.pdf,117,continuation,0,pending,ocr_words,knn,,,front,0.449,0,0,0.936,,
+3.5.845.0012.pdf,118,front,0,pending,knn,ocr,,,front,0.592,180,0,0.894,U-1,
+3.5.845.0012.pdf,119,continuation,0,pending,knn,knn,,,continuation,0.394,0,0,0.883,,
+3.5.845.0012.pdf,120,front,0,pending,knn,ocr,,,front,0.759,180,0,0.903,U-1,
+3.5.845.0012.pdf,121,continuation,0,pending,ocr_words,knn,,,front,0.377,0,0,0.901,,
+3.5.845.0012.pdf,122,front,0,ok,knn,ocr,,,front,0.814,180,0,0.938,U-1,
+3.5.845.0012.pdf,123,continuation,0,pending,sequence,knn,,,ignore,0.533,0,0,0.901,,between two fronts
+3.5.845.0012.pdf,124,front,0,ok,knn,ocr,,,front,1.0,0,0,0.915,U-1,
+3.5.845.0012.pdf,125,continuation,0,pending,ocr_words,knn,,,front,0.377,0,0,0.861,,
+3.5.845.0012.pdf,126,front,0,ok,knn,ocr,,,front,0.936,180,0,0.94,U-1,
+3.5.845.0012.pdf,127,continuation,0,pending,ocr_words,file_prior,,,front,0.445,180,0,0.81,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0012.pdf,128,front,0,pending,knn,ocr,,,front,0.681,180,0,0.89,U-1,
+3.5.845.0012.pdf,129,continuation,0,pending,ocr_words,knn,,,front,0.348,0,0,0.91,,
+3.5.845.0012.pdf,130,front,0,pending,knn,ocr,,,front,0.528,180,0,0.927,U-1,
+3.5.845.0012.pdf,131,continuation,0,pending,knn,file_prior,,,continuation,0.399,180,0,0.905,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0012.pdf,132,front,0,ok,knn,ocr,,,front,1.0,0,0,0.94,U-1,
+3.5.845.0012.pdf,133,continuation,0,pending,knn,file_prior,,,continuation,0.402,180,0,0.947,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0012.pdf,134,front,0,ok,knn,ocr,,,front,1.0,0,0,0.934,U-1,
+3.5.845.0012.pdf,135,continuation,0,pending,ocr_words,file_prior,,,front,0.468,180,0,0.954,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0012.pdf,136,front,0,ok,knn,ocr,,,front,0.872,180,0,0.924,U-1,
+3.5.845.0012.pdf,137,continuation,0,pending,ocr_words,file_prior,,,front,0.463,0,180,1.0,,"kNN says 0 deg, OCR says 180 deg"
+3.5.845.0012.pdf,138,front,0,pending,knn,ocr,,,front,0.69,180,0,0.906,U-1,
+3.5.845.0012.pdf,139,continuation,0,pending,ocr_words,knn,,,front,0.399,0,0,0.907,,
+3.5.845.0012.pdf,140,front,0,pending,knn,ocr,,,front,0.659,180,0,0.934,U-1,
+3.5.845.0012.pdf,141,continuation,0,pending,ocr_words,file_prior,,,front,0.438,180,0,0.935,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0012.pdf,142,front,0,pending,knn,ocr,,,front,0.666,180,0,0.965,U-1,
+3.5.845.0012.pdf,143,continuation,0,pending,ocr_words,knn,,,front,0.433,0,0,0.985,,
+3.5.845.0012.pdf,144,front,0,ok,knn,ocr,,,front,1.0,0,0,0.941,U-1,
+3.5.845.0012.pdf,145,continuation,0,pending,knn,knn,,,continuation,0.39,0,0,0.962,,
+3.5.845.0012.pdf,146,front,0,ok,knn,ocr,,,front,1.0,0,0,0.929,U-1,
+3.5.845.0012.pdf,147,continuation,0,pending,knn,file_prior,,,continuation,0.412,180,0,0.853,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0012.pdf,148,front,0,pending,knn,ocr,,,front,0.693,180,0,0.909,U-1,
+3.5.845.0012.pdf,149,continuation,0,pending,knn,knn,,,continuation,0.394,0,0,0.745,,
+3.5.845.0013.pdf,1,front,0,ok,knn,ocr,,,front,1.0,0,0,0.921,U-1,
+3.5.845.0013.pdf,2,continuation,0,pending,ocr_words,file_prior,,,front,0.383,180,0,0.92,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0013.pdf,3,front,0,pending,knn,ocr,,,front,0.666,180,0,0.942,U-1,
+3.5.845.0013.pdf,4,continuation,0,pending,ocr_words,file_prior,,,front,0.637,180,0,0.892,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0013.pdf,5,front,0,ok,knn,ocr,,,front,0.803,180,0,0.952,U-1,
+3.5.845.0013.pdf,6,continuation,0,pending,ocr_words,knn,,,front,0.368,0,0,0.961,,
+3.5.845.0013.pdf,7,front,0,ok,knn,ocr,,,front,0.87,180,0,0.942,,
+3.5.845.0013.pdf,8,continuation,0,pending,ocr_words,knn,,,front,0.454,0,0,0.915,,
+3.5.845.0013.pdf,9,front,0,ok,knn,ocr,,,front,1.0,0,0,0.923,U-1,
+3.5.845.0013.pdf,10,continuation,0,pending,ocr_words,knn,,,front,0.355,0,0,0.921,,
+3.5.845.0013.pdf,11,front,0,ok,knn,ocr,,,front,1.0,0,0,0.96,U-1,
+3.5.845.0013.pdf,12,continuation,0,pending,ocr_words,file_prior,,,front,0.571,180,0,0.965,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0013.pdf,13,front,0,ok,knn,ocr,,,front,1.0,0,0,0.942,U-1,
+3.5.845.0013.pdf,14,continuation,0,pending,ocr_words,file_prior,,,front,0.371,0,180,0.932,,"kNN says 0 deg, OCR says 180 deg"
+3.5.845.0013.pdf,15,front,180,ok,knn,ocr,,,front,1.0,180,180,0.912,U-1,
+3.5.845.0013.pdf,16,continuation,0,pending,knn,file_prior,,,continuation,0.392,0,180,0.929,,"kNN says 0 deg, OCR says 180 deg"
+3.5.845.0013.pdf,17,front,180,ok,knn,ocr,,,front,1.0,180,180,0.908,U-1,
+3.5.845.0013.pdf,18,continuation,180,pending,knn,knn,,,continuation,0.447,180,180,0.979,,
+3.5.845.0013.pdf,19,front,180,ok,knn,ocr,,,front,1.0,180,180,0.927,U-1,
+3.5.845.0013.pdf,20,continuation,0,pending,ocr_words,file_prior,,,front,0.379,0,180,0.921,,"kNN says 0 deg, OCR says 180 deg"
+3.5.845.0013.pdf,21,front,180,ok,ocr,ocr,,,continuation,0.643,0,180,0.935,U-1,
+3.5.845.0013.pdf,22,continuation,180,pending,knn,knn,,,continuation,0.389,180,180,0.964,,
+3.5.845.0013.pdf,23,front,180,ok,knn,ocr,,,front,1.0,180,180,0.926,U-1,
+3.5.845.0013.pdf,24,continuation,0,pending,ocr_words,file_prior,,,front,0.64,180,0,0.914,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0013.pdf,25,front,0,ok,knn,ocr,,,front,1.0,0,0,0.931,,
+3.5.845.0013.pdf,26,continuation,0,pending,ocr_words,file_prior,,,front,0.421,180,0,0.953,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0013.pdf,27,front,0,ok,knn,ocr,,,front,1.0,0,0,0.929,U-1,
+3.5.845.0013.pdf,28,continuation,0,pending,knn,file_prior,,,continuation,0.383,180,0,0.903,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0013.pdf,29,front,0,ok,knn,ocr,,,front,1.0,0,0,0.938,U-1,
+3.5.845.0013.pdf,30,continuation,0,pending,knn,knn,,,continuation,0.404,0,0,0.884,,
+3.5.845.0013.pdf,31,front,0,ok,knn,ocr,,,front,1.0,0,0,0.938,U-1,
+3.5.845.0013.pdf,32,continuation,0,pending,ocr_words,knn,,,front,0.362,0,0,0.871,,
+3.5.845.0013.pdf,33,front,0,ok,knn,ocr,,,front,1.0,0,0,0.935,U-1,
+3.5.845.0013.pdf,34,continuation,0,pending,ocr_words,knn,,,front,0.375,0,0,0.934,,
+3.5.845.0013.pdf,35,front,0,ok,knn,ocr,,,front,1.0,0,0,0.951,U-1,
+3.5.845.0013.pdf,36,continuation,0,pending,ocr_words,knn,,,front,0.384,0,0,0.879,,
+3.5.845.0013.pdf,37,front,0,ok,knn,ocr,,,front,1.0,0,0,0.919,U-1,
+3.5.845.0013.pdf,38,continuation,0,pending,knn,knn,,,continuation,0.477,0,0,0.896,,
+3.5.845.0013.pdf,39,front,0,pending,knn,ocr,,,front,0.682,180,0,0.946,U-1,
+3.5.845.0013.pdf,40,continuation,0,pending,ocr_words,file_prior,,,front,0.497,180,0,0.925,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0013.pdf,41,front,0,ok,knn,ocr,,,front,0.87,180,0,0.934,U-1,
+3.5.845.0013.pdf,42,continuation,0,pending,ocr_words,knn,,,front,0.359,0,0,0.912,,
+3.5.845.0013.pdf,43,front,0,pending,knn,ocr,,,front,0.503,180,0,0.902,U-1,
+3.5.845.0013.pdf,44,continuation,0,pending,knn,knn,,,continuation,0.395,0,0,0.925,,
+3.5.845.0013.pdf,45,front,0,pending,knn,ocr,,,front,0.484,180,0,0.903,U-1,
+3.5.845.0013.pdf,46,continuation,0,pending,ocr_words,file_prior,,,front,0.445,180,0,0.916,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0013.pdf,47,front,0,ok,ocr,ocr,,,continuation,0.544,180,0,0.884,U-1,
+3.5.845.0013.pdf,48,continuation,0,pending,ocr_words,file_prior,,,front,0.471,180,0,0.916,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0013.pdf,49,front,0,pending,knn,ocr,,,front,0.515,180,0,0.931,U-1,
+3.5.845.0013.pdf,50,continuation,0,pending,knn,file_prior,,,continuation,0.419,180,0,0.898,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0013.pdf,51,front,0,pending,knn,ocr,,,front,0.668,180,0,0.939,U-1,
+3.5.845.0013.pdf,52,continuation,0,pending,knn,knn,,,continuation,0.389,0,0,0.853,,
+3.5.845.0013.pdf,53,front,0,ok,knn,ocr,,,front,1.0,0,0,0.946,U-1,
+3.5.845.0013.pdf,54,continuation,0,pending,sequence,knn,,,ignore,0.551,0,0,0.928,,between two fronts
+3.5.845.0013.pdf,55,front,0,ok,knn,ocr,,,front,1.0,0,0,0.954,U-1,
+3.5.845.0013.pdf,56,continuation,0,pending,knn,knn,,,continuation,0.391,0,0,0.906,,
+3.5.845.0013.pdf,57,front,0,ok,knn,ocr,,,front,1.0,0,0,0.95,U-1,
+3.5.845.0013.pdf,58,continuation,0,pending,ocr_words,knn,,,front,0.358,0,0,0.908,,
+3.5.845.0013.pdf,59,front,0,ok,knn,ocr,,,front,1.0,0,0,0.946,U-1,
+3.5.845.0013.pdf,60,continuation,0,pending,knn,file_prior,,,continuation,0.464,180,0,0.908,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0013.pdf,61,front,0,ok,knn,ocr,,,front,1.0,0,0,0.943,U-1,
+3.5.845.0013.pdf,62,continuation,0,pending,sequence,knn,,,ignore,0.509,0,0,0.917,,between two fronts
+3.5.845.0013.pdf,63,front,0,ok,knn,ocr,,,front,1.0,0,0,0.938,U-1,
+3.5.845.0013.pdf,64,continuation,0,pending,knn,file_prior,,,continuation,0.426,180,0,0.928,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0013.pdf,65,front,0,pending,knn,ocr,,,front,0.724,180,0,0.956,U-1,
+3.5.845.0013.pdf,66,continuation,0,pending,ocr_words,knn,,,front,0.351,0,0,0.884,,
+3.5.845.0013.pdf,67,front,0,pending,knn,ocr,,,front,0.633,180,0,0.906,U-1,
+3.5.845.0013.pdf,68,continuation,0,pending,ocr_words,knn,,,front,0.353,0,0,0.897,,
+3.5.845.0013.pdf,69,front,0,ok,knn,ocr,,,front,1.0,0,0,0.929,U-1,
+3.5.845.0013.pdf,70,continuation,0,pending,sequence,knn,,,ignore,0.425,0,0,0.897,,between two fronts
+3.5.845.0013.pdf,71,front,0,ok,knn,ocr,,,front,0.879,180,0,0.925,U-1,
+3.5.845.0013.pdf,72,continuation,0,pending,knn,knn,,,continuation,0.393,0,0,0.929,,
+3.5.845.0013.pdf,73,front,0,pending,knn,ocr,,,front,0.763,180,0,0.922,U-1,
+3.5.845.0013.pdf,74,continuation,0,pending,ocr_words,knn,,,front,0.379,0,0,0.932,,
+3.5.845.0013.pdf,75,front,0,ok,knn,ocr,,,front,1.0,0,0,0.938,U-1,
+3.5.845.0013.pdf,76,continuation,0,pending,ocr_words,knn,,,front,0.374,0,0,0.945,,
+3.5.845.0013.pdf,77,front,0,ok,knn,ocr,,,front,1.0,0,0,0.901,U-1,
+3.5.845.0013.pdf,78,continuation,0,pending,knn,knn,,,continuation,0.394,0,0,0.97,,
+3.5.845.0013.pdf,79,front,0,ok,knn,ocr,,,front,1.0,0,0,0.955,U-1,
+3.5.845.0013.pdf,80,continuation,0,pending,ocr_words,knn,,,front,0.376,0,0,0.887,,
+3.5.845.0013.pdf,81,front,0,pending,knn,ocr,,,front,0.741,180,0,0.942,U-1,
+3.5.845.0013.pdf,82,continuation,0,pending,ocr_words,knn,,,front,0.439,0,0,0.948,,
+3.5.845.0013.pdf,83,front,0,ok,knn,ocr,,,front,1.0,0,0,0.941,,
+3.5.845.0013.pdf,84,continuation,0,pending,knn,knn,,,continuation,0.388,0,0,0.886,,
+3.5.845.0013.pdf,85,front,0,ok,knn,ocr,,,front,1.0,0,0,0.973,U-1,
+3.5.845.0013.pdf,86,continuation,0,pending,knn,knn,,,continuation,0.385,0,0,0.947,,
+3.5.845.0013.pdf,87,front,0,ok,knn,ocr,,,front,1.0,0,0,0.946,U-1,
+3.5.845.0013.pdf,88,continuation,0,pending,knn,knn,,,continuation,0.389,0,0,0.957,,
+3.5.845.0013.pdf,89,front,0,ok,knn,ocr,,,front,1.0,0,0,0.929,U-1,
+3.5.845.0013.pdf,90,continuation,0,pending,knn,knn,,,continuation,0.465,0,0,0.952,,
+3.5.845.0013.pdf,91,front,0,ok,knn,ocr,,,front,1.0,0,0,0.929,U-1,
+3.5.845.0013.pdf,92,continuation,0,pending,ocr_words,knn,,,front,0.441,0,0,0.916,,
+3.5.845.0013.pdf,93,front,0,ok,knn,ocr,,,front,1.0,0,0,0.937,U-1,
+3.5.845.0013.pdf,94,continuation,0,pending,knn,knn,,,continuation,0.395,0,0,0.951,,
+3.5.845.0013.pdf,95,front,0,ok,knn,ocr,,,front,1.0,0,0,0.937,U-1,
+3.5.845.0013.pdf,96,continuation,0,pending,knn,knn,,,continuation,0.441,0,0,0.936,,
+3.5.845.0013.pdf,97,front,0,ok,knn,ocr,,,front,1.0,0,0,0.904,U-1,
+3.5.845.0013.pdf,98,continuation,0,pending,knn,knn,,,continuation,0.455,0,0,0.903,,
+3.5.845.0013.pdf,99,front,0,ok,knn,ocr,,,front,1.0,0,0,0.941,U-1,
+3.5.845.0013.pdf,100,continuation,0,pending,knn,knn,,,continuation,0.392,0,0,0.907,,
+3.5.845.0013.pdf,101,front,0,ok,knn,ocr,,,front,1.0,0,0,0.945,U-1,
+3.5.845.0013.pdf,102,continuation,0,pending,knn,file_prior,,,continuation,0.456,180,0,0.923,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0013.pdf,103,front,0,ok,knn,ocr,,,front,1.0,0,0,0.929,U-1,
+3.5.845.0013.pdf,104,continuation,0,pending,ocr_words,file_prior,,,front,0.451,180,0,0.927,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0013.pdf,105,front,0,pending,knn,ocr,,,front,0.686,180,0,0.951,U-1,
+3.5.845.0013.pdf,106,continuation,0,pending,sequence,knn,,,ignore,0.511,0,0,0.94,,between two fronts
+3.5.845.0013.pdf,107,front,0,ok,knn,ocr,,,front,1.0,0,0,0.961,U-1,
+3.5.845.0013.pdf,108,continuation,0,pending,ocr_words,file_prior,,,front,0.388,180,0,0.852,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0013.pdf,109,front,0,ok,knn,ocr,,,front,1.0,0,0,0.926,U-1,
+3.5.845.0013.pdf,110,continuation,0,pending,ocr_words,knn,,,front,0.455,0,0,0.912,,
+3.5.845.0013.pdf,111,front,0,ok,knn,ocr,,,front,1.0,0,0,0.91,U-1,
+3.5.845.0013.pdf,112,continuation,0,pending,ocr_words,knn,,,front,0.436,0,0,0.969,,
+3.5.845.0013.pdf,113,front,0,ok,knn,ocr,,,front,1.0,0,0,0.937,U-1,
+3.5.845.0013.pdf,114,continuation,0,pending,knn,knn,,,continuation,0.391,0,0,0.913,,
+3.5.845.0013.pdf,115,front,0,ok,knn,ocr,,,front,1.0,0,0,0.969,U-1,
+3.5.845.0013.pdf,116,continuation,0,pending,ocr_words,knn,,,front,0.382,0,0,0.905,,
+3.5.845.0013.pdf,117,front,0,ok,knn,ocr,,,front,1.0,0,0,0.935,U-1,
+3.5.845.0013.pdf,118,continuation,0,pending,knn,knn,,,continuation,0.566,0,0,0.816,,
+3.5.845.0013.pdf,119,front,0,pending,knn,ocr,,,front,0.726,180,0,0.941,U-1,
+3.5.845.0013.pdf,120,continuation,0,pending,ocr_words,file_prior,,,front,0.439,180,0,0.951,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0013.pdf,121,front,0,pending,knn,ocr,,,front,0.617,180,0,0.969,,
+3.5.845.0013.pdf,122,continuation,0,pending,ocr_words,knn,,,front,0.374,0,0,0.924,,
+3.5.845.0013.pdf,123,front,0,pending,knn,ocr,,,front,0.727,180,0,0.927,U-1,
+3.5.845.0013.pdf,124,continuation,0,pending,ocr_words,file_prior,,,front,0.456,180,0,0.887,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0013.pdf,125,front,0,pending,knn,ocr,,,front,0.592,180,0,0.926,U-1,
+3.5.845.0013.pdf,126,continuation,0,pending,ocr_words,knn,,,front,0.359,0,0,0.921,,
+3.5.845.0013.pdf,127,front,0,ok,knn,ocr,,,front,0.88,180,0,0.932,U-1,
+3.5.845.0013.pdf,128,continuation,0,pending,knn,knn,,,continuation,0.384,0,0,0.981,,
+3.5.845.0013.pdf,129,front,0,ok,knn,ocr,,,front,1.0,0,0,0.939,U-1,
+3.5.845.0013.pdf,130,continuation,0,pending,knn,knn,,,continuation,0.392,0,0,0.957,,
+3.5.845.0013.pdf,131,front,0,ok,knn,ocr,,,front,1.0,0,0,0.9,U-1,
+3.5.845.0013.pdf,132,continuation,0,pending,knn,knn,,,continuation,0.448,0,0,0.941,,
+3.5.845.0013.pdf,133,front,0,ok,knn,ocr,,,front,1.0,0,0,0.944,U-1,
+3.5.845.0013.pdf,134,continuation,0,pending,ocr_words,file_prior,,,front,0.357,180,0,0.908,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0013.pdf,135,front,0,ok,knn,ocr,,,front,1.0,0,0,0.938,U-1,
+3.5.845.0013.pdf,136,continuation,0,pending,knn,knn,,,continuation,0.396,0,0,0.965,,
+3.5.845.0013.pdf,137,front,0,ok,knn,ocr,,,front,1.0,0,0,0.926,U-1,
+3.5.845.0013.pdf,138,continuation,0,pending,knn,knn,,,continuation,0.381,0,0,0.945,,
+3.5.845.0013.pdf,139,front,0,ok,knn,ocr,,,front,1.0,0,0,0.932,U-1,
+3.5.845.0013.pdf,140,continuation,0,pending,ocr_words,knn,,,front,0.456,0,0,0.953,,
+3.5.845.0013.pdf,141,front,0,pending,knn,ocr,,,front,0.665,180,0,0.926,U-1,
+3.5.845.0013.pdf,142,continuation,0,pending,ocr_words,file_prior,,,front,0.379,180,0,0.889,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0013.pdf,143,front,0,ok,knn,ocr,,,front,1.0,0,0,0.935,U-1,
+3.5.845.0013.pdf,144,continuation,0,pending,knn,knn,,,continuation,0.381,0,0,0.946,,
+3.5.845.0013.pdf,145,front,0,ok,knn,ocr,,,front,1.0,0,0,0.957,U-1,
+3.5.845.0013.pdf,146,continuation,0,pending,knn,knn,,,continuation,0.379,0,0,0.928,,
+3.5.845.0013.pdf,147,front,0,ok,knn,ocr,,,front,1.0,0,0,0.927,U-1,
+3.5.845.0013.pdf,148,continuation,0,pending,ocr_words,file_prior,,,front,0.373,180,0,0.908,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0013.pdf,149,front,0,ok,knn,ocr,,,front,1.0,0,0,0.927,U-1,
+3.5.845.0013.pdf,150,continuation,0,pending,ocr_words,file_prior,,,front,0.367,180,0,0.92,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0014.pdf,1,front,0,ok,knn,ocr,,,front,1.0,0,0,0.935,U-1,
+3.5.845.0014.pdf,2,continuation,0,pending,sequence,file_prior,,,ignore,0.38,180,0,0.909,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0014.pdf,3,front,0,ok,knn,ocr,,,front,1.0,0,0,0.932,U-1,
+3.5.845.0014.pdf,4,continuation,0,pending,ocr_words,file_prior,,,front,0.413,180,0,0.936,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0014.pdf,5,front,0,ok,knn,ocr,,,front,1.0,0,0,0.955,U-1,
+3.5.845.0014.pdf,6,continuation,0,pending,ocr_words,knn,,,front,0.355,0,0,0.898,,
+3.5.845.0014.pdf,7,front,0,pending,knn,ocr,,,front,0.604,180,0,0.918,U-1,
+3.5.845.0014.pdf,8,continuation,0,pending,ocr_words,knn,,,front,0.351,0,0,0.896,,
+3.5.845.0014.pdf,9,front,0,pending,knn,ocr,,,front,0.68,180,0,0.917,U-1,
+3.5.845.0014.pdf,10,continuation,0,pending,knn,knn,,,continuation,0.381,0,0,0.915,,
+3.5.845.0014.pdf,11,front,0,pending,knn,ocr,,,front,0.747,180,0,0.942,U-1,
+3.5.845.0014.pdf,12,continuation,0,pending,ocr_words,knn,,,front,0.362,0,0,0.924,,
+3.5.845.0014.pdf,13,front,0,pending,knn,ocr,,,front,0.626,180,0,0.938,U-1,
+3.5.845.0014.pdf,14,continuation,0,pending,knn,knn,,,continuation,0.378,0,0,0.908,,
+3.5.845.0014.pdf,15,front,0,ok,knn,ocr,,,front,0.815,180,0,0.898,U-1,
+3.5.845.0014.pdf,16,continuation,0,pending,knn,knn,,,continuation,0.384,0,0,0.954,,
+3.5.845.0014.pdf,17,front,0,pending,knn,ocr,,,front,0.755,180,0,0.922,U-1,
+3.5.845.0014.pdf,18,continuation,0,pending,knn,knn,,,continuation,0.392,0,0,0.974,,
+3.5.845.0014.pdf,19,front,0,pending,knn,ocr,,,front,0.612,180,0,0.928,U-1,
+3.5.845.0014.pdf,20,continuation,0,pending,ocr_words,knn,,,front,0.367,0,0,0.939,,
+3.5.845.0014.pdf,21,front,0,ok,knn,ocr,,,front,0.81,180,0,0.913,U-1,
+3.5.845.0014.pdf,22,continuation,0,pending,knn,knn,,,continuation,0.396,0,0,0.93,,
+3.5.845.0014.pdf,23,front,0,pending,knn,ocr,,,front,0.753,180,0,0.94,U-1,
+3.5.845.0014.pdf,24,continuation,0,pending,knn,knn,,,continuation,0.423,0,0,0.986,,
+3.5.845.0014.pdf,25,front,0,pending,knn,ocr,,,front,0.606,180,0,0.961,U-1,
+3.5.845.0014.pdf,26,continuation,0,pending,ocr_words,knn,,,front,0.384,0,0,0.918,,
+3.5.845.0014.pdf,27,front,0,ok,knn,ocr,,,front,1.0,0,0,0.928,U-1,
+3.5.845.0014.pdf,28,continuation,0,pending,ocr_words,file_prior,,,front,0.461,180,0,0.962,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0014.pdf,29,front,0,ok,knn,ocr,,,front,1.0,0,0,0.932,U-1,
+3.5.845.0014.pdf,30,continuation,0,pending,ocr_words,file_prior,,,front,0.444,180,0,0.952,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0014.pdf,31,front,0,ok,knn,ocr,,,front,1.0,0,0,0.933,U-1,
+3.5.845.0014.pdf,32,continuation,0,pending,knn,knn,,,continuation,0.453,0,0,0.9,,
+3.5.845.0014.pdf,33,front,0,ok,knn,ocr,,,front,1.0,0,0,0.908,U-1,
+3.5.845.0014.pdf,34,continuation,0,pending,ocr_words,file_prior,,,front,0.373,180,0,0.917,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0014.pdf,35,front,0,ok,knn,ocr,,,front,1.0,0,0,0.95,U-1,
+3.5.845.0014.pdf,36,continuation,0,pending,ocr_words,file_prior,,,front,0.367,180,0,0.913,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0014.pdf,37,front,0,ok,knn,ocr,,,front,1.0,0,0,0.931,U-1,
+3.5.845.0014.pdf,38,continuation,0,pending,knn,knn,,,continuation,0.464,0,0,0.967,,
+3.5.845.0014.pdf,39,front,0,ok,knn,ocr,,,front,1.0,0,0,0.933,U-1,
+3.5.845.0014.pdf,40,continuation,0,pending,knn,knn,,,continuation,0.631,0,0,0.919,,
+3.5.845.0014.pdf,41,front,0,ok,knn,ocr,,,front,1.0,0,0,0.947,U-1,
+3.5.845.0014.pdf,42,continuation,0,pending,knn,knn,,,continuation,0.489,0,0,0.929,,
+3.5.845.0014.pdf,43,front,0,ok,knn,ocr,,,front,1.0,0,0,0.918,U-1,
+3.5.845.0014.pdf,44,continuation,0,pending,ocr_words,file_prior,,,front,0.497,180,0,0.96,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0014.pdf,45,front,0,pending,knn,ocr,,,front,0.729,180,0,0.947,U-1,
+3.5.845.0014.pdf,46,continuation,0,pending,ocr_words,knn,,,front,0.437,0,0,0.912,,
+3.5.845.0014.pdf,47,front,0,pending,knn,ocr,,,front,0.672,180,0,0.915,U-1,
+3.5.845.0014.pdf,48,continuation,0,pending,ocr_words,knn,,,front,0.362,0,0,0.927,,
+3.5.845.0014.pdf,49,front,0,pending,knn,ocr,,,front,0.735,180,0,0.913,U-1,
+3.5.845.0014.pdf,50,continuation,0,pending,ocr_words,knn,,,front,0.366,0,0,0.913,,
+3.5.845.0014.pdf,51,front,0,ok,knn,ocr,,,front,0.819,180,0,0.919,U-1,
+3.5.845.0014.pdf,52,continuation,0,pending,ocr_words,knn,,,front,0.378,0,0,0.949,,
+3.5.845.0014.pdf,53,front,0,pending,knn,ocr,,,front,0.745,180,0,0.961,U-1,
+3.5.845.0014.pdf,54,continuation,0,pending,ocr_words,knn,,,front,0.435,0,0,0.918,,
+3.5.845.0014.pdf,55,front,0,pending,knn,ocr,,,front,0.692,180,0,0.943,U-1,
+3.5.845.0014.pdf,56,continuation,0,pending,ocr_words,knn,,,front,0.435,0,0,0.909,,
+3.5.845.0014.pdf,57,front,0,pending,knn,ocr,,,front,0.757,180,0,0.911,U-1,
+3.5.845.0014.pdf,58,continuation,0,pending,ocr_words,file_prior,,,front,0.465,180,0,0.945,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0014.pdf,59,front,0,pending,knn,ocr,,,front,0.626,180,0,0.9,U-1,
+3.5.845.0014.pdf,60,continuation,0,pending,knn,knn,,,continuation,0.439,0,0,0.961,,
+3.5.845.0014.pdf,61,front,0,ok,knn,ocr,,,front,0.869,180,0,0.935,U-1,
+3.5.845.0014.pdf,62,continuation,0,pending,ocr_words,knn,,,front,0.363,0,0,0.928,,
+3.5.845.0014.pdf,63,front,0,pending,knn,ocr,,,front,0.759,180,0,0.878,U-1,
+3.5.845.0014.pdf,64,continuation,0,pending,ocr_words,knn,,,front,0.38,0,0,0.962,,
+3.5.845.0014.pdf,65,front,0,pending,knn,ocr,,,front,0.755,180,0,0.916,U-1,
+3.5.845.0014.pdf,66,continuation,0,pending,ocr_words,knn,,,front,0.361,0,0,0.938,,
+3.5.845.0014.pdf,67,front,0,pending,knn,ocr,,,front,0.73,180,0,0.892,U-1,
+3.5.845.0014.pdf,68,continuation,0,pending,ocr_words,knn,,,front,0.375,0,0,0.957,,
+3.5.845.0014.pdf,69,front,0,pending,knn,ocr,,,front,0.797,180,0,0.928,U-1,
+3.5.845.0014.pdf,70,continuation,0,pending,sequence,knn,,,ignore,0.459,0,0,0.861,,between two fronts
+3.5.845.0014.pdf,71,front,0,pending,knn,ocr,,,front,0.8,180,0,0.942,U-1,
+3.5.845.0014.pdf,72,continuation,0,pending,ocr_words,knn,,,front,0.526,0,0,0.942,,
+3.5.845.0014.pdf,73,front,0,pending,knn,ocr,,,front,0.753,180,0,0.936,U-1,
+3.5.845.0014.pdf,74,continuation,0,pending,knn,knn,,,continuation,0.38,0,0,0.916,,
+3.5.845.0014.pdf,75,front,0,pending,knn,ocr,,,front,0.657,180,0,0.919,U-1,
+3.5.845.0014.pdf,76,continuation,0,pending,ocr_words,knn,,,front,0.369,0,0,0.882,,
+3.5.845.0014.pdf,77,front,0,pending,knn,ocr,,,front,0.684,180,0,0.926,U-1,
+3.5.845.0014.pdf,78,continuation,0,pending,ocr_words,file_prior,,,front,0.43,180,0,0.952,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0014.pdf,79,front,0,pending,knn,ocr,,,front,0.612,180,0,0.91,U-1,
+3.5.845.0014.pdf,80,continuation,0,pending,ocr_words,knn,,,front,0.365,0,0,0.925,,
+3.5.845.0014.pdf,81,front,0,pending,knn,ocr,,,front,0.663,180,0,0.929,U-1,
+3.5.845.0014.pdf,82,continuation,0,pending,ocr_words,knn,,,front,0.367,0,0,0.95,,
+3.5.845.0014.pdf,83,front,0,pending,knn,ocr,,,front,0.681,180,0,0.93,U-1,
+3.5.845.0014.pdf,84,continuation,0,pending,sequence,knn,,,ignore,0.512,0,0,0.913,,between two fronts
+3.5.845.0014.pdf,85,front,0,pending,knn,ocr,,,front,0.707,180,0,0.948,U-1,
+3.5.845.0014.pdf,86,continuation,0,pending,knn,knn,,,continuation,0.383,0,0,0.912,,
+3.5.845.0014.pdf,87,front,0,pending,knn,ocr,,,front,0.61,180,0,0.933,U-1,
+3.5.845.0014.pdf,88,continuation,180,pending,sequence,knn,,,ignore,0.415,180,180,1.0,,between two fronts
+3.5.845.0014.pdf,89,front,0,pending,knn,ocr,,,front,0.767,180,0,0.897,U-1,
+3.5.845.0014.pdf,90,continuation,0,pending,sequence,file_prior,,,ignore,0.526,180,0,0.9,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0014.pdf,91,front,0,ok,knn,ocr,,,front,1.0,0,0,0.94,U-1,
+3.5.845.0014.pdf,92,continuation,0,pending,ocr_words,file_prior,,,front,0.372,180,0,0.897,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0014.pdf,93,front,0,ok,knn,ocr,,,front,1.0,0,0,0.931,U-1,
+3.5.845.0014.pdf,94,continuation,0,pending,knn,file_prior,,,continuation,0.377,180,0,0.93,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0014.pdf,95,front,0,pending,knn,ocr,,,front,0.753,180,0,0.931,U-1,
+3.5.845.0014.pdf,96,continuation,0,pending,ocr_words,knn,,,front,0.361,0,0,0.916,,
+3.5.845.0014.pdf,97,front,0,pending,knn,ocr,,,front,0.686,180,0,0.927,U-1,
+3.5.845.0014.pdf,98,continuation,0,pending,ocr_words,knn,,,front,0.448,0,0,0.946,,
+3.5.845.0014.pdf,99,front,0,pending,knn,ocr,,,front,0.691,180,0,0.953,U-1,
+3.5.845.0014.pdf,100,continuation,0,pending,knn,knn,,,continuation,0.38,0,0,0.767,,
+3.5.845.0014.pdf,101,front,0,pending,knn,ocr,,,front,0.74,180,0,0.954,U-1,
+3.5.845.0014.pdf,102,continuation,0,pending,sequence,file_prior,,,ignore,0.467,180,0,0.872,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0014.pdf,103,front,0,ok,knn,ocr,,,front,0.801,180,0,0.939,U-1,
+3.5.845.0014.pdf,104,continuation,0,pending,ocr_words,file_prior,,,front,0.42,180,0,0.898,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0014.pdf,105,front,0,ok,knn,ocr,,,front,0.806,180,0,0.938,U-1,
+3.5.845.0014.pdf,106,continuation,0,pending,ocr_words,file_prior,,,front,0.367,180,0,0.895,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0014.pdf,107,front,0,ok,knn,ocr,,,front,0.883,180,0,0.891,U-1,
+3.5.845.0014.pdf,108,continuation,0,pending,sequence,knn,,,ignore,0.56,0,0,0.917,,between two fronts
+3.5.845.0014.pdf,109,front,0,ok,knn,ocr,,,front,0.879,180,0,0.932,U-1,
+3.5.845.0014.pdf,110,continuation,0,pending,ocr_words,knn,,,front,0.403,0,0,0.883,,
+3.5.845.0014.pdf,111,front,0,ok,knn,ocr,,,front,0.816,180,0,0.911,U-1,
+3.5.845.0014.pdf,112,continuation,0,pending,ocr_words,knn,,,front,0.404,0,0,0.908,,
+3.5.845.0014.pdf,113,front,0,ok,knn,ocr,,,front,0.819,180,0,0.899,,
+3.5.845.0014.pdf,114,continuation,0,pending,ocr_words,knn,,,front,0.355,0,0,0.919,,
+3.5.845.0014.pdf,115,front,0,ok,knn,ocr,,,front,1.0,0,0,0.914,,
+3.5.845.0014.pdf,116,continuation,0,pending,ocr_words,knn,,,front,0.406,0,0,0.862,,
+3.5.845.0014.pdf,117,front,0,ok,knn,ocr,,,front,1.0,0,0,0.902,,
+3.5.845.0014.pdf,118,continuation,0,pending,ocr_words,knn,,,front,0.453,0,0,0.907,,
+3.5.845.0014.pdf,119,front,0,pending,knn,ocr,,,front,0.672,180,0,0.943,U-1,
+3.5.845.0014.pdf,120,continuation,0,pending,knn,file_prior,,,continuation,0.428,180,0,0.82,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0014.pdf,121,front,0,ok,knn,ocr,,,front,0.855,180,0,0.914,U-1,
+3.5.845.0014.pdf,122,continuation,0,pending,ocr_words,knn,,,front,0.4,0,0,0.861,,
+3.5.845.0014.pdf,123,front,0,ok,knn,ocr,,,front,0.864,180,0,0.918,U-1,
+3.5.845.0014.pdf,124,continuation,0,pending,knn,knn,,,continuation,0.381,0,0,0.943,,
+3.5.845.0014.pdf,125,front,0,pending,knn,ocr,,,front,0.747,180,0,0.929,U-1,
+3.5.845.0014.pdf,126,continuation,0,pending,knn,knn,,,continuation,0.399,0,0,0.894,,
+3.5.845.0014.pdf,127,front,0,ok,knn,ocr,,,front,1.0,0,0,0.907,U-1,
+3.5.845.0014.pdf,128,continuation,0,pending,ocr_words,knn,,,front,0.366,0,0,0.902,,
+3.5.845.0014.pdf,129,front,0,ok,knn,ocr,,,front,1.0,0,0,0.928,U-1,
+3.5.845.0014.pdf,130,continuation,0,pending,ocr_words,knn,,,front,0.468,0,0,0.954,,
+3.5.845.0014.pdf,131,front,0,pending,knn,ocr,,,front,0.691,180,0,0.949,,
+3.5.845.0014.pdf,132,continuation,0,pending,sequence,file_prior,,,ignore,0.342,180,0,0.938,,"kNN says 180 deg, OCR says 0 deg; between two fronts"
+3.5.845.0014.pdf,133,front,0,pending,knn,ocr,,,front,0.676,180,0,0.946,U-1,
+3.5.845.0014.pdf,134,continuation,0,pending,knn,knn,,,continuation,0.376,0,0,0.916,,
+3.5.845.0014.pdf,135,front,0,pending,knn,ocr,,,front,0.742,180,0,0.934,U-1,
+3.5.845.0014.pdf,136,continuation,0,pending,ocr_words,knn,,,front,0.453,0,0,0.943,,
+3.5.845.0014.pdf,137,front,0,pending,knn,ocr,,,front,0.688,180,0,0.956,U-1,
+3.5.845.0014.pdf,138,continuation,0,pending,knn,knn,,,continuation,0.382,0,0,0.937,,
+3.5.845.0014.pdf,139,front,0,ok,knn,ocr,,,front,0.868,180,0,0.932,U-1,
+3.5.845.0014.pdf,140,continuation,0,pending,knn,knn,,,continuation,0.389,0,0,0.918,,
+3.5.845.0014.pdf,141,front,0,ok,knn,ocr,,,front,1.0,0,0,0.924,U-1,
+3.5.845.0014.pdf,142,continuation,0,pending,knn,knn,,,continuation,0.393,0,0,0.931,,
+3.5.845.0014.pdf,143,front,0,ok,knn,ocr,,,front,0.814,180,0,0.931,U-1,
+3.5.845.0014.pdf,144,continuation,0,pending,knn,file_prior,,,continuation,0.395,180,0,0.888,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0014.pdf,145,front,0,ok,knn,ocr,,,front,0.821,180,0,0.921,U-1,
+3.5.845.0014.pdf,146,continuation,0,pending,knn,knn,,,continuation,0.388,0,0,0.89,,
+3.5.845.0014.pdf,147,front,0,ok,knn,ocr,,,front,0.817,180,0,0.91,U-1,
+3.5.845.0014.pdf,148,continuation,0,pending,knn,knn,,,continuation,0.392,0,0,0.911,,
+3.5.845.0014.pdf,149,front,0,ok,knn,ocr,,,front,1.0,0,0,0.906,U-1,
+3.5.845.0014.pdf,150,continuation,0,pending,knn,knn,,,continuation,0.372,0,0,0.901,,
+3.5.845.0014.pdf,151,front,0,ok,knn,ocr,,,front,0.872,180,0,0.935,U-1,
+3.5.845.0014.pdf,152,continuation,0,pending,sequence,knn,,,ignore,0.539,0,0,0.957,,between two fronts
+3.5.845.0014.pdf,153,front,0,pending,knn,ocr,,,front,0.799,180,0,0.965,U-1,
+3.5.845.0014.pdf,154,continuation,0,pending,ocr_words,knn,,,front,0.37,0,0,0.874,,
+3.5.845.0014.pdf,155,front,0,ok,knn,ocr,,,front,1.0,0,0,0.916,U-1,
+3.5.845.0014.pdf,156,continuation,0,pending,ocr_words,file_prior,,,front,0.435,180,0,0.846,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0014.pdf,157,front,0,ok,knn,ocr,,,front,0.812,180,0,0.908,U-1,
+3.5.845.0014.pdf,158,continuation,0,pending,ocr_words,knn,,,front,0.421,0,0,0.931,,
+3.5.845.0014.pdf,159,front,0,ok,knn,ocr,,,front,1.0,0,0,0.913,U-1,
+3.5.845.0014.pdf,160,ignore,0,pending,knn,knn,,,ignore,0.57,0,0,0.864,,
+3.5.845.0015.pdf,1,front,0,pending,knn,ocr,,,front,0.793,180,0,0.925,U-1,
+3.5.845.0015.pdf,2,continuation,0,pending,ocr_words,knn,,,front,0.421,0,0,0.949,,
+3.5.845.0015.pdf,3,front,0,ok,knn,ocr,,,front,0.812,180,0,0.938,U-1,
+3.5.845.0015.pdf,4,continuation,0,pending,ocr_words,knn,,,front,0.408,0,0,0.863,,
+3.5.845.0015.pdf,5,front,0,ok,knn,ocr,,,front,1.0,0,0,0.928,U-1,
+3.5.845.0015.pdf,6,continuation,0,pending,ocr_words,knn,,,front,0.369,0,0,0.875,,
+3.5.845.0015.pdf,7,front,0,ok,knn,ocr,,,front,1.0,0,0,0.912,U-1,
+3.5.845.0015.pdf,8,continuation,0,pending,knn,file_prior,,,continuation,0.368,180,0,0.894,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0015.pdf,9,front,0,pending,knn,ocr,,,front,0.74,180,0,0.927,U-1,
+3.5.845.0015.pdf,10,continuation,0,pending,ocr_words,knn,,,front,0.373,0,0,0.918,,
+3.5.845.0015.pdf,11,front,0,pending,knn,ocr,,,front,0.74,180,0,0.912,U-1,
+3.5.845.0015.pdf,12,continuation,0,pending,knn,knn,,,continuation,0.599,0,0,0.854,,
+3.5.845.0015.pdf,13,front,0,ok,knn,ocr,,,front,0.865,180,0,0.888,U-1,
+3.5.845.0015.pdf,14,continuation,0,pending,knn,knn,,,continuation,0.439,0,0,0.896,,
+3.5.845.0015.pdf,15,front,0,pending,knn,ocr,,,front,0.732,180,0,0.933,U-1,
+3.5.845.0015.pdf,16,continuation,0,pending,ocr_words,file_prior,,,front,0.396,180,0,0.887,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0015.pdf,17,front,0,pending,knn,ocr,,,front,0.738,180,0,0.908,U-1,
+3.5.845.0015.pdf,18,continuation,0,pending,ocr_words,file_prior,,,front,0.372,180,0,0.822,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0015.pdf,19,front,0,ok,knn,ocr,,,front,0.858,180,0,0.919,U-1,
+3.5.845.0015.pdf,20,continuation,0,pending,ocr_words,knn,,,front,0.403,0,0,0.878,,
+3.5.845.0015.pdf,21,front,0,pending,knn,ocr,,,front,0.785,180,0,0.917,U-1,
+3.5.845.0015.pdf,22,continuation,0,pending,ocr_words,knn,,,front,0.404,0,0,0.909,,
+3.5.845.0015.pdf,23,front,0,ok,knn,ocr,,,front,1.0,0,0,0.94,U-1,
+3.5.845.0015.pdf,24,continuation,0,pending,knn,knn,,,continuation,0.573,0,0,0.914,,
+3.5.845.0015.pdf,25,front,0,ok,knn,ocr,,,front,0.946,0,0,0.947,U-1,
+3.5.845.0015.pdf,26,continuation,0,pending,knn,knn,,,continuation,0.636,0,0,0.851,,
+3.5.845.0015.pdf,27,front,0,ok,knn,ocr,,,front,0.86,180,0,0.934,U-1,
+3.5.845.0015.pdf,28,continuation,0,pending,knn,knn,,,continuation,0.646,0,0,0.913,,
+3.5.845.0015.pdf,29,front,0,ok,knn,ocr,,,front,0.859,180,0,0.933,U-1,
+3.5.845.0015.pdf,30,continuation,0,pending,knn,knn,,,continuation,0.606,0,0,0.903,,
+3.5.845.0015.pdf,31,front,0,pending,knn,ocr,,,front,0.736,180,0,0.948,U-1,
+3.5.845.0015.pdf,32,continuation,0,pending,ocr_words,knn,,,front,0.378,0,0,0.832,,
+3.5.845.0015.pdf,33,front,0,pending,knn,ocr,,,front,0.745,180,0,0.921,U-1,
+3.5.845.0015.pdf,34,continuation,0,pending,knn,knn,,,continuation,0.375,0,0,0.804,,
+3.5.845.0015.pdf,35,front,0,pending,knn,ocr,,,front,0.674,180,0,0.9,U-1,
+3.5.845.0015.pdf,36,continuation,0,pending,ocr_words,knn,,,front,0.458,0,0,0.89,,
+3.5.845.0015.pdf,37,front,0,ok,knn,ocr,,,front,1.0,0,0,0.908,U-1,
+3.5.845.0015.pdf,38,continuation,0,pending,ocr_words,knn,,,front,0.421,0,0,0.84,,
+3.5.845.0015.pdf,39,front,0,ok,knn,ocr,,,front,0.86,180,0,0.942,U-1,
+3.5.845.0015.pdf,40,continuation,0,pending,ocr_words,knn,,,front,0.401,0,0,0.872,,
+3.5.845.0015.pdf,41,front,0,ok,knn,ocr,,,front,1.0,0,0,0.92,U-1,
+3.5.845.0015.pdf,42,continuation,0,pending,ocr_words,knn,,,front,0.404,0,0,0.872,,
+3.5.845.0015.pdf,43,front,0,ok,knn,ocr,,,front,1.0,0,0,0.947,U-1,
+3.5.845.0015.pdf,44,continuation,0,pending,ocr_words,knn,,,front,0.364,0,0,0.855,,
+3.5.845.0015.pdf,45,front,0,ok,knn,ocr,,,front,1.0,0,0,0.918,U-1,
+3.5.845.0015.pdf,46,continuation,0,pending,knn,file_prior,,,continuation,0.374,0,180,1.0,,"kNN says 0 deg, OCR says 180 deg"
+3.5.845.0015.pdf,47,front,0,ok,knn,ocr,,,front,1.0,0,0,0.924,U-1,
+3.5.845.0015.pdf,48,continuation,0,pending,ocr_words,file_prior,,,front,0.463,180,0,0.926,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0015.pdf,49,front,0,ok,ocr,ocr,,,continuation,0.595,180,0,0.945,U-1,
+3.5.845.0015.pdf,50,continuation,0,pending,ocr_words,knn,,,front,0.538,0,0,0.906,,
+3.5.845.0015.pdf,51,front,0,ok,knn,ocr,,,front,0.811,180,0,0.925,U-1,
+3.5.845.0015.pdf,52,continuation,0,pending,ocr_words,file_prior,,,front,0.467,180,0,0.895,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0015.pdf,53,front,0,ok,ocr,ocr,,,continuation,0.531,180,0,0.945,U-1,
+3.5.845.0015.pdf,54,continuation,0,pending,ocr_words,knn,,,front,0.455,0,0,0.916,,
+3.5.845.0015.pdf,55,front,0,pending,knn,ocr,,,front,0.724,180,0,0.941,,
+3.5.845.0016.pdf,1,continuation,0,pending,ocr_words,file_prior,,,front,0.535,180,0,0.901,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0016.pdf,2,front,0,ok,ocr,ocr,,,continuation,0.596,180,0,0.929,U-1,
+3.5.845.0016.pdf,3,continuation,0,pending,knn,knn,,,continuation,0.513,0,0,0.883,,
+3.5.845.0016.pdf,4,front,0,pending,knn,ocr,,,front,0.639,180,0,0.93,,
+3.5.845.0016.pdf,5,continuation,0,pending,ocr_words,knn,,,front,0.449,0,0,0.888,,
+3.5.845.0016.pdf,6,front,0,ok,knn,ocr,,,front,1.0,0,0,0.948,U-1,
+3.5.845.0016.pdf,7,continuation,0,pending,ocr_words,knn,,,front,0.408,0,0,0.895,,
+3.5.845.0016.pdf,8,front,0,ok,knn,ocr,,,front,1.0,0,0,0.937,U-1,
+3.5.845.0016.pdf,9,continuation,0,pending,ocr_words,knn,,,front,0.41,0,0,0.858,,
+3.5.845.0016.pdf,10,front,0,ok,knn,ocr,,,front,1.0,0,0,0.94,U-1,
+3.5.845.0016.pdf,11,continuation,0,pending,knn,file_prior,,,continuation,0.388,180,0,0.902,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0016.pdf,12,front,0,ok,knn,ocr,,,front,1.0,0,0,0.926,U-1,
+3.5.845.0016.pdf,13,continuation,0,pending,ocr_words,knn,,,front,0.402,0,0,0.906,,
+3.5.845.0016.pdf,14,front,0,ok,knn,ocr,,,front,1.0,0,0,0.926,U-1,
+3.5.845.0016.pdf,15,continuation,0,pending,ocr_words,file_prior,,,front,0.406,0,180,1.0,,"kNN says 0 deg, OCR says 180 deg"
+3.5.845.0016.pdf,16,front,0,pending,knn,ocr,,,front,0.75,180,0,0.935,U-1,
+3.5.845.0016.pdf,17,continuation,0,pending,ocr_words,file_prior,,,front,0.425,180,0,0.898,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0016.pdf,18,front,0,ok,knn,ocr,,,front,0.806,180,0,0.921,U-1,
+3.5.845.0016.pdf,19,continuation,0,pending,knn,knn,,,continuation,0.36,0,0,0.875,,
+3.5.845.0016.pdf,20,front,0,pending,knn,ocr,,,front,0.733,180,0,0.946,U-1,
+3.5.845.0016.pdf,21,continuation,0,pending,knn,knn,,,continuation,0.622,0,0,0.902,,
+3.5.845.0016.pdf,22,front,0,ok,knn,ocr,,,front,0.869,180,0,0.909,U-1,
+3.5.845.0016.pdf,23,continuation,0,pending,knn,file_prior,,,continuation,0.43,0,180,0.881,,"kNN says 0 deg, OCR says 180 deg"
+3.5.845.0016.pdf,24,continuation,0,pending,knn,knn,,,continuation,0.459,0,0,0.942,,
+3.5.845.0016.pdf,25,front,0,ok,knn,ocr,,,front,1.0,0,0,0.97,U-1,
+3.5.845.0016.pdf,26,front,0,ok,knn,ocr,,,front,0.867,180,0,0.931,U-1,
+3.5.845.0016.pdf,27,continuation,0,pending,knn,knn,,,continuation,0.482,0,0,0.813,,
+3.5.845.0016.pdf,28,front,0,ok,knn,ocr,,,front,0.872,180,0,0.904,U-1,
+3.5.845.0016.pdf,29,continuation,0,pending,knn,file_prior,,,continuation,0.39,180,0,0.869,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0016.pdf,30,front,0,pending,knn,ocr,,,front,0.754,180,0,0.907,U-1,
+3.5.845.0016.pdf,31,continuation,0,pending,knn,knn,,,continuation,0.453,0,0,0.924,,
+3.5.845.0016.pdf,32,front,0,ok,knn,ocr,,,front,1.0,0,0,0.94,U-1,
+3.5.845.0016.pdf,33,continuation,0,pending,ocr_words,file_prior,,,front,0.362,180,0,0.91,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0016.pdf,34,front,0,ok,knn,ocr,,,front,1.0,0,0,0.926,U-1,
+3.5.845.0016.pdf,35,continuation,0,pending,ocr_words,knn,,,front,0.363,0,0,0.808,,
+3.5.845.0016.pdf,36,front,0,ok,knn,ocr,,,front,1.0,0,0,0.933,U-1,
+3.5.845.0016.pdf,37,continuation,0,pending,ocr_words,knn,,,front,0.405,0,0,0.878,,
+3.5.845.0016.pdf,38,front,0,ok,knn,ocr,,,front,1.0,0,0,0.934,U-1,
+3.5.845.0016.pdf,39,continuation,0,pending,ocr_words,knn,,,front,0.407,0,0,0.917,,
+3.5.845.0016.pdf,40,front,0,ok,knn,ocr,,,front,1.0,0,0,0.937,U-1,
+3.5.845.0016.pdf,41,continuation,0,pending,knn,file_prior,,,continuation,0.415,180,0,0.888,,"kNN says 180 deg, OCR says 0 deg"
+3.5.845.0016.pdf,42,front,0,ok,knn,ocr,,,front,1.0,0,0,0.935,U-1,
+3.5.845.0016.pdf,43,continuation,0,pending,ocr_words,knn,,,front,0.411,0,0,0.898,,
+3.5.845.0016.pdf,44,front,0,ok,knn,ocr,,,front,1.0,0,0,0.931,U-1,
+3.5.845.0016.pdf,45,continuation,0,pending,ocr_words,knn,,,front,0.471,0,0,0.92,,
+3.5.845.0016.pdf,46,front,0,ok,knn,ocr,,,front,1.0,0,0,0.925,U-1,
 CHEMI-TROL REPORTS 1969.pdf,1,front,0,ok,label,label,front,0,front,1.0,0,0,0.95,,
 CHEMI-TROL REPORTS 1969.pdf,2,front,0,ok,label,label,front,0,front,1.0,0,0,0.952,,
 CHEMI-TROL REPORTS 1969.pdf,3,front,0,ok,label,label,front,0,front,0.922,0,0,0.97,,

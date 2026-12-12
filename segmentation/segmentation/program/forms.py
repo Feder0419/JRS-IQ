@@ -23,6 +23,10 @@ OCR_RULES = [
     # "FORM HS MANUFACTURERS" - the 3 commonly OCRs as S or 5; checked on this
     # corpus: 192 more fronts, none clashing with another rule
     ("H-3", re.compile(r"\b[FP]ORM\W{0,2}H\s*-?\s*[3S5]\W{0,3}MAN")),
+    # U-1 "MANUFACTURERS' DATA REPORT FOR UNFIRED PRESSURE VESSELS": in 871 of
+    # the 1064 fronts of the 3.5.845 batch and in none of the earlier pages
+    # (U-1A titles included)
+    ("U-1", re.compile(r"UNFIRED\W+PRESSURE\W+VESSEL")),
 ]
 
 # generic wording of a front page's title block; only about half of the

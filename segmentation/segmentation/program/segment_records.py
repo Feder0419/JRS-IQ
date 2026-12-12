@@ -102,7 +102,8 @@ def folder_for(rec):
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--out", default=str(store.HERE.parents[1] / "segmented_form" / "v2"))
-    ap.add_argument("--pdf-dir", default=str(store.PDF_DIR))
+    ap.add_argument("--pdf-dir", default=None,
+                    help="folder of PDFs (default: the GUI's PDF selection, else ../../pdf)")
     args = ap.parse_args()
 
     roles = {(r["file"], int(r["page"]) - 1): dict(role=r["role"], rotation=int(r["rotation"]))
@@ -111,6 +112,13 @@ def main():
     fronts = {(r["file"], int(r["page"]) - 1): r for r in store.read_csv(store.FRONT_PAGES_CSV)}
     clusters = {r["cluster_id"]: r for r in store.read_csv(store.FRONT_CSV)}
     records = build_records(roles, labels, fronts, clusters)
+    sources = store.pdf_sources(args.pdf_dir)
+    absent = sorted({r["file"] for r in records} - set(sources))
+    if absent:  # e.g. not in the GUI's PDF selection
+        print(f"not splitting {len(absent)} PDF(s) that are not selected / not found: {', '.join(absent)}")
+        records = [r for r in records if r["file"] in sources]
+    if not records:
+        raise SystemExit("no records to write - are the selected PDFs ingested (stage1.py)?")
 
     from find_variants import VariantModel  # imports this module, so not at top level
     variants = VariantModel()
@@ -133,7 +141,7 @@ def main():
     for n, rec in enumerate(records, 1):
         f = rec["file"]
         if f not in docs:
-            docs[f] = fitz.open(Path(args.pdf_dir) / f)
+            docs[f] = fitz.open(sources[f])
         first, last = rec["pages"][0][0] + 1, rec["pages"][-1][0] + 1
         folder = out / folder_for(rec)
         folder.mkdir(exist_ok=True)

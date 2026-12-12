@@ -23,7 +23,10 @@ import shutil
 
 import store
 from apply_cluster_labels import PAGE_REVIEW_CSV, is_mixed
-from stage1_discover import DocCache, save_full_images
+from PIL import Image
+
+import lib
+from stage1_discover import DocCache
 
 FIELDS = ["file", "page", "rotation", "cluster", "guess", "guess_source", "form_code", "confirmed", "notes",
           "image"]
@@ -73,10 +76,17 @@ def main():
 
     if OUT.exists():
         shutil.rmtree(OUT)
-    docs = DocCache(store.PDF_DIR)
+    OUT.mkdir(parents=True, exist_ok=True)
+    docs = DocCache(None)
+    avail = set(store.known_pdfs())
     try:
-        save_full_images(docs, [dict(file=r["file"], page=int(r["page"]) - 1, rot=int(r["rotation"]), dist=0.0)
-                                for r in rows], OUT, zoom=args.zoom)
+        for r in rows:
+            if r["file"] not in avail:  # outside the GUI's PDF selection - no image
+                continue
+            img = Image.fromarray(lib.render_gray(docs.get(r["file"]), int(r["page"]) - 1, zoom=args.zoom))
+            if int(r["rotation"]):
+                img = img.rotate(int(r["rotation"]), expand=True)
+            img.save(store.STORE / r["image"])
     finally:
         docs.close_all()
 

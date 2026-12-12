@@ -39,7 +39,8 @@ def summarize(fname, f):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--pdf-dir", default=str(store.PDF_DIR))
+    ap.add_argument("--pdf-dir", default=None,
+                    help="folder of PDFs (default: the GUI's PDF selection, else ../../pdf)")
     ap.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2) // 2))
     ap.add_argument("--chunk", type=int, default=20, help="pages per worker task")
     ap.add_argument("--checkpoint", type=int, default=1500, help="save every N pages")
@@ -72,12 +73,13 @@ def main():
         arrays = {k: v[idx] for k, v in arrays.items()}
     pages = {fp: r for fp, r in pages.items() if store.key(*fp) in done}
 
+    sources = store.pdf_sources(args.pdf_dir)
     counts = store.pdf_page_counts(args.pdf_dir)
     jobs = []
     for fname, n in counts.items():
         todo = [p for p in range(n) if store.key(fname, p) not in done]
         for k in range(0, len(todo), args.chunk):
-            jobs.append((str(Path(args.pdf_dir) / fname), todo[k:k + args.chunk]))
+            jobs.append((str(sources[fname]), todo[k:k + args.chunk]))
     n_todo = sum(len(j[1]) for j in jobs)
     print(f"{len(done)} pages already stored, {n_todo} to ingest "
           f"across {len(counts)} files with {args.workers} workers")

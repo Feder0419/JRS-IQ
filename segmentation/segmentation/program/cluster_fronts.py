@@ -53,6 +53,7 @@ cluster is not front pages at all).
 Usage:
     python cluster_fronts.py [--k auto] [--lda-weight 0.5]
 """
+import json
 import argparse
 import html
 import pickle
@@ -405,6 +406,14 @@ def write_index(cluster_rows, variant_rows_, single):
     (store.FRONT_DIR / "index.html").write_text(page, encoding="utf-8")
 
 
+def write_samples(folder, sample):
+    """samples.json: the sampled pages (1-based), so the review app can render
+    them from the PDFs - the full/ images are not kept in git."""
+    rows = [dict(file=s["file"], page=int(s["page"]) + 1, rotation=int(s["rot"]),
+                 dist=round(float(s["dist"]), 3)) for s in sample]
+    (folder / "samples.json").write_text(json.dumps(rows, indent=1), encoding="utf-8")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--k", default="auto")
@@ -607,7 +616,9 @@ def main():
     if not args.no_images:
         if store.FRONT_DIR.exists():
             shutil.rmtree(store.FRONT_DIR)
-        docs = DocCache(store.PDF_DIR)
+        docs = DocCache(None)
+        # pages of PDFs that cannot be found on this machine are left out of the montages
+        avail = set(store.known_pdfs())
         try:
             for cid, info in clusters.items():
                 ms = info["members"]
@@ -624,8 +635,12 @@ def main():
                                dist=float(np.linalg.norm(X[m] - centers[cid]))) for m in pick]
                 cdir = store.FRONT_DIR / f"cluster_{cid:03d}"
                 cdir.mkdir(parents=True, exist_ok=True)
+                sample = [s for s in sample if s["file"] in avail]
+                if not sample:
+                    continue
                 make_montage(docs, sample, cdir / "thumbnail.png")
                 save_full_images(docs, sample, cdir / "full", zoom=FULL_ZOOM)
+                write_samples(cdir, sample)
             for code, v in variants.items():
                 model, idx, lab = v["model"], v["idx"], v["labels"]
                 Zv = fv.embed(model["pca"], raw[idx])
@@ -640,8 +655,12 @@ def main():
                                    dist=float(np.linalg.norm(Zv[j] - model["centroids"][g]))) for j in pick]
                     vdir = store.FRONT_DIR / f"variants_{code}" / f"variant_{x}"
                     vdir.mkdir(parents=True, exist_ok=True)
+                    sample = [s for s in sample if s["file"] in avail]
+                    if not sample:
+                        continue
                     make_montage(docs, sample, vdir / "thumbnail.png")
                     save_full_images(docs, sample, vdir / "full", zoom=FULL_ZOOM)
+                    write_samples(vdir, sample)
         finally:
             docs.close_all()
         write_index(cluster_rows, vrows, single)

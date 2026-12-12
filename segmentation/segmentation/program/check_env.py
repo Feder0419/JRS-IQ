@@ -90,15 +90,19 @@ def main():
     except SystemExit as e:
         bad(str(e), "install Tesseract 5 to C:\\Program Files\\Tesseract-OCR, or set TESSERACT_CMD")
 
-    print(f"\nPDFs ({store.PDF_DIR})")
+    chosen = store.read_pdf_sources()
+    print(f"\nPDFs ({'selected list: ' + str(store.PDF_SOURCES_JSON) if chosen is not None else store.PDF_DIR})")
     expected = {}
     if store.PAGES_CSV.exists():
         for r in store.read_csv(store.PAGES_CSV):
             expected[r["file"]] = max(expected.get(r["file"], 0), int(r["page"]))
-    if not store.PDF_DIR.is_dir():
+    if chosen is None and not store.PDF_DIR.is_dir():
         bad(f"folder {store.PDF_DIR} does not exist",
-            "create it next to the segmentation folder and copy the PDFs in, or set JRS_PDF_DIR")
+            "choose the PDFs in the GUI, create the folder and copy the PDFs in, or set JRS_PDF_DIR")
     else:
+        for p in chosen or []:
+            if not Path(p).is_file():
+                bad(f"selected PDF not found: {p}", "reselect it in the GUI (moved or renamed?)")
         try:
             counts = store.pdf_page_counts()
         except Exception as e:
@@ -106,11 +110,14 @@ def main():
             bad(f"cannot open the PDFs: {e}", "check the files are complete copies")
         for f, n in sorted(expected.items()):
             if f not in counts:
-                bad(f"missing: {f}", "copy it into the pdf folder with exactly this name")
+                if chosen is not None:
+                    print(f"  [--]   {f} (in the store, not selected - skipped)")
+                else:
+                    bad(f"missing: {f}", "choose it in the GUI (Choose PDFs to process), or copy it into the pdf folder with exactly this name")
             elif counts[f] != n:
                 bad(f"{f}: {counts[f]} pages, the labels expect {n}", "it is a different or incomplete copy")
             else:
-                ok(f"{f} ({n} pages)")
+                ok(f"{f} ({n} pages) - {store.pdf_path(f)}")
         for f in sorted(set(counts) - set(expected)):
             warn(f"new PDF not yet in the store: {f}", "stage1.py will ingest it (OCR takes a while)")
 

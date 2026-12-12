@@ -26,3 +26,10 @@ __pycache__/
 .env
 .env
 .venv/
+.venv-ocr/
+.streamlit_quickstart_spotcheck_results.csv
+# built by build_app.bat / written by desktop.py
+/JRS-IQ.exe
+/build/
+/logs/
+/dist/

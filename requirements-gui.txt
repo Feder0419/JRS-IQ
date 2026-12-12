@@ -1,0 +1,11 @@
+# Environment that runs the GUI and the segmentation pipeline (.venv).
+# Python 3.13, 64-bit. Installed by setup_gui.bat.
+-r segmentation/segmentation/requirements.txt
+streamlit==1.68.0
+pandas==3.1.2
+google-genai==3.9.0
+pymongo==4.20.2
+# desktop window (Edge WebView2) and the JRS-IQ.exe launcher
+pywebview==6.2.1
+pythonnet==3.2.1
+pyinstaller==6.22.3

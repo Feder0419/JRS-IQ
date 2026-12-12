@@ -5,7 +5,9 @@ Without a path it takes the newest spotcheck_results*.csv from the
 spot-check folder or your Downloads folder (browsers save there, and add
 " (1)", " (2)" to repeated downloads - the newest one wins).
 
-Writes ../../segmented_form/spotcheck/spotcheck_report.md and .json.
+Writes ../../segmented_form/spotcheck/spotcheck_report.md and .json, then
+adds the records answered wrong - and records like them - to the suspect
+queue (make_suspects.py) for review.
 
 Usage:
     python final_report.py
@@ -41,6 +43,7 @@ def main():
                          "Export CSV, and pass the file's path if it is not in Downloads.")
     print(f"using {results}")
     run("spotcheck_report.py", results, title="accuracy report")
+    run("make_suspects.py", "--spotcheck", results, title="add spot-check errors and similar records to the suspect queue")
     banner(["Report written:", f"  {SPOT / 'spotcheck_report.md'}", f"  {SPOT / 'spotcheck_report.json'}"])
 
 

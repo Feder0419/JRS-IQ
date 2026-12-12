@@ -123,6 +123,12 @@ def main():
                            source="override")
                 rows.append(row)
                 continue
+            if clusters[i] is None:
+                # a page the discovery clusters never saw (a PDF added later):
+                # no tag to go by - classify_roles.py decides from the history
+                row.update(role="", rotation="", source="new", note="not in the discovery clusters")
+                rows.append(row)
+                continue
             row.update(role=t["role"], rotation=t["rotation"], source="tag")
             pg = pages.get((fname, i))
             if pg is None:
@@ -155,8 +161,14 @@ def main():
                     row["note"] = "form_code from title OCR"
             rows.append(row)
 
+    # PDFs not in this run (e.g. not in the GUI's selection) keep their labels
+    kept = [r for r in store.read_csv(store.LABELS_CSV) if r["file"] not in counts]
+    kept_fixes = [r for r in store.read_csv(store.LABEL_FIXES_CSV) if r.get("file") not in counts]
+    if kept:
+        print(f"kept the labels of {len({r['file'] for r in kept})} PDF(s) not in this run")
+    rows = sorted(kept + rows, key=lambda r: (r["file"], int(r["page"])))
     store.write_csv(store.LABELS_CSV, rows, FIELDS)
-    store.write_csv(store.LABEL_FIXES_CSV, fixes, FIX_FIELDS)
+    store.write_csv(store.LABEL_FIXES_CSV, kept_fixes + fixes, FIX_FIELDS)
     if missing_ocr:
         print(f"WARNING: {missing_ocr} pages not in the store yet (run ingest.py) - OCR fixes skipped for them")
     print(f"\nwrote {len(rows)} page labels to {store.LABELS_CSV}")

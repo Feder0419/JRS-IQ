@@ -75,7 +75,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--manifest", default=str(seg / "v2" / "manifest.csv"))
     ap.add_argument("--out", default=str(seg / "spotcheck"))
-    ap.add_argument("--pdf-dir", default=str(store.PDF_DIR))
+    ap.add_argument("--pdf-dir", default=None,
+                    help="folder of PDFs (default: the GUI's PDF selection, else ../../pdf)")
     ap.add_argument("--n", type=int, default=100)
     ap.add_argument("--min-per-stratum", type=int, default=8)
     ap.add_argument("--seed", type=int, default=0)
@@ -103,11 +104,12 @@ def main():
     (out / "img").mkdir(parents=True)
 
     docs, items = {}, []
+    sources = store.pdf_sources(args.pdf_dir)
     v2_rel = Path("..") / Path(args.manifest).parent.name
     for i, (s, m) in enumerate(sample, 1):
         f = m["source_file"]
         if f not in docs:
-            docs[f] = fitz.open(Path(args.pdf_dir) / f)
+            docs[f] = fitz.open(sources[f])
         doc = docs[f]
         first, last = int(m["first_page"]) - 1, int(m["last_page"]) - 1
         rots = [int(r) for r in m["rotations"].split(",")]

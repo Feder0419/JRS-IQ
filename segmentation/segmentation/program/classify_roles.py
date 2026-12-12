@@ -10,6 +10,10 @@ k-nearest-neighbour vote (labelled pages leave themselves out), giving:
     flagged (status=role_conflict / rotation_conflict) - this is how wrong
     tags inside mixed clusters surface
 
+Pages with no label (a new batch, label_new_pages.py) are decided by the
+vote; when it is unsure, the title's front words (OCR) break the tie, and an
+unsure "ignore" between two fronts becomes a continuation.
+
 Rotation: for fronts, whole-page OCR confidence (3439/3439 agree with the
 labels); for other pages the kNN orientation (97.5% on labelled
 continuations, 99.6% where decisive OCR agrees), and when decisive OCR
@@ -146,6 +150,17 @@ def main():
             title_code = pg.get(f"title_code{ocr_rot}") or pg.get("title_code0") or pg.get("title_code180")
             if title_code and knn_role != "front":
                 role, row["role_source"] = "front", "ocr"
+            elif knn_conf < CONF_OK and pg:
+                # a layout the history barely knows (new batch): the title's
+                # front words ("MANUFACTURERS' DATA REPORT ...") break the tie -
+                # on labelled pages 88% of those with them are fronts
+                kw = pg.get(f"front_kw{ocr_rot}") in (1, "1")
+                if kw and knn_role != "front":
+                    role, row["role_source"] = "front", "ocr_words"
+                elif not kw and knn_role == "front":
+                    role, row["role_source"] = "continuation", "ocr_words"
+                else:
+                    role, row["role_source"] = knn_role, "knn"
             else:
                 role, row["role_source"] = knn_role, "knn"
             orientation_doubt = False
@@ -168,6 +183,13 @@ def main():
         rows.append(row)
 
     rows.sort(key=lambda r: (r["file"], r["page"]))
+    # an unsure "ignore" between two fronts is the back of the first record
+    # (bootstrap_labels.py does the same to the history: sandwich rule)
+    for a, r, c in zip(rows, rows[1:], rows[2:]):
+        if (r["role_source"] != "label" and r["role"] == "ignore" and r["status"] == "pending"
+                and a["file"] == r["file"] == c["file"] and a["role"] == c["role"] == "front"):
+            r.update(role="continuation", role_source="sequence",
+                     note=(r["note"] + "; " if r["note"] else "") + "between two fronts")
     store.write_csv(store.ROLES_CSV, rows, FIELDS)
     review = [r for r in rows if r["status"] != "ok"]
     store.write_csv(store.ROLE_REVIEW_CSV, review, FIELDS)

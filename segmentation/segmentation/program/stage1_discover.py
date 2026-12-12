@@ -82,13 +82,20 @@ class DocCache:
     re-opening per page/thumbnail - matters for the multi-GB source files.
     """
 
-    def __init__(self, pdf_dir: Path):
+    def __init__(self, pdf_dir: Path | None):
+        # None: open each file where store.pdf_sources() says it is (the GUI's
+        # PDF selection, or the default pdf folder)
         self.pdf_dir = pdf_dir
         self._docs = {}
 
     def get(self, fname: str) -> fitz.Document:
         if fname not in self._docs:
-            self._docs[fname] = fitz.open(self.pdf_dir / fname)
+            if self.pdf_dir is None:
+                import store
+                path = store.pdf_path(fname)
+            else:
+                path = self.pdf_dir / fname
+            self._docs[fname] = fitz.open(path)
         return self._docs[fname]
 
     def close_all(self):
